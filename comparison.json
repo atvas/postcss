@@ -1,0 +1,1017 @@
+{
+  "displayMap": {
+    "sections": {
+      "basic": {
+        "name": "Get to Know About Laser",
+        "labels": { "type": "Laser Type", "what": "What It Can Do" }
+      },
+      "materials": {
+        "name": "Supported Materials",
+        "labels": { "cuttable": "Cuttable", "engravable": "Engravable" }
+      },
+      "specification": {
+        "name": "Specifications",
+        "lists": [
+          {
+            "name": "Processing Capacity",
+            "key": "capacity",
+            "labels": {
+              "type": "Laser Type",
+              "mode": "Processing Mode",
+              "wood": "Max Cutting Depth of Wood",
+              "capacity": "Max. Laser Cutting Capacity (Black Acrylic)",
+              "stainless": "Max. Laser Cutting Capacity (Stainless steel sheet)",
+              "without": "Max. Processing Height without riser",
+              "diameter": "Max. Rotary Engraving Diameter",
+              "speed": "Max. Working Speed"
+            }
+          },
+          {
+            "name": "Larger Operation",
+            "key": "larger",
+            "labels": {
+              "size": "Bed Size",
+              "working": "Working area",
+              "passthrough": "Working Area with Auto Passthrough"
+            }
+          },
+          {
+            "name": "Easy Operation",
+            "key": "easy",
+            "labels": {
+              "world": "World's 1st",
+              "camera": "HD Camera",
+              "auto": "Auto Focus",
+              "pre": "Pre-assembled",
+              "quickView": "World's 1st QuickView",
+              "preview1": "3D Preview",
+              "needed": "No Riser Base Needed",
+              "metal": "Metal Enclosure",
+              "positioning": "Positioning Method",
+              "preview2": "Preview Method"
+            }
+          },
+          {
+            "name": "Accuracy & Precision",
+            "key": "accuracy",
+            "labels": {
+              "positioning": "Positioning Precision",
+              "ranging": "Ranging Precision",
+              "resolution": "Image Resolution",
+              "motion": "Motion Accuracy"
+            }
+          },
+          {
+            "name": "Smart Software",
+            "key": "software",
+            "labels": {
+              "compatibility": "WeCreat MakeIt Compatibility",
+              "lightBurn": "Fully compatitable with LightBurn (With Camera function)",
+              "operating": "Operating System",
+              "connection": "Connection Method",
+              "supported": "Supported Files"
+            }
+          },
+          {
+            "name": "General Information",
+            "key": "general",
+            "labels": {
+              "safety": "Safety Certification",
+              "dimensions": "Product Dimensions",
+              "weight": "Product Weight",
+              "power": "Max. Machine Input Power",
+              "voltage": "Power Adapter Input Voltage"
+            }
+          }
+        ]
+      },
+      "safety": {
+        "name": "Size & Safety",
+        "labels": { "worried": "Worried About Laser Safety?" }
+      }
+    }
+  },
+  "COMPARISON": [
+    {
+      "name": "Vision Pro",
+      "sections": {
+        "basic": [
+          {
+            "label": "type",
+            "value": [
+              { "text": "45W Diode Laser" },
+              { "text": "2W Infrared Laser (optional)" }
+            ]
+          },
+          {
+            "label": "what",
+            "value": [
+              {
+                "text": "The 45W diode laser delivers 60W-like cutting power and 20W precision in one compact machine. It slices 25mm basswood and 20mm acrylic in one pass—up to 43% faster and 39% deeper than standard diode lasers."
+              }
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "label": "cuttable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Paper" },
+              { "text": "Cardstock" },
+              { "text": "Cardboard" },
+              { "text": "Foam" },
+              { "text": "MDF" },
+              { "text": "Leather" },
+              { "text": "Felt" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          },
+          {
+            "label": "engravable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Transparent Acrylic" },
+              { "text": "Leather" },
+              { "text": "Stainless Steel" },
+              { "text": "Aluminum" },
+              { "text": "Plated metal" },
+              { "text": "Paper" },
+              { "text": "MDF" },
+              { "text": "Cardboard" },
+              { "text": "Felt" },
+              { "text": "Rubber" },
+              { "text": "Glass" },
+              { "text": "Plastic" },
+              { "text": "Cork" },
+              { "text": "Ceramic" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          }
+        ],
+        "specification": {
+          "capacity": [
+            {
+              "label": "type",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6142.png?v=1752487986",
+                  "mh": 48
+                },
+                { "text": "45W Diode Laser" }
+              ]
+            },
+            {
+              "label": "mode",
+              "value": [
+                { "text": "Laser Cutting" },
+                { "text": "Laser Engraving" }
+              ]
+            },
+            {
+              "label": "wood",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6044_50e4cc1c-09e0-45ce-832a-cb43ee2e91ee.png?v=1752487986",
+                  "mh": 60
+                }
+              ]
+            },
+            {
+              "label": "capacity",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6135.png?v=1752487985",
+                  "mh": 60
+                }
+              ]
+            },
+            { "label": "stainless", "value": [{ "text": "0.1mm" }] },
+            {
+              "label": "without",
+              "value": [
+                { "text": "With tray: 100mm" },
+                { "text": "Without tray: 140mm" }
+              ]
+            },
+            {
+              "label": "diameter",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                  "mh": 50
+                },
+                { "text": "40 Oz" },
+                { "text": "One Pass Full Wrap" }
+              ]
+            },
+            {
+              "label": "speed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                  "mh": 40
+                },
+                { "text": "600" }
+              ]
+            }
+          ],
+          "larger": [
+            {
+              "label": "size",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6123_ff099e09-7a40-4151-886a-36172caf2081.png?v=1752487986",
+                  "mh": 70
+                }
+              ]
+            },
+            {
+              "label": "working",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6257.png?v=1752487985",
+                  "mh": 56
+                }
+              ]
+            },
+            {
+              "label": "passthrough",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6121_9f243605-1f5d-4a27-b0bb-9f590ffc2143.png?v=1752487985",
+                  "mh": 50
+                }
+              ]
+            }
+          ],
+          "easy": [
+            {
+              "label": "world",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_8c15fe15-2c81-4743-bae7-9e4a8087a22f.png?v=1752487985",
+                  "mh": 48
+                },
+                { "text": "Auto Lifting" }
+              ]
+            },
+            {
+              "label": "camera",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5366_703a9b68-4f5d-4608-ac3d-e2ad1bd7e6a2.png?v=1752487986",
+                  "mh": 48
+                },
+                { "text": "Top-mounted" }
+              ]
+            },
+            {
+              "label": "auto",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "pre",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "quickView",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                  "mh": 56
+                }
+              ]
+            },
+            {
+              "label": "preview1",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "needed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "metal",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "positioning",
+              "value": [{ "text": "Camera Positioning" }]
+            },
+            {
+              "label": "preview2",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ],
+          "accuracy": [
+            { "label": "positioning", "value": [{ "text": "<1 mm, Camera" }] },
+            { "label": "ranging", "value": [{ "text": "0.01 mm, Camera" }] },
+            { "label": "resolution", "value": [{ "text": "500 DPI" }] },
+            { "label": "motion", "value": [{ "text": "≤ 1mm" }] }
+          ],
+          "software": [
+            {
+              "label": "compatibility",
+              "value": [
+                {
+                  "icon": "",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "lightBurn",
+              "value": [
+                {
+                  "icon": "",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "operating",
+              "value": [{ "text": "Windows / mac OS / iOS / Andriod" }]
+            },
+            { "label": "connection", "value": [{ "text": "USB / Wi-Fi" }] },
+            {
+              "label": "supported",
+              "value": [
+                {
+                  "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                }
+              ]
+            }
+          ],
+          "general": [
+            {
+              "label": "safety",
+              "value": [{ "text": "26.8'' x 20.9'' x 10''" }]
+            },
+            {
+              "label": "dimensions",
+              "value": [{ "text": "Class 1 Laser Safety" }]
+            },
+            { "label": "weight", "value": [{ "text": "35kg" }] },
+            { "label": "power", "value": [{ "text": "240W" }] },
+            {
+              "label": "voltage",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ]
+        },
+        "safety": [
+          {
+            "label": "worried",
+            "value": [
+              { "text": "Certified FDA Class 1 Safety" },
+              { "text": "Fire-Retardant Metal Enclosure" },
+              { "text": "Eye-protecting Cover" },
+              { "text": "Lid-open Stop Design" },
+              { "text": "Tilt Detection" },
+              { "text": "Flame Detection" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Vision",
+      "sections": {
+        "basic": [
+          {
+            "label": "type",
+            "value": [
+              { "text": "40W/20W Diode Laser" },
+              { "text": "2W Infrared Laser (optional)" }
+            ]
+          },
+          {
+            "label": "what",
+            "value": [
+              {
+                "text": "Vision brings pro-tier cutting and engraving to your desktop workshop. Choose between 20W (crisp detail) or 40W (cuts through thick wood and acrylic in one pass) diode laser—both delivering up to 600 mm/s speed."
+              }
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "label": "cuttable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Paper" },
+              { "text": "Cardstock" },
+              { "text": "Cardboard" },
+              { "text": "Foam" },
+              { "text": "MDF" },
+              { "text": "Leather" },
+              { "text": "Felt" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          },
+          {
+            "label": "engravable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Transparent Acrylic" },
+              { "text": "Leather" },
+              { "text": "Stainless Steel" },
+              { "text": "Aluminum" },
+              { "text": "Plated metal" },
+              { "text": "Paper" },
+              { "text": "MDF" },
+              { "text": "Cardboard" },
+              { "text": "Felt" },
+              { "text": "Rubber" },
+              { "text": "Glass" },
+              { "text": "Plastic" },
+              { "text": "Cork" },
+              { "text": "Ceramic" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          }
+        ],
+        "specification": {
+          "capacity": [
+            {
+              "label": "type",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260.png?v=1752488683",
+                  "mh": 48
+                },
+                { "text": "40W/20W Diode Laser" }
+              ]
+            },
+            {
+              "label": "mode",
+              "value": [
+                { "text": "Laser Cutting" },
+                { "text": "Laser Engraving" }
+              ]
+            },
+            {
+              "label": "wood",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6261.png?v=1752488683",
+                  "mh": 60
+                }
+              ]
+            },
+            {
+              "label": "capacity",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6262.png?v=1752488683",
+                  "mh": 60
+                }
+              ]
+            },
+            { "label": "stainless", "value": [{ "text": "N/A" }] },
+            {
+              "label": "without",
+              "value": [
+                { "text": "With tray: 100mm" },
+                { "text": "Without tray: 140mm" }
+              ]
+            },
+            {
+              "label": "diameter",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                  "mh": 50
+                },
+                { "text": "40 Oz" }
+              ]
+            },
+            {
+              "label": "speed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                  "mh": 40
+                },
+                { "text": "600" }
+              ]
+            }
+          ],
+          "larger": [
+            {
+              "label": "size",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6261_56ad9c78-059f-413d-9a2a-e417be1e54b4.png?v=1752488943",
+                  "mh": 70
+                }
+              ]
+            },
+            {
+              "label": "working",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List.png?v=1752488943",
+                  "mh": 77
+                }
+              ]
+            },
+            {
+              "label": "passthrough",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6263_f25712db-8993-4ed0-b80b-6cdf81850f52.png?v=1752488943",
+                  "mh": 57
+                },
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6264_d698bf49-0e87-449b-8f28-a391f4ab9585.png?v=1752488943",
+                  "mh": 57
+                }
+              ]
+            }
+          ],
+          "easy": [
+            {
+              "label": "world",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_8c15fe15-2c81-4743-bae7-9e4a8087a22f.png?v=1752487985",
+                  "mh": 48
+                },
+                { "text": "Auto Lifting" }
+              ]
+            },
+            {
+              "label": "camera",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5366_703a9b68-4f5d-4608-ac3d-e2ad1bd7e6a2.png?v=1752487986",
+                  "mh": 48
+                },
+                { "text": "Top-mounted" }
+              ]
+            },
+            {
+              "label": "auto",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "pre",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "quickView",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                  "mh": 56
+                }
+              ]
+            },
+            {
+              "label": "preview1",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "needed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "metal",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "positioning",
+              "value": [{ "text": "Camera Positioning" }]
+            },
+            {
+              "label": "preview2",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ],
+          "accuracy": [
+            { "label": "positioning", "value": [{ "text": "<1 mm, Camera" }] },
+            { "label": "ranging", "value": [{ "text": "0.01 mm, Camera" }] },
+            { "label": "resolution", "value": [{ "text": "500 DPI" }] },
+            { "label": "motion", "value": [{ "text": "≤ 1mm" }] }
+          ],
+          "software": [
+            {
+              "label": "compatibility",
+              "value": [{ "icon": "", "mh": 24 }]
+            },
+            {
+              "label": "lightBurn",
+              "value": [{ "icon": "", "mh": 24 }]
+            },
+            {
+              "label": "operating",
+              "value": [{ "text": "Windows / mac OS / iOS / Andriod" }]
+            },
+            { "label": "connection", "value": [{ "text": "USB / Wi-Fi" }] },
+            {
+              "label": "supported",
+              "value": [
+                {
+                  "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                }
+              ]
+            }
+          ],
+          "general": [
+            {
+              "label": "safety",
+              "value": [{ "text": "21.6'' x 17.7'' x 8.7''" }]
+            },
+            {
+              "label": "dimensions",
+              "value": [{ "text": "Class 1 Laser Safety" }]
+            },
+            {
+              "label": "weight",
+              "value": [{ "text": "30kg" }, { "text": "with rotary" }]
+            },
+            {
+              "label": "power",
+              "value": [{ "text": "40W: 240W" }, { "text": "20W: 168W" }]
+            },
+            {
+              "label": "voltage",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ]
+        },
+        "safety": [
+          {
+            "label": "worried",
+            "value": [
+              { "text": "Certified FDA Class 1 Safety" },
+              { "text": "Fire-Retardant Metal Enclosure" },
+              { "text": "Eye-protecting Cover" },
+              { "text": "Lid-open Stop Design" },
+              { "text": "Tilt Detection" },
+              { "text": "Flame Detection" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Vista",
+      "sections": {
+        "basic": [
+          {
+            "label": "type",
+            "value": [
+              { "text": "10W Diode Laser" },
+              { "text": "2W Infrared Laser (optional)" }
+            ]
+          },
+          {
+            "label": "what",
+            "value": [
+              {
+                "text": "Vista features a 10 W diode laser (with optional 2 W IR module), working with 300+ materials with pixel-precise detail (0.06 × 0.04 mm). Its innovative FlipLaser rotary easily engraves 40 oz tumblers without risers, while the TopView HD camera ensures flawless alignment and minimal waste."
+              }
+            ]
+          }
+        ],
+        "materials": [
+          {
+            "label": "cuttable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Paper" },
+              { "text": "Cardstock" },
+              { "text": "Cardboard" },
+              { "text": "Foam" },
+              { "text": "MDF" },
+              { "text": "Leather" },
+              { "text": "Felt" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          },
+          {
+            "label": "engravable",
+            "value": [
+              { "text": "Wood" },
+              { "text": "Opaque Acrylic" },
+              { "text": "Transparent Acrylic" },
+              { "text": "Leather" },
+              { "text": "Stainless Steel" },
+              { "text": "Aluminum" },
+              { "text": "Plated metal" },
+              { "text": "Paper" },
+              { "text": "MDF" },
+              { "text": "Cardboard" },
+              { "text": "Felt" },
+              { "text": "Rubber" },
+              { "text": "Glass" },
+              { "text": "Plastic" },
+              { "text": "Cork" },
+              { "text": "Ceramic" },
+              { "text": "300+ Compatible Materials" }
+            ]
+          }
+        ],
+        "specification": {
+          "capacity": [
+            {
+              "label": "type",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6142_20c63354-99fd-407d-a70a-29a341dd793c.png?v=1752543981",
+                  "mh": 48
+                },
+                { "text": "10W Diode Laser" }
+              ]
+            },
+            {
+              "label": "mode",
+              "value": [
+                { "text": "Laser Cutting" },
+                { "text": "Laser Engraving" }
+              ]
+            },
+            {
+              "label": "wood",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                  "mh": 60
+                }
+              ]
+            },
+            {
+              "label": "capacity",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                  "mh": 60
+                }
+              ]
+            },
+            { "label": "stainless", "value": [{ "text": "N/A" }] },
+            {
+              "label": "without",
+              "value": [
+                { "text": "With tray: 20 mm" },
+                { "text": "Without tray: 40mm" }
+              ]
+            },
+            {
+              "label": "diameter",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                  "mh": 50
+                },
+                { "text": "40 Oz" }
+              ]
+            },
+            {
+              "label": "speed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                  "mh": 40
+                },
+                { "text": "600" }
+              ]
+            }
+          ],
+          "larger": [
+            {
+              "label": "size",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_60218690-cd96-4ed2-b612-85dc544f56f0.png?v=1752544019",
+                  "mh": 65
+                }
+              ]
+            },
+            {
+              "label": "working",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_60218690-cd96-4ed2-b612-85dc544f56f0.png?v=1752544019",
+                  "mh": 51
+                }
+              ]
+            },
+            {
+              "label": "passthrough",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6122_cffd3aa9-50a6-4751-8a48-70b35697abfb.png?v=1752544019",
+                  "mh": 36
+                }
+              ]
+            }
+          ],
+          "easy": [
+            {
+              "label": "world",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5399_e554baf0-3df0-4e61-b981-1a00bac7600f.png?v=1752544019",
+                  "mh": 48
+                },
+                { "text": "FlipLaser" }
+              ]
+            },
+            {
+              "label": "camera",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5380_b26c90ea-6f30-4e2d-b4bb-50497489a19f.png?v=1752544247",
+                  "mh": 48
+                },
+                { "text": "Top View" }
+              ]
+            },
+            {
+              "label": "auto",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "pre",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "quickView",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                  "mh": 56
+                }
+              ]
+            },
+            {
+              "label": "preview1",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "needed",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "metal",
+              "value": [
+                {
+                  "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                  "mh": 24
+                }
+              ]
+            },
+            {
+              "label": "positioning",
+              "value": [{ "text": "Camera Positioning" }]
+            },
+            {
+              "label": "preview2",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ],
+          "accuracy": [
+            { "label": "positioning", "value": [{ "text": "<1 mm, Camera" }] },
+            { "label": "ranging", "value": [{ "text": "0.01 mm, Camera" }] },
+            { "label": "resolution", "value": [{ "text": "500 DPI" }] },
+            { "label": "motion", "value": [{ "text": "≤ 1mm" }] }
+          ],
+          "software": [
+            {
+              "label": "compatibility",
+              "value": [{ "icon": "", "mh": 24 }]
+            },
+            {
+              "label": "lightBurn",
+              "value": [{ "icon": "", "mh": 24 }]
+            },
+            {
+              "label": "operating",
+              "value": [{ "text": "Windows / mac OS / iOS / Andriod" }]
+            },
+            { "label": "connection", "value": [{ "text": "USB / Wi-Fi" }] },
+            {
+              "label": "supported",
+              "value": [
+                {
+                  "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                }
+              ]
+            }
+          ],
+          "general": [
+            {
+              "label": "safety",
+              "value": [{ "text": "25.2'' x 18.5'' x 6.5''" }]
+            },
+            {
+              "label": "dimensions",
+              "value": [{ "text": "Class 1 Laser Safety" }]
+            },
+            {
+              "label": "weight",
+              "value": [{ "text": "26kg" }, { "text": "with rotary" }]
+            },
+            { "label": "power", "value": [{ "text": "108W" }] },
+            {
+              "label": "voltage",
+              "value": [{ "text": "Smart Camera Preview" }]
+            }
+          ]
+        },
+        "safety": [
+          {
+            "label": "worried",
+            "value": [
+              { "text": "Certified FDA Class 1 Safety" },
+              { "text": "Fire-Retardant Metal Enclosure" },
+              { "text": "Eye-protecting Cover" },
+              { "text": "Lid-open Stop Design" },
+              { "text": "Tilt Detection" },
+              { "text": "Flame Detection" }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

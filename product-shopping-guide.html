@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+</head>
+
+<body>
+    <style>
+        product-shopping-guide {
+            --bg-color: #f4f4f4;
+            --heading-max-w: 730px;
+            --title-color: #181818;
+            --subtitle-color: #181818;
+            --product-swiper-width: 424px;
+            --product-image-mw: 332px;
+            --product-tag-bg: #DCD1FB;
+            --product-tag-color: #000;
+            --add-cart-btn-color: #FAFAFA;
+            --add-cart-btn-bg: #8100F5;
+            --learn-more-btn-color: #8100F5;
+
+            padding: 120px 16px;
+        }
+    </style>
+
+    <product-shopping-guide>
+        <div class="we-container">
+            <!-- center mleft -->
+            <div class="heading center mleft">
+                <div class="header-m title">The Perfect DIY Starter Laser.</div>
+                <div class="body-subtitle subtitle">Beginner-friendly, compact, and bursting with creative sparks — the
+                    ideal
+                    craft laser to explore gifts, hobbies, and hands-on joy.</div>
+            </div>
+            <!-- reversal -->
+            <div class="shopping-wrapper ">
+                <div class="media-wrapper">
+                    <div class="swiper media-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="https://wecreat.com/cdn/shop/files/2_27.png?v=1757401218&width=1000" alt="">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://wecreat.com/cdn/shop/files/2_27.png?v=1757401218&width=1000" alt="">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="https://wecreat.com/cdn/shop/files/2_27.png?v=1757401218&width=1000" alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+                <div class="product-wrapper">
+                    <div class="swiper product-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="product-info">
+                                    <div class="image">
+                                        <img src="https://wecreat.com/cdn/shop/files/vision_pro___11420000_17529a29-f2dc-4b9c-9567-35bebe8d29de.png?v=1757485408&width=600"
+                                            alt="">
+                                    </div>
+                                    <div class="info">
+                                        <div class="title title-l">Vista FlipLaser Engraver and Cutter</div>
+                                        <div class="tag-list">
+                                            <span>Crafter's choice</span>
+                                            <span>Master 300+ Materials</span>
+                                            <span>90° FlipLaser</span>
+                                            <span>3D Preview</span>
+                                            <span>Easy Software</span>
+                                            <span>Compact size with Adorable Color</span>
+                                        </div>
+                                        <div class="dividing"></div>
+                                        <div class="price-wrapper">
+                                            <div class="price title-m">$2,399.99</div>
+                                            <div class="compare_at_price body-lead">$2,899.99</div>
+                                        </div>
+                                        <div class="affirm body-small">
+                                            Starting at $73/mo or 0% APR with. Prequalify now
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-button">
+                                    <button>Add to Cart</button>
+                                    <a href="">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+    </product-shopping-guide>
+    <script>
+        window.customElements.get('product-shopping-guide') || window.customElements.define('product-shopping-guide', class extends HTMLElement {
+            constructor() {
+                super();
+            }
+
+            connectedCallback() {
+                window.addEventListener('DOMContentLoaded', () => {
+                    this.initMediaSwiper()
+                    this.initProductSwiper()
+                })
+            }
+
+            initMediaSwiper() {
+                const el = this.querySelector('.media-swiper')
+                const nextEl = el.querySelector('.swiper-button-next')
+                const prevEl = el.querySelector('.swiper-button-prev')
+                const pagination = el.querySelector('.swiper-pagination')
+                this.mediaSwiper = new Swiper(el, {
+                    navigation: {
+                        nextEl: nextEl,
+                        prevEl: prevEl,
+                    },
+                    pagination: {
+                        el: pagination,
+                    },
+                })
+            }
+
+            initProductSwiper() {
+                const el = this.querySelector('.product-swiper')
+                const nextEl = el.querySelector('.swiper-button-next')
+                const prevEl = el.querySelector('.swiper-button-prev')
+                this.mediaSwiper = new Swiper(el, {
+                    navigation: {
+                        nextEl: nextEl,
+                        prevEl: prevEl,
+                    },
+                })
+            }
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+we-select {
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --options-height: 170px;
+  --select-bg: #ffffff;
+  --border-color:#D4D4D4;
+  --text-size:16px;
+  --input-padding-x:16px;
+  --input-padding-y:12px;
+  --options-padding:8px;
+
+  &::part(we-select) {
+    @apply relative  text-[length:var(--text-size)] leading-[140%] w-full box-border;
+  }
+
+  &::part(we-select__input__wrapper) {
+    @apply flex justify-between bg-[var(--select-bg)] items-center cursor-pointer rounded-[8px] border border-solid border-[var(--border-color)] py-[var(--input-padding-y)] px-[var(--input-padding-x)];
+  }
+
+  &::part(we-select__arrow) {
+    @apply transition-all duration-100;
+  }
+
+  &::part(we-select__arrow)[aria-selected="true"] {
+    @apply rotate-180;
+  }
+
+  &::part(we-select__options__wrapper) {
+    @apply transition-[height] bg-[var(--select-bg)] overflow-hidden scroll-smooth duration-100 ease-in-out flex absolute box-border left-0 border border-solid border-[var(--border-color)] rounded-[8px] w-full;
+
+    &.we-select__options__wrapper--scroll {
+      @apply overflow-auto;
+    }
+  }
+
+  &::part(we-select__options__wrapper)[position="top"] {
+    @apply bottom-0 translate-y-[var(--select-position-top)];
+  }
+
+  &::part(we-select__options__wrapper)[aria-selected="false"] {
+    @apply invisible h-0;
+  }
+
+  &::part(we-select__options__wrapper)[aria-selected="true"] {
+    @apply visible h-[var(--options-height)];
+  }
+
+  &::part(we-select__options__wrapper)[selected-scrool="true"] {
+    @apply overflow-auto;
+  }
+
+  &::part(we-select__options) {
+    @apply flex flex-col p-[var(--options-padding)] w-full box-border h-fit;
+  }
+
+  &::part(we-select__options__item) {
+    @apply p-[var(--options-padding)] box-border hover:bg-[var(--select-hover-bg-color,#D3E7FF)] hover:text-[var(--select-hover-text-color,#000000)] cursor-pointer rounded-[4px] transition-all duration-200;
+  }
+}
+
+we-select[selected-scrool="true"]::part(
+    we-select__options__wrapper
+  )::-webkit-scrollbar {
+  width: 4px;
+}
+we-select[selected-scrool="true"]::part(
+    we-select__options__wrapper
+  )::-webkit-scrollbar-thumb {
+  background-color: #d9d9d9;
+  border-radius: 8px;
+}

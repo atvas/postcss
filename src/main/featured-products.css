@@ -1,0 +1,180 @@
+.container {
+  @apply max-w-[1440px] mx-auto;
+}
+
+.h1 {
+  @apply text-[32px];
+}
+
+.h2 {
+  @apply text-[22px];
+}
+
+/* 服务政策  */
+policy-support {
+  @apply block relative;
+
+  .policy-support_media {
+    img {
+      @apply w-full;
+    }
+  }
+
+  .policy-support_content {
+    @apply absolute top-0 left-0 w-full;
+    background: linear-gradient(rgb(0, 0, 0) 50%, rgba(0, 0, 0, 0));
+  }
+
+  .container {
+    @apply w-full z-[1] px-[1rem] md:max-w-[90%] py-[60px] flex gap-[2rem] flex-col;
+
+    .heading {
+      @apply text-center;
+      h2 {
+        @apply text-[--header-color];
+      }
+    }
+
+    .policy-support__list {
+      @apply w-full grid md:grid-cols-2 xl:grid-cols-4 gap-[0.75rem] md:gap-[1rem] xl:gap-[1.5rem] rounded-[1rem];
+
+      .policy-support__item {
+        @apply grid-cols-1 flex items-end justify-between no-underline bg-[--box-bg] p-[1rem] md:p-[1.5rem] rounded-[0.75rem] xl:aspect-[315/140] min-h-[110px] xl:min-h-full xl:h-auto;
+
+        p {
+          @apply text-[--box-color]; 
+        }
+
+        .icon {
+          @apply transition-all duration-500 ease-in md:size-[32px] size-[24px] bg-[#cac9c7] rounded-[50%] flex justify-center items-center;
+
+          svg {
+            @apply size-[18px];
+            path {
+              @apply transition-all duration-500 ease-in;
+            }
+          }
+        }
+
+        &:hover {
+          .icon {
+            @apply bg-[#000];
+
+            path {
+              @apply fill-[#fff];
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 产品特色 */
+featured-products {
+  @apply block bg-[--bg-color];
+
+  .swiper {
+    @apply relative;
+  }
+
+  .swiper-slide {
+    @apply relative;
+
+    img,
+    video {
+      @apply w-full h-full object-cover object-center min-h-[280px] absolute top-0 left-0 opacity-0 transition-all ease-in-out duration-500;
+
+      &.active {
+        @apply relative opacity-100;
+      }
+    }
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    @apply bg-[rgba(255,255,255,0.16)] size-[36px] md:size-[46px] rounded-[50px] font-bold;
+    --swiper-navigation-size: 18px;
+    --swiper-navigation-color: #fff;
+
+    @media (max-width: 768px) {
+      --swiper-navigation-size: 16px;
+    }
+  }
+
+  .featured-products__options {
+    @apply w-full z-[5] flex flex-col gap-[1rem] py-[1rem];
+    background: linear-gradient(to bottom, transparent 0%, #000000 100%);
+
+    .wrapper {
+      @apply px-[3rem] overflow-auto w-full flex text-[--options-color] gap-[3rem] md:gap-[5rem] md:justify-center relative pb-[1rem];
+
+      &::-webkit-scrollbar {
+        @apply hidden;
+      }
+
+      .item {
+        @apply relative cursor-pointer  text-nowrap uppercase;
+      }
+    }
+
+    .bottom-bar {
+      @apply w-full h-[1px] content-[''] mt-[-1rem];
+      background:
+        linear-gradient(
+          90deg,
+          #000000e6 0,
+          #0000003d 10.27%,
+          #0000003d 89.65%,
+          #000000e6 100%
+        ),
+        var(--divider-bg-color, #ffffff29);
+    }
+
+    .progress-bar {
+      @apply absolute left-0 w-[--width] h-[1px] content-[''] bottom-0 transition-all ease-in-out duration-300;
+      background: linear-gradient(90deg, #ff171700 0%, var(--main-color) 100%);
+
+      &::after {
+        @apply absolute right-0 bottom-0 w-[60px] h-[3px] bg-[--main-color] content-[''] rounded-[50px];
+        transform: translateX(50%);
+      }
+    }
+
+    .color-options__wrapper {
+      @apply flex-col items-center justify-center gap-[0.5rem] hidden;
+
+      &.active {
+        @apply flex;
+      }
+
+      .color-options {
+        @apply bg-[#ffffff29] p-[8px] flex gap-[8px] z-[8] rounded-[50px];
+
+        .item {
+          @apply size-[28px] md:size-[32px] flex justify-center items-center;
+
+          span {
+            @apply block size-[50%] bg-[--color] rounded-[50%] cursor-pointer transition-all ease-in-out duration-500;
+          }
+
+          &.active {
+            span {
+              @apply size-full;
+            }
+          }
+        }
+      }
+
+      .color-names {
+        .item {
+          @apply hidden;
+
+          &.active {
+            @apply block text-[12px] text-[#ffffff60];
+          }
+        }
+      }
+    }
+  }
+}

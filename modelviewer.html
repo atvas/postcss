@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+
+</head>
+
+
+<body>
+    <section class="h-[100vh]"></section>
+    <section class="py-[120px]">
+        <div class="we-container aspect-square">
+            <model-viewer id="model" class="size-[800px] mx-auto relative" tone-mapping="aces" autoplay
+                alt="Neil Armstrong's Spacesuit from the Smithsonian Digitization Programs Office and National Air and Space Museum"
+                src="./9facab91-fb93-469b-a6ba-b8c34294dbeb.glb" ar shadow-intensity="1" camera-controls loading="lazy"
+                touch-action="pan-y">
+                <div class="mask absolute top-0 left-0 w-full h-full bg-white/20 backdrop-blur flex justify-center items-center">
+                    <div class="progress font-mono text-[32px]">0%</div>
+                </div>
+            </model-viewer>
+        </div>
+    </section>
+    <!-- Use it like any other HTML element -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <script>
+        const modelViewer = document.querySelector('#model');
+        // 开始加载回调
+        modelViewer.addEventListener('progress', (event) => {
+            if (event.detail.totalProgress) {
+                const progress = event.detail.totalProgress * 100;
+                modelViewer.querySelector('.progress').innerHTML = `${progress.toFixed(0)}%`;
+            }
+        });
+
+        // 加载完成回调
+        modelViewer.addEventListener('load', (ev) => {
+            console.log('模型加载完成');
+            modelViewer.querySelector('.mask').style.display = 'none';
+        });
+    </script>
+</body>
+
+</html>

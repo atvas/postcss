@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+<body>
+    
+    <div style="height: 20vh;"></div>
+
+    <section style="padding: var(--spacer9) 16px;display: flex;justify-content: center;">
+        <div style="max-width: 400px;width: 100%;" is="we-product">
+            <we-select style="" option='[{"label":"P2 / White / P2 Versatile Bundle","value":45865569485039},{"label":"P2 / White / P2 All-in-1 Bundle","value":45988212572399},{"label":"P2 / White / P2 + F1 Productive Duo","value":45988212605167}]'>
+            </we-select>
+        </div>
+
+    </section>
+
+    <script>
+        window.customElements.get("we-product") || window.customElements.define("we-product",class extends HTMLDivElement{
+            constructor(){
+                super()
+            }
+            connectedCallback(){
+                this.querySelector('we-select').addEventListener('change', (e) => {
+                    const value = e.detail.value
+                    console.log(value);  
+                })
+            }
+ 
+        }, { extends: 'div'})
+
+
+        window.customElements.get("we-select") || window.customElements.define("we-select",class extends HTMLElement{
+            constructor(){
+                super()
+                this.option = JSON.parse(this.getAttribute('option'))
+                this.currentValue = this.option[0].value
+                this.attachShadow({mode:'open'})
+                this._initSelect = this._initSelect.bind(this)
+                this._initSelect()
+            }
+
+            connectedCallback(){
+                // 监听页面点击 关闭
+                document.addEventListener('click', (e) => {
+                    if(!this.contains(e.target) && this.getAttribute('aria-selected') === 'true'){
+                        this.setAttribute('aria-selected', 'false')
+                    }
+                })
+            }
+
+            _initSelect(){
+                this.shadowRoot.innerHTML = `
+                    <div class="we-select" part="we-select">
+                        <div class="we-select__input__wrapper" part="we-select__input__wrapper">
+                            <div class="we-select__input" part="we-select__input">
+                                ${this.option[0].label}
+                            </div>
+                            <svg part="we-select__arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 8.25L12 15.75L19 8.25" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+
+                        <div class="we-select__options__wrapper" part="we-select__options__wrapper">
+                            <div class="we-select__options" part="we-select__options">
+                                ${
+                                    this.option.map(item => {
+                                        return `
+                                            <div class="we-select__options__item" part="we-select__options__item" value="${item.value}">${item.label}</div>
+                                        `
+                                    }).join('')
+                                }
+                            </div>
+                        </div>
+                    </div>
+                `
+
+                const optionsHeight = this.shadowRoot.querySelector('.we-select__options').offsetHeight
+                const optionsHeightDefault = getComputedStyle(this).getPropertyValue('--options-height').trim().replace('px','');
+
+                if (optionsHeightDefault == 'auto' || Number(optionsHeightDefault) >= optionsHeight) {
+                    this.shadowRoot.querySelector('.we-select__options__wrapper').style.setProperty('--options-height', `${optionsHeight}px`)
+                    this.optionsHeight = optionsHeight
+                }else{
+                    this.setAttribute('selected-scrool', 'true')
+                }
+
+                this.setAttribute('aria-selected', 'false')
+                this.selectInput = this.shadowRoot.querySelector('.we-select__input__wrapper')          
+                this.selectOptions = this.shadowRoot.querySelectorAll('.we-select__options__item')
+                this.selectInput.addEventListener('click', this._toggleOptions.bind(this))
+                Array.from(this.selectOptions).forEach(item => {
+                    item.addEventListener('click',this._changeSelect.bind(this))
+                })
+
+            }
+
+            // 展开关闭下拉框
+            _toggleOptions(){
+                if (this.getAttribute('aria-selected') == 'false' && !this._getDistanceBottom()) {
+                    const selectInputHeight = this.shadowRoot.querySelector('.we-select__input__wrapper').offsetHeight
+                    this.style.setProperty('--select-position-top', `-${selectInputHeight}px`)
+                    this.setAttribute('position', 'top')
+                }
+                this.setAttribute('aria-selected', this.getAttribute('aria-selected') === 'true' ? 'false' : 'true')
+            }
+
+            // 获取距离可视区域底部的距离
+            _getDistanceBottom(){
+                const rect = this.getBoundingClientRect()
+                const distanceBottom = window.innerHeight - rect.bottom
+                const optionsHeightDefault = getComputedStyle(this).getPropertyValue('--options-height').trim().replace('px','') == 'auto' ? this.optionsHeight : Number(getComputedStyle(this).getPropertyValue('--options-height').trim().replace('px',''));
+                return distanceBottom > optionsHeightDefault
+            }
+
+            _changeSelect(e){
+                const value = e.target.getAttribute('value')
+                this.setAttribute('aria-selected', 'false')
+                if (this.currentValue === value) return
+                this.shadowRoot.querySelector('.we-select__input').innerText = e.target.innerText
+                this.currentValue = value                
+                this.dispatchEvent(new CustomEvent('change', {
+                    detail: {
+                        value: value
+                    }
+                }))
+            }
+        })
+
+    </script>
+</body>
+</html>

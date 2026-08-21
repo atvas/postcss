@@ -1,0 +1,33 @@
+{% assign pay_icons = 'visa,master,express,discover,shop_pay,paypal,affirm,apple_pay,google_pay' | split: ',' %}
+<div class="product-pay">
+  <div class="title" style="font-size: 18px;font-weight: 700;margin-bottom: 8px;">Pay with Ease :</div>
+  <div class="pay-type-list" style="display: flex;gap: 8px;flex-wrap: wrap;">
+    {% for icon in pay_icons %}
+      {% render 'icon', with: icon %}
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const faqListItemAll = document.querySelectorAll('.faq-list .faq-item');
+    faqListItemAll.forEach((item) => {
+      item.addEventListener('click', () => {
+        const parentLevel2 = item.parentNode;
+        const parentLevel1 = parentLevel2.parentNode;
+        const level2Siblings = Array.from(parentLevel1.children);
+        level2Siblings.forEach((bro) => {
+          if (bro !== parentLevel2) {
+            const broItem = bro.querySelector('.faq-item');
+            const summary = bro.querySelector('summary');
+            if (broItem && summary) {
+              broItem.classList.remove('has-opened');
+              broItem.removeAttribute('open');
+              summary.setAttribute('aria-expanded', false);
+            }
+          }
+        });
+      });
+    });
+  });
+</script>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Document</title>
+  <link rel="stylesheet" href="./dist/idnex.css" />
+  <link rel="stylesheet" href="./dist/styles.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.0/dist/cdn.min.js"></script>
+</head>
+
+<style>
+  user-endorsement {
+    padding: var(--spacer9) 16px;
+  }
+</style>
+
+<body>
+  <user-endorsement class="user-endorsement">
+    <div class="we-container">
+      <div class="user-endorsement__heading">
+        <div class="header-l">Amazing Crafts from First-timers to Pro Creators.</div>
+      </div>
+      <div class="user-endorsement__wrapper">
+        <div class="swiper user-endorsement__swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="media-wrapper">
+                <video muted loop
+                  src="https://cdn.shopify.com/videos/c/vp/0028f761a49646d5abb2bc0f13efc585/0028f761a49646d5abb2bc0f13efc585.HD-1080p-7.2Mbps-56858642.mp4"></video>
+              </div>
+              <div class="content-wrapper">
+                <div class="user-info">
+                  <img src="https://wecreat.com/cdn/shop/files/Angie_Holden_-_YouTube.png?v=1721964309&width=96" alt="">
+                  <div class="body-base name">@Dark Horse Workshop</div>
+                </div>
+                <div class="bottom-info">
+                  <div class="body-base">
+                    It that is really simple and easy to understand and it did exactly what I wanted it to do very
+                    quickly.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"> </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+    </div>
+  </user-endorsement>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      window.customElements.get('user-endorsement') || window.customElements.define('user-endorsement', class extends HTMLElement {
+        constructor() {
+          super();
+          this.initSwiper = this.initSwiper.bind(this);
+        }
+        connectedCallback() {
+          this.initSwiper()
+          this.handleVideoPlay()
+        }
+
+        handleVideoPlay() {
+          const slides = this.querySelectorAll('.swiper-slide')
+          slides.forEach(slide => {
+            const video = slide.querySelector('video')
+            if (video) {
+              slide.addEventListener('mouseover', () => {
+                video.play()
+              })
+              slide.addEventListener('mouseout', () => {
+                video.pause();
+                video.currentTime = 0;
+              });
+            }
+          })
+        }
+
+        initSwiper() {
+          const el = this.querySelector('.user-endorsement__swiper');
+          const nextEl = this.querySelector('.swiper-button-next');
+          const prevEl = this.querySelector('.swiper-button-prev');
+          const paginationEl = this.querySelector('.swiper-pagination');
+          const _this = this;
+          this.swiper = new Swiper(el, {
+            slidesPerView: "auto",
+            spaceBetween: 16,
+            slidesPerGroup: 1,
+            navigation: {
+              nextEl: nextEl,
+              prevEl: prevEl
+            },
+            pagination: {
+              el: paginationEl,
+              clickable: true
+            },
+            breakpoints: {
+              768: {
+                loop: true,
+                centeredSlides: true,
+              }
+            },
+            on: {
+              init: function () {
+                if (window.innerWidth < 768) {
+                  const activeSlide = this.slides[this.activeIndex];
+                  const activeVideo = activeSlide.querySelector('video');
+
+                  activeVideo.play().catch(error => {
+                    console.error('视频播放失败:', error);
+                  });
+                }
+              }
+            }
+          });
+
+          this.swiper.on('slideChangeTransitionEnd', function () {
+            if (window.innerWidth < 768) {
+              const slides = this.slides;
+              slides.forEach(slide => {
+                const video = slide.querySelector('video');
+                if (video) {
+                  video.pause();
+                  video.currentTime = 0; // 视频回到开头
+                }
+              });
+
+              const activeSlide = this.slides[this.activeIndex];
+              const activeVideo = activeSlide.querySelector('video');
+              if (activeVideo) {
+                activeVideo.play().catch(error => {
+                  console.error('视频播放失败:', error);
+                });
+              }
+            }
+          });
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./dist/idnex.css">
+  <link rel="stylesheet" href="./dist/styles.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+</head>
+
+<style>
+  feed-scroll {
+    padding: var(--spacer7) 16px;
+  }
+</style>
+
+<feed-scroll style="
+      --section-bg:#f5f5f5;
+      --h-title-color:#181818;
+      --h-desc-color:#666666;
+      --swiper-col:3;
+      --block-bg:#ffffff;
+      --block-title-color:#181818;
+      --block-desc-color:#666666;
+    ">
+  <div class="we-container">
+    <div class="feed-scroll__heading center">
+      <h2 class="title header-l">The Go-To Laser for Growing Makers</h2>
+      <p class="desc title-l">Portable dual-laser power for precise metal engraving and creative growth.</p>
+    </div>
+
+    <!-- slide-not-bg -->
+    <div class="feed-scroll__swiper swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://wecreat.com/cdn/shop/files/single_9da56b52-4635-4d03-8881-d8e137c74c36.jpg?v=1765450200&width=1600"
+              alt="">
+          </div>
+          <div class="info">
+            <div class="title title-l">High Load Capacity</div>
+            <div class="msg body-subtitle">Supports up to 10KG for stable handling of heavier materials and batch
+              setups.</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://wecreat.com/cdn/shop/files/single_9da56b52-4635-4d03-8881-d8e137c74c36.jpg?v=1765450200&width=1600"
+              alt="">
+          </div>
+          <div class="info">
+            <div class="title title-l">High Load Capacity</div>
+            <div class="msg body-subtitle">Supports up to 10KG for stable handling of heavier materials and batch
+              setups.</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://wecreat.com/cdn/shop/files/single_9da56b52-4635-4d03-8881-d8e137c74c36.jpg?v=1765450200&width=1600"
+              alt="">
+          </div>
+          <div class="info">
+            <div class="title title-l">High Load Capacity</div>
+            <div class="msg body-subtitle">Supports up to 10KG for stable handling of heavier materials and batch
+              setups.</div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://wecreat.com/cdn/shop/files/single_9da56b52-4635-4d03-8881-d8e137c74c36.jpg?v=1765450200&width=1600"
+              alt="">
+          </div>
+          <div class="info">
+            <div class="title title-l">High Load Capacity</div>
+            <div class="msg body-subtitle">Supports up to 10KG for stable handling of heavier materials and batch
+              setups.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</feed-scroll>
+
+<body>
+  <script>
+    window.customElements.get('feed-scroll') ||
+      window.customElements.define(
+        'feed-scroll',
+        class extends HTMLElement {
+          connectedCallback() {
+            const swiper = new Swiper(this.querySelector('.swiper'), {
+              slidesPerView: 'auto',
+              spaceBetween: 16,
+              speed:750
+            });
+          }
+        }
+      );
+  </script>
+</body>
+
+</html>

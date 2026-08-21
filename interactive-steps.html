@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+    <link rel="stylesheet" href="./dist/styles.min.css" />
+</head>
+
+<body>
+    <style>
+        interactive-steps {
+            padding: var(--spacer9) 16px;
+            --bg-color: #fff;
+            --title-color:#181818;
+            --subtitle-color: #666666;
+            --item-text-color: #fff;
+            --item-min-height: 380px;
+            --item-mask: linear-gradient(180deg,
+                    rgba(0, 0, 0, 0) 61.06%,
+                    rgba(0, 0, 0, 0.8) 100%);
+        }
+    </style>
+
+    <interactive-steps class="interactive-steps">
+        <div class="we-container">
+            <div class="interactive-steps__heading">
+                <div class="title header-l">Easy to Start. Easy to Create.</div>
+                <div class="subtitle title-l">No experience needed. Set up and start creating in just three simple
+                    steps.</div>
+            </div>
+            <div class="interactive-steps__tab">
+                <div class="item active">01_Place Your Material</div>
+                <div class="item">01_Place Your Material</div>
+                <div class="item">01_Place Your Material</div>
+            </div>
+            <div class="interactive-steps__list">
+                <div class="item active">
+                    <div class="content">
+                        <div class="steps header-m">01</div>
+                        <div class="title">Place Your Material</div>
+                    </div>
+                    <div class="media">
+                        <video muted playsinline
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/7f7717c041694d47915ade3bd09e475e/7f7717c041694d47915ade3bd09e475e.HD-1080p-2.5Mbps-64424508.mp4?v=0"></video>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <div class="steps header-m">01</div>
+                        <div class="title">Place Your Material</div>
+                    </div>
+                    <div class="media">
+                        <video muted playsinline
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/7f7717c041694d47915ade3bd09e475e/7f7717c041694d47915ade3bd09e475e.HD-1080p-2.5Mbps-64424508.mp4?v=0"></video>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="content">
+                        <div class="steps header-m">01</div>
+                        <div class="title">Place Your Material</div>
+                    </div>
+                    <div class="media">
+                        <video muted playsinline
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/7f7717c041694d47915ade3bd09e475e/7f7717c041694d47915ade3bd09e475e.HD-1080p-2.5Mbps-64424508.mp4?v=0"></video>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </interactive-steps>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            window.customElements.get('interactive-steps') || window.customElements.define('interactive-steps', class extends HTMLElement {
+                constructor() {
+                    super();
+                }
+
+                connectedCallback() {
+                    const isMobile = () => window.innerWidth < 768;
+
+                    const listItems = this.querySelectorAll('.interactive-steps__list .item');
+                    const tabItems = this.querySelectorAll('.interactive-steps__tab .item');
+
+                    const playVideo = (item) => {
+                        const video = item.querySelector('video');
+                        if (!video) return;
+                        video.currentTime = 0;
+                        video.play().catch(() => {});
+                    };
+
+                    const pauseVideo = (item) => {
+                        const video = item.querySelector('video');
+                        if (!video) return;
+                        video.pause();
+                        video.currentTime = 0;
+                    };
+
+                    const pauseAll = () => {
+                        listItems.forEach(item => pauseVideo(item));
+                    };
+
+                    const clearActive = () => {
+                        listItems.forEach(item => item.classList.remove('active'));
+                        tabItems.forEach(tab => tab.classList.remove('active'));
+                    };
+
+                    const activateItem = (index) => {
+                        listItems.forEach((item, i) => {
+                            if (i === index) {
+                                item.classList.add('active');
+                                playVideo(item);
+                            } else {
+                                item.classList.remove('active');
+                                pauseVideo(item);
+                            }
+                        });
+                        tabItems.forEach((tab, i) => {
+                            tab.classList.toggle('active', i === index);
+                        });
+                    };
+
+                    // PC: hover 播放对应视频
+                    listItems.forEach((item, index) => {
+                        item.addEventListener('mouseenter', () => {
+                            if (isMobile()) return;
+                            activateItem(index);
+                        });
+                        item.addEventListener('mouseleave', () => {
+                            if (isMobile()) return;
+                            pauseVideo(item);
+                            item.classList.remove('active');
+                        });
+                    });
+
+                    // 移动端: tab 切换
+                    tabItems.forEach((tab, index) => {
+                        tab.addEventListener('click', () => {
+                            if (!isMobile()) return;
+                            activateItem(index);
+
+                            // tab 滚动居中
+                            const tabContainer = this.querySelector('.interactive-steps__tab');
+                            if (tabContainer) {
+                                const tabRect = tab.getBoundingClientRect();
+                                const containerRect = tabContainer.getBoundingClientRect();
+                                const scrollOffset = tab.offsetLeft - containerRect.width / 2 + tabRect.width / 2;
+                                tabContainer.scrollTo({ left: scrollOffset, behavior: 'smooth' });
+                            }
+                        });
+                    });
+
+                    // 响应式切换时重置状态
+                    let lastIsMobile = isMobile();
+                    window.addEventListener('resize', () => {
+                        const mobile = isMobile();
+                        if (mobile === lastIsMobile) return;
+                        lastIsMobile = mobile;
+
+                        pauseAll();
+                        clearActive();
+
+                        if (mobile) {
+                            // 切换到移动端：激活第一项
+                            activateItem(0);
+                        }
+                    });
+
+                    // 移动端默认第一个视频自动播放
+                    if (isMobile()) {
+                        activateItem(0);
+                    }
+                }
+
+            })
+        });
+    </script>
+</body>
+
+</html>

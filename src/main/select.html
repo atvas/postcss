@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 300px;
+            height: 100px;
+            overflow: hidden;
+            border: 2px dashed #aaa;
+            padding: 20px;
+            position: relative;
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <custom-select id="fruit-select"
+            options='[{"label":"苹果","value":"apple"},{"label":"香蕉","value":"banana"},{"label":"橙子","value":"orange"}]'
+            value="banana">
+        </custom-select>
+        <custom-select id="fruit-select"
+            options='[{"label":"苹果","value":"apple"},{"label":"香蕉","value":"banana"},{"label":"橙子","value":"orange"}]'
+            value="banana">
+        </custom-select>
+        <custom-select id="fruit-select"
+            options='[{"label":"苹果","value":"apple"},{"label":"香蕉","value":"banana"},{"label":"橙子","value":"orange"}]'
+            value="banana">
+        </custom-select>
+    </div>
+    <script>
+        class CustomSelect extends HTMLElement {
+            constructor() {
+                super();
+                this.attachShadow({ mode: 'open' });
+
+                this._options = [];
+                this._value = '';
+                this._selectedIndex = -1;
+                this._dropdownEl = null;
+
+                this.handleToggle = this.handleToggle.bind(this);
+                this.handleOptionClick = this.handleOptionClick.bind(this);
+                this.handleOutsideClick = this.handleOutsideClick.bind(this);
+                this.handleKeyboard = this.handleKeyboard.bind(this);
+                this.updateDropdownPosition = this.updateDropdownPosition.bind(this);
+            }
+
+            static get observedAttributes() {
+                return ['options', 'value'];
+            }
+
+            connectedCallback() {
+                this.render();
+                window.addEventListener('scroll', this.updateDropdownPosition, true);
+                window.addEventListener('resize', this.updateDropdownPosition);
+                document.addEventListener('click', this.handleOutsideClick);
+            }
+
+            disconnectedCallback() {
+                document.removeEventListener('click', this.handleOutsideClick);
+                window.removeEventListener('scroll', this.updateDropdownPosition, true);
+                window.removeEventListener('resize', this.updateDropdownPosition);
+                if (this._dropdownEl) {
+                    document.body.removeChild(this._dropdownEl);
+                }
+            }
+
+            attributeChangedCallback(name, oldVal, newVal) {
+                if (name === 'options') {
+                    try {
+                        this._options = JSON.parse(newVal);
+                    } catch {
+                        this._options = [];
+                    }
+                }
+                if (name === 'value') {
+                    this._value = newVal;
+                }
+                this.render();
+            }
+
+            get value() {
+                return this._value;
+            }
+
+            set value(newVal) {
+                this._value = newVal;
+                this.setAttribute('value', newVal);
+                this.render();
+            }
+
+            render() {
+                const selectedOption = this._options.find(opt => opt.value === this._value);
+                this._selectedIndex = this._options.findIndex(opt => opt.value === this._value);
+
+                this.shadowRoot.innerHTML = `
+          <style>
+            :host {
+              display: block;
+              width: 100%;
+              height: fit-content
+            }
+            .trigger {
+              width: 100%;
+              padding: 10px;
+              box-sizing: border-box;
+              border: 1px solid #ccc;
+              border-radius: 4px;
+              background: #fff;
+              cursor: pointer;
+              user-select: none;
+            }
+          </style>
+          <div class="trigger" tabindex="0">${selectedOption ? selectedOption.label : '请选择'}</div>
+        `;
+
+                const trigger = this.shadowRoot.querySelector('.trigger');
+                trigger.addEventListener('click', this.handleToggle);
+                trigger.addEventListener('keydown', this.handleKeyboard);
+
+                // 初次创建浮动下拉框
+                if (!this._dropdownEl) {
+                    this._dropdownEl = document.createElement('div');
+                    this._dropdownEl.style.position = 'absolute';
+                    this._dropdownEl.style.border = '1px solid #ccc';
+                    this._dropdownEl.style.background = '#fff';
+                    this._dropdownEl.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+                    this._dropdownEl.style.borderRadius = '4px';
+                    this._dropdownEl.style.zIndex = '1000';
+                    this._dropdownEl.style.maxHeight = '200px';
+                    this._dropdownEl.style.overflowY = 'auto';
+                    this._dropdownEl.style.display = 'none';
+                    document.body.appendChild(this._dropdownEl);
+                }
+
+                // 更新下拉内容
+                this._dropdownEl.innerHTML = this._options.map((opt, index) => `
+          <div class="option" data-value="${opt.value}" data-index="${index}"
+               style="padding: 10px; cursor: pointer; background: ${opt.value === this._value ? '#f0f0f0' : '#fff'}">
+            ${opt.label}
+          </div>
+        `).join('');
+
+                // 绑定下拉项点击事件
+                this._dropdownEl.querySelectorAll('.option').forEach(opt =>
+                    opt.addEventListener('click', this.handleOptionClick)
+                );
+
+                this.updateDropdownPosition();
+            }
+
+            handleToggle(e) {
+                e.stopPropagation();
+                const isOpen = this._dropdownEl.style.display === 'block';
+                this._dropdownEl.style.display = isOpen ? 'none' : 'block';
+                if (!isOpen) this.updateDropdownPosition();
+            }
+
+            handleOptionClick(e) {
+                const value = e.currentTarget.dataset.value;
+                this.value = value;
+                this._dropdownEl.style.display = 'none';
+                this.dispatchEvent(new CustomEvent('change', { detail: { value } }));
+            }
+
+            handleOutsideClick(e) {
+                if (!this.contains(e.target) && !this._dropdownEl.contains(e.target)) {
+                    this._dropdownEl.style.display = 'none';
+                }
+            }
+
+            handleKeyboard(e) {
+                const max = this._options.length - 1;
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    this._selectedIndex = this._selectedIndex < max ? this._selectedIndex + 1 : 0;
+                    this.value = this._options[this._selectedIndex].value;
+                } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    this._selectedIndex = this._selectedIndex > 0 ? this._selectedIndex - 1 : max;
+                    this.value = this._options[this._selectedIndex].value;
+                } else if (e.key === 'Enter') {
+                    e.preventDefault();
+                    this._dropdownEl.style.display = 'none';
+                    this.dispatchEvent(new CustomEvent('change', { detail: { value: this._value } }));
+                } else if (e.key === 'Escape') {
+                    this._dropdownEl.style.display = 'none';
+                }
+            }
+
+            updateDropdownPosition() {
+                const rect = this.getBoundingClientRect();
+                this._dropdownEl.style.top = `${rect.bottom + window.scrollY}px`;
+                this._dropdownEl.style.left = `${rect.left + window.scrollX}px`;
+                this._dropdownEl.style.width = `${rect.width}px`;
+            }
+        }
+
+        customElements.define('custom-select', CustomSelect);
+
+        function alertSelected() {
+            const val = document.getElementById('fruit-select').value;
+            alert('选中值: ' + val);
+        }
+
+        // 示例：监听变化
+        document.getElementById('fruit-select').addEventListener('change', (e) => {
+            console.log('选中值:', e.detail.value);
+        });
+    </script>
+</body>
+
+</html>

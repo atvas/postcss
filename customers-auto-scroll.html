@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Roboto", sans-serif;
+        }
+
+        .page-width {
+            margin: 0 auto;
+            max-width: 1500px;
+            padding: 0 40px;
+        }
+
+        @media (max-width:768px) {
+            .page-width {
+                padding: 0 12px;
+            }
+        }
+    </style>
+    <style>
+        product-marketing-card {
+            display: block;
+            padding: 120px 0;
+            background: #000;
+            --swiper-navigation-size: 16px;
+            --swiper-navigation-color: #fff;
+            --title-color: #fff;
+            --desc-color: #ccc;
+        }
+
+        product-marketing-card .heading {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 32px auto;
+        }
+
+        product-marketing-card .title {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--title-color);
+        }
+
+        product-marketing-card .swiper-button-next,
+        product-marketing-card .swiper-button-prev {
+            width: 36px;
+            height: 36px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 50%;
+            font-weight: 700;
+        }
+
+        product-marketing-card .desc {
+            font-size: 18px;
+            color: var(--desc-color);
+            line-height: 1.35;
+            margin-top: 16px;
+        }
+
+        product-marketing-card img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        product-marketing-card .scenario-swiper {
+            max-height: 660px;
+            border-radius: 18px;
+            overflow: hidden;
+        }
+
+        product-marketing-card .scenario-swiper .swiper-slide {
+            min-height: 380px;
+        }
+
+        product-marketing-card .scenario-swiper .swiper-slide img {
+            height: 100%;
+            width: auto;
+        }
+
+        @media (max-width: 980px) {
+            product-marketing-card {
+                padding: 80px 0;
+            }
+
+            product-marketing-card .title {
+                font-size: 24px;
+            }
+
+            product-marketing-card .desc {
+                font-size: 16px;
+                margin-top: 12px;
+            }
+        }
+
+        @media(max-width: 768px) {
+            product-marketing-card .page-width {
+                padding: 0;
+            }
+
+            product-marketing-card .scenario-swiper {
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <product-marketing-card>
+        <div class="page-width">
+            <div class="heading">
+                <div class="title">
+                    Effortless climbs, every time
+                </div>
+                <div class="desc">
+                    Fiido C21 blends city style with gravel performance in a lightweight 38.5 lbs frame. Hidden battery,
+                    torque sensor, 9-speed gears — it looks like a regular bike, but powers you up every hill with ease
+                </div>
+            </div>
+            <div class="scenario-swiper swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="https://wecreat.com/cdn/shop/files/image_6acbf874-c5a3-44df-b123-750fa21fcf86.png?v=1744705933&width=1400"
+                            alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://wecreat.com/cdn/shop/files/image_18a9e6e7-c0ba-4aef-b594-176f94797ab1.png?v=1744705803&width=1400"
+                            alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://wecreat.com/cdn/shop/files/wecreat_vista-2589_1f131830-d23c-4c84-a8fb-f8c0f93eebab.png?v=1744714453&width=1400"
+                            alt="">
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </product-marketing-card>
+
+
+
+    <script>
+        window.customElements.get('product-marketing-card') || customElements.define('product-marketing-card', class extends HTMLElement {
+            constructor() {
+                super();
+            }
+            connectedCallback() {
+                if (document.readyState !== 'loading') {
+                    this.initSwiper();
+                } else {
+                    document.addEventListener('DOMContentLoaded', () => {
+                        this.initSwiper()
+                    });
+                }
+            }
+
+            initSwiper() {
+                const scenarioSwiper = this.querySelector('.scenario-swiper');
+                const scenarioSwiperNext = scenarioSwiper.querySelector('.swiper-button-next');
+                const scenarioSwiperPrev = scenarioSwiper.querySelector('.swiper-button-prev');
+                const swiper = new Swiper(scenarioSwiper, {
+                    loop: true,
+                    navigation: {
+                        nextEl: scenarioSwiperNext,
+                        prevEl: scenarioSwiperPrev,
+                    }
+                });
+            }
+        });
+    </script>
+
+
+</body>
+
+</html>

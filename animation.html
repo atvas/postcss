@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./dist/idnex.css">
+  <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+  <div style="height: 110vh;background: #000000;"></div>
+
+  <section class="bg-black pb-[100px]">
+      <div class="we-container">
+          <img src="https://www.apple.com/v/macbook-pro/ar/images/overview/themes/security/security__f2fnl53rrram_large.jpg" alt="">
+      </div>
+  </section>
+
+  <section class="bg-black">
+      <div class="we-container max-w-[980px]">
+          <div class="text-[21px] font-bold  max-w-[653px] text-[#86868b] we-animate__text"><span class="text-white">Security starts with Apple silicon </span>and extends to the macOS architecture. This deep integration of hardware and software along with automatic software updates helps keep MacBook Pro stable and protected for the long term. The security architecture also powers features such as Touch ID, Find My, and advanced defenses that protect against viruses and malware.</div>
+      </div>
+  </section>
+
+  <section class="bg-black text-[#86868b] pt-[60px] section3">
+      <div class="we-container max-w-[980px]">
+          <div class="list grid grid-cols-3 gap-[40px] we-animate__text">
+              <div class="item flex flex-col pt-[30px]">
+                  <img class="w-[40px] h-[56px]" src="https://www.apple.com/v/macbook-pro/ar/images/overview/themes/security/icon_touch_id__ep3tqar54kuq_large.png" alt="">
+                  <div class="text-[21px] font-bold"><span class="text-white">Touch ID.</span> Unlock your Mac, sign in to apps, and make secure payments with your fingertip. The Secure Enclave keeps your fingerprint data safe.</div>
+              </div>
+              <div class="item flex flex-col pt-[30px]">
+                  <img class="w-[40px] h-[56px]" src="https://www.apple.com/v/macbook-pro/ar/images/overview/themes/security/icon_find_my__e96jmbqi5eq2_large.png" alt="">
+                  <div class="text-[21px] font-bold"><span class="text-white">Find My.</span> Locate your misplaced MacBook Pro and remotely lock or erase it if needed.</div>
+              </div>
+              <div class="item flex flex-col pt-[30px]">
+                  <img class="w-[32px] h-[56px]" src="https://www.apple.com/v/macbook-pro/ar/images/overview/themes/security/icon_file_vault__dkpb30h87moi_large.png" alt="">
+                  <div class="text-[21px] font-bold"><span class="text-white">FileVault.</span> Encrypt and protect your files and data without having to think about it.</div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <div style="height: 60vh;background: #000000;"></div>
+  <script>
+      //文字动画效果
+      const WeScrollAnimatorText = {
+          observer: null,
+
+          init(selector) {
+              if (!selector) {
+                  return console.error('Selector is required');
+              }
+
+              const elements = document.querySelectorAll(selector);
+              if (!elements.length) {
+                  return console.warn('No elements found for selector:', selector);
+              }
+
+              this.observer = new IntersectionObserver(this.handleIntersect, {
+                  root: null, // 视口
+                  rootMargin: '0px',
+                  threshold: 1 // 元素可见 10% 就触发
+              });
+
+
+              // 监听 Section 加载（适用于主题编辑器）
+              document.addEventListener('shopify:section:load',  (e) =>  {
+                  const textAll = Array.from(e.target.querySelectorAll('.we-animate__text'))
+                  textAll.forEach(el => this.observer.observe(el))
+              });
+
+              elements.forEach(el => this.observer.observe(el));
+          },
+
+          handleIntersect(entries, observer) {
+              entries.forEach(entry => {
+                  if (entry.isIntersecting) {
+                      entry.target.classList.add('visible');
+                      // observer.unobserve(entry.target); // 如果只需要触发一次动画
+                  }else {
+                      entry.target.classList.remove('visible');
+                  }
+              });
+          }
+      };
+
+
+      const WeScrollAnimatorList = {
+          init(selector, options = {}) {
+              const lists = document.querySelectorAll(selector);
+              if (!lists.length) return;
+
+              const delayStep = options.delayStep || 200;
+
+              const observer = new IntersectionObserver((entries, observer) => {
+                  entries.forEach(entry => {
+                      if (!entry.isIntersecting) return;
+
+                      const container = entry.target;
+                      let items = Array.from(container.querySelectorAll('[role="listitem"]'));
+
+                      // 检查容器 flex-direction 是否为 row-reverse
+                      const style = window.getComputedStyle(container);
+                      const isRowReverse = style.display.includes('flex') && style.flexDirection === 'row-reverse';
+
+                      if (isRowReverse) {
+                          items = items.reverse();
+                      }
+
+                      items.forEach((item, index) => {
+                          setTimeout(() => {
+                              item.classList.add('visible');
+                          }, index * delayStep);
+                      });
+
+                      observer.unobserve(container);
+                  });
+              }, {
+                  threshold: 0.2
+              });
+
+
+              // 监听 Section 加载（适用于主题编辑器）
+              document.addEventListener('shopify:section:load',  (e) =>  {
+                  const listAll = e.target.querySelectorAll('.we-animate__list')
+                  listAll.forEach(list => observer.observe(list))
+              });
+
+              lists.forEach(list => observer.observe(list));
+          }
+      };
+
+
+      window.addEventListener('DOMContentLoaded',()=>{
+          WeScrollAnimatorText.init('.we-animate__text');
+          WeScrollAnimatorList.init('.we-animate__list');
+      })
+  </script>
+
+</body>
+
+</html>

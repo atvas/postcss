@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion Comparison</title>
+  <link rel="stylesheet" href="./dist/idnex.css">
+  <link rel="stylesheet" href="./dist/styles.min.css">
+
+</head>
+
+<body>
+  <style>
+    accordion-image-comparison {
+      display: block;
+      padding: var(--spacer7) 16px;
+      background: var(--section-bg, #000);
+      --text-color: #fff;
+      --divider-color: #2a2a2a;
+      --trigger-bg: #000;
+      --icon-border-color: #ffffff;
+      --scroll-track: rgba(255, 255, 255, 0.15);
+      --scroll-thumb: #fff;
+    }
+
+    accordion-image-comparison .cmp-images {
+      display: flex;
+      width: 100%;
+    }
+
+    accordion-image-comparison .cmp-heading {
+      color: var(--text-color);
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    accordion-image-comparison .cmp-heading img {
+      width: 100%;
+      height: auto;
+      margin-top: 20px;
+    }
+
+    accordion-image-comparison .cmp-images__left {
+      flex-shrink: 0;
+      width: var(--left-mob-width);
+    }
+
+
+    @media(min-width:768px) {
+      accordion-image-comparison .cmp-heading {
+        margin-bottom: 20px;
+      }
+
+      accordion-image-comparison .cmp-images__left {
+        flex-shrink: 0;
+        width: var(--left-pc-width);
+      }
+
+    }
+
+    accordion-image-comparison .cmp-images__right {
+      flex: 1;
+      overflow: auto;
+      display: flex;
+      align-items: stretch;
+    }
+
+    accordion-image-comparison .cmp-images__right::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media(max-width:768px) {
+      accordion-image-comparison .cmp-images .cmp-images__right img {
+        width: var(--right-mob-width);
+        max-width: max-content;
+      }
+    }
+
+    accordion-image-comparison .cmp-images img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* ── 手风琴 ── */
+    accordion-image-comparison .accordion {
+      border-top: 1px solid var(--divider-color);
+    }
+
+    accordion-image-comparison .accordion__trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      padding: 10px 12px;
+      background: var(--trigger-bg);
+      border: none;
+      color: var(--text-color);
+      font-size: 14px;
+      cursor: pointer;
+      text-align: left;
+      border-radius: 8px;
+      transition: background .2s;
+    }
+
+
+    @media(min-width:768px) {
+      accordion-image-comparison .accordion__trigger {
+        padding: 16px 24px;
+        font-size: 24px;
+      }
+    }
+
+    accordion-image-comparison .accordion__icon {
+      width: 24px;
+      height: 24px;
+      border: 1px solid var(--icon-border-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform .35s ease;
+    }
+
+    @media(max-width:768px) {
+      accordion-image-comparison .accordion__icon {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+
+    accordion-image-comparison .accordion__trigger[aria-expanded="true"] .accordion__icon .v-line {
+      transform: scaleY(0);
+      opacity: 0;
+    }
+
+    accordion-image-comparison .accordion__trigger[aria-expanded="true"] .accordion__icon .v-line {
+      transition: transform 0.25s ease, opacity 0.25s ease;
+      transform-origin: center;
+    }
+
+    /* 高度动画 */
+    accordion-image-comparison .accordion__body {
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height .4s cubic-bezier(.4, 0, .2, 1);
+    }
+
+    accordion-image-comparison .accordion__body.is-open {
+      max-height: 800px;
+    }
+
+    /* 展开后的图片 */
+    accordion-image-comparison .accordion__body img {
+      width: 100%;
+    }
+
+    /* 滚动提示条 */
+    accordion-image-comparison .scroll-hint {
+      height: 8px;
+      background: var(--scroll-track);
+      border-radius: 50px;
+      position: relative;
+      width: 68px;
+      margin: 16px auto 0;
+    }
+
+    accordion-image-comparison .scroll-hint__thumb {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      background: var(--scroll-thumb);
+      border-radius: 50px;
+      transition: left 0.1s linear;
+    }
+
+    @media (min-width: 768px) {
+      accordion-image-comparison .scroll-hint {
+        display: none;
+      }
+    }
+  </style>
+  <accordion-image-comparison
+    style="--left-pc-width:24.35%;--left-mob-width:32.35%;--right-mob-width:149%;--section-bg:#000">
+    <div class="we-container">
+      <div class="cmp-heading">
+        <h2 class="title header-l">Why Choose WeCreat's <span class="gradient-hs"> One-stop </span> Productivity
+          Machine</h2>
+        <img
+          src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/01_1_99d22ce5-b8ae-4121-9709-0ad6a9d1bcdc.png?v=1784018372"
+          alt="" class="pc-only">
+        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/01._1.png?v=1784018469" alt=""
+          class="mob-only">
+      </div>
+      <!-- 主对比图：左侧标签列 + 右侧产品列 -->
+      <div class="cmp-images">
+        <div class="cmp-images__left">
+          <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/01_1.png?v=1784013508" alt="labels"
+            class="mob-only">
+          <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__01.png?v=1784017933" alt="labels"
+            class="pc-only">
+        </div>
+        <div class="cmp-images__right">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_43290_0a6c3536-ab73-4171-974b-656b9eeb5b7b.png?v=1784014717"
+            alt="comparison columns" class="mob-only">
+          <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__02.png?v=1784017933"
+            alt="comparison columns" class="pc-only">
+        </div>
+      </div>
+      <div class="accordion">
+        <button class="accordion__trigger" aria-expanded="false" aria-controls="acc-smart">
+          <span>Smart &amp; Easy</span>
+          <span class="accordion__icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
+              <line class="v-line" x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round"></line>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion__body" id="acc-smart">
+          <div class="cmp-images">
+            <div class="cmp-images__left">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__05.png?v=1784017932" alt="labels"
+                class="pc-only">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/05_1.png?v=1784014790" alt="labels"
+                class="mob-only">
+            </div>
+            <div class="cmp-images__right">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_43291.png?v=1784014790"
+                alt="comparison columns" class="mob-only">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__06.png?v=1784017933" alt=""
+                class="pc-only">
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 手风琴 1 -->
+      <div class="accordion">
+        <button class="accordion__trigger" aria-expanded="false" aria-controls="acc-production">
+          <span>Upgraded Production, Diversed Accessories</span>
+          <span class="accordion__icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <line x1="1" y1="6" x2="11" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
+              <line class="v-line" x1="6" y1="1" x2="6" y2="11" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round"></line>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion__body" id="acc-production">
+          <div class="cmp-images">
+            <div class="cmp-images__left">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/09_1.png?v=1784014790" alt="labels"
+                class="mob-only">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__09.png?v=1784017932" alt="labels"
+                class="pc-only">
+            </div>
+            <div class="cmp-images__right">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_43292.png?v=1784014790" alt=""
+                class="mob-only">
+              <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/PC-__10.png?v=1784017933" alt=""
+                class="pc-only">
+            </div>
+          </div>
+        </div>
+      </div>
+         <div class="scroll-hint">
+          <div class="scroll-hint__thumb"></div>
+        </div>
+    </div>
+  </accordion-image-comparison>
+
+  <script>
+    class AccordionComparison extends HTMLElement {
+      connectedCallback() {
+        this._scrollers = [];
+        this._syncing = false;
+        this._hint = this.querySelector('.scroll-hint');
+        this._thumb = this._hint?.querySelector('.scroll-hint__thumb');
+        this._ro = new ResizeObserver(() => this._updateHint());
+
+        this._bindScrollers();
+        this.addEventListener('click', e => {
+          const trigger = e.target.closest('.accordion__trigger');
+          if (trigger) this._toggle(trigger);
+        });
+      }
+
+      disconnectedCallback() {
+        this._ro.disconnect();
+      }
+
+      _bindScrollers() {
+        const known = new Set(this._scrollers);
+        this.querySelectorAll('.cmp-images__right').forEach(el => {
+          if (known.has(el)) return;
+          this._scrollers.push(el);
+          el.addEventListener('scroll', () => this._onScroll(el), { passive: true });
+          // 图片加载后 scrollWidth 才准确，用 ResizeObserver 捕获尺寸就绪
+          this._ro.observe(el);
+        });
+        this._updateHint();
+      }
+
+      _onScroll(source) {
+        if (this._syncing) return;
+        this._syncing = true;
+        const left = source.scrollLeft;
+        this._scrollers.forEach(s => { if (s !== source) s.scrollLeft = left; });
+        this._updateHint(left);
+        this._syncing = false;
+      }
+
+      _updateHint(scrollLeft) {
+        if (!this._hint || !this._thumb) return;
+        const lead = this._scrollers[0];
+        if (!lead) return;
+        const left = scrollLeft ?? lead.scrollLeft;
+        const scrollable = lead.scrollWidth - lead.clientWidth;
+        if (scrollable <= 0) {
+          this._thumb.style.cssText = 'width:100%;left:0';
+          return;
+        }
+        const trackW = this._hint.clientWidth;
+        const thumbW = Math.max(24, (lead.clientWidth / lead.scrollWidth) * trackW);
+        this._thumb.style.width = thumbW + 'px';
+        this._thumb.style.left = (left / scrollable) * (trackW - thumbW) + 'px';
+      }
+
+      _toggle(trigger) {
+        const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+        const body = document.getElementById(trigger.getAttribute('aria-controls'));
+        trigger.setAttribute('aria-expanded', String(!isOpen));
+        body.classList.toggle('is-open', !isOpen);
+
+        if (!isOpen) {
+          const currentLeft = this._scrollers[0]?.scrollLeft || 0;
+          body.querySelectorAll('.cmp-images__right').forEach(s => { s.scrollLeft = currentLeft; });
+          setTimeout(() => this._bindScrollers(), 420);
+        }
+      }
+    }
+
+    customElements.define('accordion-image-comparison', AccordionComparison);
+  </script>
+
+</body>
+
+</html>

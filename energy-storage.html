@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <link rel="stylesheet" href="./swiper-bundle.min.css">
+    <script src="./swiper-bundle.js"></script>
+</head>
+
+<body>
+    <service-portal class="service-portal" style="--bg-color: #f5f5f5;
+            --pc-padding-top: 100px;
+            --pc-padding-bottom: 100px;
+            --mob-padding-top: 64px;
+            --mob-padding-bottom: 64px;
+            --section-title: #181818;
+            --section-desc: #666666;
+            --block-title-color:#ffffff;
+            --block-desc-color:#666666;
+            --pc-height:500px;
+    ">
+        <div class="container">
+            <div class="service-portal__heading">
+                <h2 class="title">Service Portal</h2>
+                <div class="desc">Service Portal Desc</div>
+            </div>
+            <!-- focus: 三个 item 以上启用 PC hover 展开效果 -->
+            <!-- swiper: 移动端启用轮播，不加则纵向堆叠 swiper -->
+            <div class="service-portal-wrapper swiper focus">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide item active">
+                        <img class="pc"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <img class="mob"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <div class="info">
+                            <div class="title">Service Portal</div>
+                            <div class="desc">
+                                <div>Service Portal Desc</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide item">
+                        <img class="pc"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <img class="mob"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <div class="info">
+                            <div class="title">Service Portal</div>
+                            <div class="desc">
+                                <div>Service Portal Desc</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide item">
+                        <img class="pc"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <img class="mob"
+                            src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                            alt="">
+                        <div class="info">
+                            <div class="title">Service Portal</div>
+                            <div class="desc">
+                                <div>Service Portal Desc</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </service-portal>
+
+    <script>
+        window.customElements.get('service-portal') ||
+            window.customElements.define(
+                'service-portal',
+                class extends HTMLElement {
+                    connectedCallback() {
+                        document.readyState === 'loading'
+                            ? window.addEventListener('DOMContentLoaded', this.init())
+                            : this.init();
+                    }
+
+                    init() {
+                        const wrapper = this.querySelector('.service-portal-wrapper');
+                        if (!wrapper) return;
+
+                        // PC hover 切换 active
+                        const mq = window.matchMedia('(max-width: 767px)');
+                        wrapper.querySelectorAll('.item').forEach(item => {
+                            item.addEventListener('mouseenter', () => {
+                                if (mq.matches) return;
+                                wrapper.querySelectorAll('.item').forEach(el => el.classList.remove('active'));
+                                item.classList.add('active');
+                            });
+                        });
+
+                        // 移动端 swiper 模式（wrapper 带 swiper 类名时启用）
+                        if (!wrapper.classList.contains('swiper')) return;
+
+                        new Swiper(wrapper, {
+                            slidesPerView: 1,
+                            spaceBetween: 12,
+                            pagination: { el: wrapper.querySelector('.swiper-pagination'), clickable: true },
+                        });
+                    }
+                }
+            );
+    </script>
+
+
+
+    <!-- media-showcase -->
+    <!--
+      data-pos 可选值：
+        top-left | top-center | top-right
+        center-left | center-right
+        bottom-left | bottom-center | bottom-right
+    -->
+    <media-showcase class="media-showcase" style="
+        --bg-color: #ffffff;
+        --pc-padding-top: 100px;
+        --pc-padding-bottom: 100px;
+        --mob-padding-top: 64px;
+        --mob-padding-bottom: 64px;
+        --section-title: #000000;
+        --section-desc: #666666;
+        --content-title: #ffffff;
+        --content-desc: #ffffff;
+        --overlay-opacity: 0.55;
+        --btn-bg: #ffffff;
+        --btn-color: #000000;
+        --btn-border: #ffffff;
+        --btn-hover-bg: #fa0301;
+        --btn-hover-color: #ffffff;
+        --btn-hover-border: #ffffff;
+    ">
+        <div class="container">
+            <div class="media-showcase__heading">
+                <h2 class="title">Service Portal</h2>
+                <div class="desc">Service Portal Desc</div>
+            </div>
+            <!-- 
+                top-left
+                top-center
+                top-right
+                center-left
+                center-right
+                bottom-left
+                bottom-center
+                bottom-right
+            -->
+            <!-- data-pos: PC端位置, data-mob-pos: 移动端位置（不填则默认 bottom-left） -->
+            <div class="media-showcase__wrapper" data-pos="center-left" data-mob-pos="bottom-left">
+                <div class="media-showcase__media">
+                    <!-- PC 端：视频 -->
+                    <video class="pc" autoplay muted loop playsinline>
+                        <source
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/d7f8828352224dfaa96a30346cbcea64/d7f8828352224dfaa96a30346cbcea64.HD-720p-4.5Mbps-89675401.mp4?v=0"
+                            type="video/mp4">
+                    </video>
+                    <!-- 移动端：图片 -->
+                    <img class="mob"
+                        src="https://wecreat.com/cdn/shop/files/image-1_e73ec5f5-e826-45e6-afe8-0a4d96a58f53.png?v=1752732664&width=800"
+                        alt="Banner">
+                    <div class="media-showcase__overlay"></div>
+                </div>
+                <div class="media-showcase__content">
+                    <h2 class="title">The Outdoors Are Calling</h2>
+                    <div class="desc">Save up to 55% and Win a eufyCam S4.</div>
+                    <a class="btn" href="#">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </media-showcase>
+
+
+
+    <!-- Customer Reviews -->
+    <customer-reviews class="customer-reviews" style="
+        --bg-color: #f5f5f5;
+        --pc-padding-top: 100px;
+        --pc-padding-bottom: 100px;
+        --mob-padding-top: 64px;
+        --mob-padding-bottom: 64px;
+        --section-title: #ffffff;
+        --section-desc: #ffffff;
+        --star-color: #fbbf23;
+        --reviews-color: #ffffff;
+        --bg-image-pc: url('https://www.mangopower.com/cdn/shop/files/banner_2x_2.png?v=1754383237&width=1920');
+        --bg-image-mob: url('https://www.mangopower.com/cdn/shop/files/banner_2x_2.png?v=1754383237&width=1920');
+        ">
+        <div class="container">
+            <div class="customer-reviews__heading">
+                <h2 class="title">Customer Reviews</h2>
+                <div class="desc">Customer Reviews Desc</div>
+            </div>
+            <div class="customer-reviews__wrapper swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=1200"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="star-list">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=1200"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="star-list">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=1200"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="star-list">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=1200"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="star-list">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=1200"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="star-list">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+    </customer-reviews>
+    <script>
+        window.customElements.get('customer-reviews') ||
+            window.customElements.define(
+                'customer-reviews',
+                class extends HTMLElement {
+                    connectedCallback() {
+                        document.readyState === 'loading'
+                            ? window.addEventListener('DOMContentLoaded', () => this.init())
+                            : this.init();
+                    }
+
+                    init() {
+                        const wrapper = this.querySelector('.customer-reviews__wrapper.swiper');
+                        if (!wrapper) return;
+
+                        new Swiper(wrapper, {
+                            slidesPerView: 'auto',
+                            spaceBetween: 16,
+                            navigation: {
+                                prevEl: wrapper.querySelector('.swiper-button-prev'),
+                                nextEl: wrapper.querySelector('.swiper-button-next'),
+                            },
+                            pagination: {
+                                el: wrapper.querySelector('.swiper-pagination'),
+                                clickable: true,
+                            }
+                        });
+                    }
+                }
+            );
+    </script>
+
+
+
+    <!-- blog -->
+    <blog-showcase class="blog-showcase" style="
+        --bg-color: #ffffff;
+        --pc-padding-top: 100px;
+        --pc-padding-bottom: 100px;
+        --mob-padding-top: 64px;
+        --mob-padding-bottom: 64px;
+        --section-title: #181818;
+        --section-all-btn: #666666;
+        --block-tag-bg:#ffffff;
+        --block-tag-color:#181818;
+        --block-title:#181818;
+        --block-content:#666666;
+        --block-read-btn: #ec1c26
+        ">
+        <div class="container">
+            <div class="blog-showcase__heading">
+                <h2 class="title">Jackrey stories</h2>
+                <a class="all-btn">
+                    <span>View All</span>
+                    <svg t="1786071665789" class="icon" viewBox="0 0 1024 1024" version="1.1"
+                        xmlns="http://www.w3.org/2000/svg" p-id="1679" width="32" height="32">
+                        <path
+                            d="M662.613333 489.386667a32 32 0 0 1 0 45.226666L384 813.226667 338.773333 768l256-256-256-256L384 210.773333l278.613333 278.613334z"
+                            fill="var(--section-all-btn)" p-id="1680"></path>
+                    </svg>
+                </a>
+            </div>
+            <div class="blog-showcase__wrapper swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <div class="tag">New Store</div>
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=800"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title">At Will Rogers State Park</div>
+                            <div class="content">At Will Rogers State Park, we swapped four noisy gas generators for
+                                Mango Power units—clean, quiet, and diesel-free. Even LA County Fire noticed!</div>
+                            <a href="" class="read-btn">
+                                <span>Read the Story</span>
+                                <svg t="1786072029501" class="icon" viewBox="0 0 1028 1024" version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg" p-id="5367" width="32" height="32">
+                                    <path
+                                        d="M810.341 491.734l-211.407-212.056c-4.787-4.8-11.165-7.434-17.95-7.434-6.837 0-13.265 2.673-18.102 7.511-9.203 9.218-10.107 23.64-2.165 33.759l171.945 172.53-502.568 0c-14.028 0-25.447 11.469-25.447 25.574s11.419 25.562 25.447 25.562l502.555 0-176.107 176.603c-5.296 10.54-3.653 22.71 4.253 30.641 4.735 4.735 11.139 7.332 18.038 7.333 7.587 0 14.83-3.055 20.381-8.605l14.106-14.093 38.712-38.84 7.306-7.178 150.979-151.525c5.002-5.028 7.537-11.916 7.166-19.4l-0.026-0.496 0.026-0.509c0.369-7.498-2.165-14.386-7.142-19.374l0 0zM810.341 491.734z"
+                                        fill="var(--block-read-btn)" p-id="5368"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <div class="tag">Outdoor</div>
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=800"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title">Powering the Great Outdoors</div>
+                            <div class="content">From weekend camping trips to full-scale off-grid adventures, Mango
+                                Power
+                                keeps your gear running silently all night long.</div>
+                            <a href="" class="read-btn">
+                                <span>Read the Story</span>
+                                <svg t="1786072029501" class="icon" viewBox="0 0 1028 1024" version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg" p-id="5367" width="32" height="32">
+                                    <path
+                                        d="M810.341 491.734l-211.407-212.056c-4.787-4.8-11.165-7.434-17.95-7.434-6.837 0-13.265 2.673-18.102 7.511-9.203 9.218-10.107 23.64-2.165 33.759l171.945 172.53-502.568 0c-14.028 0-25.447 11.469-25.447 25.574s11.419 25.562 25.447 25.562l502.555 0-176.107 176.603c-5.296 10.54-3.653 22.71 4.253 30.641 4.735 4.735 11.139 7.332 18.038 7.333 7.587 0 14.83-3.055 20.381-8.605l14.106-14.093 38.712-38.84 7.306-7.178 150.979-151.525c5.002-5.028 7.537-11.916 7.166-19.4l-0.026-0.496 0.026-0.509c0.369-7.498-2.165-14.386-7.142-19.374l0 0zM810.341 491.734z"
+                                        fill="var(--block-read-btn)" p-id="5368"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <div class="tag">Home Backup</div>
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=800"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title">Never Lose Power at Home Again</div>
+                            <div class="content">When the grid goes down, Mango Power seamlessly takes over—keeping your
+                                essentials running without missing a beat.</div>
+                            <a href="" class="read-btn">
+                                <span>Read the Story</span>
+                                <svg t="1786072029501" class="icon" viewBox="0 0 1028 1024" version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg" p-id="5367" width="32" height="32">
+                                    <path
+                                        d="M810.341 491.734l-211.407-212.056c-4.787-4.8-11.165-7.434-17.95-7.434-6.837 0-13.265 2.673-18.102 7.511-9.203 9.218-10.107 23.64-2.165 33.759l171.945 172.53-502.568 0c-14.028 0-25.447 11.469-25.447 25.574s11.419 25.562 25.447 25.562l502.555 0-176.107 176.603c-5.296 10.54-3.653 22.71 4.253 30.641 4.735 4.735 11.139 7.332 18.038 7.333 7.587 0 14.83-3.055 20.381-8.605l14.106-14.093 38.712-38.84 7.306-7.178 150.979-151.525c5.002-5.028 7.537-11.916 7.166-19.4l-0.026-0.496 0.026-0.509c0.369-7.498-2.165-14.386-7.142-19.374l0 0zM810.341 491.734z"
+                                        fill="var(--block-read-btn)" p-id="5368"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <div class="tag">Community</div>
+                            <img src="https://wecreat.com/cdn/shop/files/Rectangle_1682-1.png?v=1766389157&width=800"
+                                alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title">Building Resilient Communities</div>
+                            <div class="content">Local fire stations, schools, and community centers across California
+                                are
+                                switching to clean, reliable Mango Power solutions.</div>
+                            <a href="" class="read-btn">
+                                <span>Read the Story</span>
+                                <svg t="1786072029501" class="icon" viewBox="0 0 1028 1024" version="1.1"
+                                    xmlns="http://www.w3.org/2000/svg" p-id="5367" width="32" height="32">
+                                    <path
+                                        d="M810.341 491.734l-211.407-212.056c-4.787-4.8-11.165-7.434-17.95-7.434-6.837 0-13.265 2.673-18.102 7.511-9.203 9.218-10.107 23.64-2.165 33.759l171.945 172.53-502.568 0c-14.028 0-25.447 11.469-25.447 25.574s11.419 25.562 25.447 25.562l502.555 0-176.107 176.603c-5.296 10.54-3.653 22.71 4.253 30.641 4.735 4.735 11.139 7.332 18.038 7.333 7.587 0 14.83-3.055 20.381-8.605l14.106-14.093 38.712-38.84 7.306-7.178 150.979-151.525c5.002-5.028 7.537-11.916 7.166-19.4l-0.026-0.496 0.026-0.509c0.369-7.498-2.165-14.386-7.142-19.374l0 0zM810.341 491.734z"
+                                        fill="var(--block-read-btn)" p-id="5368"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+    </blog-showcase>
+    <script>
+        window.customElements.get('blog-showcase') ||
+            window.customElements.define(
+                'blog-showcase',
+                class extends HTMLElement {
+                    connectedCallback() {
+                        document.readyState === 'loading'
+                            ? window.addEventListener('DOMContentLoaded', () => this.init())
+                            : this.init();
+                    }
+
+                    init() {
+                        const wrapper = this.querySelector('.blog-showcase__wrapper.swiper');
+                        if (!wrapper) return;
+
+                        new Swiper(wrapper, {
+                            slidesPerView: 1.18,
+                            spaceBetween: 12,
+                            loop: true,
+                            centeredSlides: true,
+                            navigation: {
+                                prevEl: wrapper.querySelector('.swiper-button-prev'),
+                                nextEl: wrapper.querySelector('.swiper-button-next'),
+                            },
+                            pagination: {
+                                el: wrapper.querySelector('.swiper-pagination'),
+                                clickable: true,
+                            },
+                            breakpoints: {
+                                1024: {
+                                    slidesPerView: 3.4,
+                                    spaceBetween: 16,
+                                    centeredSlides: true,
+                                }
+                            }
+                        });
+                    }
+                }
+            );
+    </script>
+
+
+    <!-- ugc-video -->
+    <ugc-video class="ugc-video" style="
+        --bg-color: #f5f5f5;
+        --pc-padding-top: 100px;
+        --pc-padding-bottom: 100px;
+        --mob-padding-top: 64px;
+        --mob-padding-bottom: 64px;
+        --section-title: #181818;
+        --block-title: #181818;
+        --block-content: #666666;
+        ">
+        <div class="container">
+            <div class="ugc-video__heading">
+                <h2 class="title">How People Use It</h2>
+            </div>
+            <div class="ugc-video__inner">
+                <div class="ugc-video__wrapper swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1: YouTube -->
+                        <div class="swiper-slide">
+                            <div class="media">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?enablejsapi=1"
+                                    title="Jackery at Will Rogers State Park" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <div class="caption">
+                                <p>Swapped four noisy gas generators for Jackery units at Will Rogers State Park—clean,
+                                    quiet, and diesel-free. Even LA County Fire noticed! ⚡️ #jackery #cleanenergy
+                                    #camping</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?enablejsapi=1"
+                                    title="Jackery at Will Rogers State Park" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <div class="caption">
+                                <p>Swapped four noisy gas generators for Jackery units at Will Rogers State Park—clean,
+                                    quiet, and diesel-free. Even LA County Fire noticed! ⚡️ #jackery #cleanenergy
+                                    #camping</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?enablejsapi=1"
+                                    title="Jackery at Will Rogers State Park" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <div class="caption">
+                                <p>Swapped four noisy gas generators for Jackery units at Will Rogers State Park—clean,
+                                    quiet, and diesel-free. Even LA County Fire noticed! ⚡️ #jackery #cleanenergy
+                                    #camping</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </ugc-video>
+    <script>
+        window.customElements.get('ugc-video') ||
+            window.customElements.define(
+                'ugc-video',
+                class extends HTMLElement {
+                    connectedCallback() {
+                        document.readyState === 'loading'
+                            ? window.addEventListener('DOMContentLoaded', () => this.init())
+                            : this.init();
+                    }
+
+                    init() {
+                        const wrapper = this.querySelector('.ugc-video__wrapper.swiper');
+                        if (!wrapper) return;
+
+                        // 恢复封面 + 暂停视频 + 禁用 iframe pointer-events（让 Swiper 可滑动）
+                        const pauseSlide = (slide) => {
+                            slide.querySelectorAll('video').forEach(v => {
+                                v.pause();
+                                v.currentTime = 0;
+                                v.style.pointerEvents = 'none';
+                            });
+                            slide.querySelectorAll('iframe').forEach(iframe => {
+                                iframe.style.pointerEvents = 'none';
+                                if (iframe.src.includes('youtube')) {
+                                    iframe.contentWindow?.postMessage(
+                                        JSON.stringify({ event: 'command', func: 'pauseVideo', args: '' }), '*'
+                                    );
+                                }
+                            });
+                            slide.querySelectorAll('.media-cover').forEach(c => c.classList.remove('is-playing'));
+                        };
+
+                        // 事件委托：点击封面播放，同时开启 iframe pointer-events
+                        wrapper.addEventListener('click', (e) => {
+                            const cover = e.target.closest('.media-cover');
+                            if (!cover || cover.classList.contains('is-playing')) return;
+                            cover.classList.add('is-playing');
+                            const media = cover.closest('.media');
+                            media?.querySelectorAll('iframe, video').forEach(el => {
+                                el.style.pointerEvents = 'auto';
+                            });
+                            const iframe = media?.querySelector('iframe[src*="youtube"]');
+                            if (iframe) {
+                                iframe.contentWindow?.postMessage(
+                                    JSON.stringify({ event: 'command', func: 'playVideo', args: '' }), '*'
+                                );
+                            }
+                        });
+
+                        new Swiper(wrapper, {
+                            slidesPerView: 1.18,
+                            spaceBetween: 16,
+                            loop: true,
+                            centeredSlides: true,
+                            navigation: {
+                                prevEl: wrapper.querySelector('.swiper-button-prev'),
+                                nextEl: wrapper.querySelector('.swiper-button-next'),
+                            },
+                            pagination: {
+                                el: wrapper.querySelector('.swiper-pagination'),
+                                clickable: true,
+                            },
+                            breakpoints: {
+                                768: {
+                                    slidesPerView: 1.25,
+                                    spaceBetween: 16,
+                                    centeredSlides: true,
+                                }
+                            },
+                            on: {
+                                slideChange(swiper) {
+                                    swiper.slides.forEach(slide => pauseSlide(slide));
+                                }
+                            }
+                        });
+                    }
+                }
+            );
+    </script>
+</body>
+
+</html>

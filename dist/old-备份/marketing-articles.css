@@ -1,0 +1,101 @@
+.marketing {
+  @apply relative hidden;
+  
+  &.active{
+    @apply block;
+  }
+
+  &__close {
+    @apply absolute top-[50%] right-[3%] z-[1000000] size-[34px] hidden lg:block cursor-pointer;
+    transform: translateY(-50%);
+  }
+
+  &.not_page {
+    @apply hidden;
+  }
+  &__swiper {
+    @apply max-h-[80px] max-w-[100vw];
+
+    &--slide {
+      @apply flex items-center py-[8px] min-h-[72px];
+
+      &[pointer] {
+        @apply cursor-pointer;
+      }
+
+      .we-container {
+        @apply flex items-center gap-[16px] md:gap-[48px] justify-between max-w-[var(--max-width)] px-[16px];
+
+        &.countdown-left {
+          @apply flex-row-reverse md:flex-row;
+
+          .marketing__content {
+            @apply text-left md:text-center;
+          }
+        }
+
+        &.countdown-right {
+          @apply justify-end lg:pr-[80px];
+
+          .marketing__content {
+            @apply text-left md:text-center;
+          }
+        }
+      }
+    }
+  }
+
+  &__countdown {
+    @apply flex gap-[4px] md:gap-[8px];
+
+    .box {
+      @apply p-0 flex flex-col justify-center items-center;
+
+      span {
+        &:first-child {
+          @apply bg-[var(--bg-color)] text-[var(--text-color)] size-[24px] md:size-[32px] leading-[24px] md:leading-[32px] text-center rounded-[4px] md:rounded-[8px] text-[12px] md:text-[16px] font-bold;
+        }
+
+        &:last-child {
+          @apply text-[12px] leading-[16px] text-[var(--bg-color)];
+        }
+      }
+    }
+
+    .fh {
+      @apply leading-[32px] text-[20px] font-bold text-[--bg-color];
+    }
+  }
+
+  &__content {
+    @apply text-center text-[var(--text-color)];
+
+    &.center {
+      @apply flex-1;
+    }
+
+    a {
+      @apply text-[var(--link-color)] underline;
+    }
+    .title {
+      @apply text-[14px] leading-[20px] md:text-[18px] md:leading-[22px];
+    }
+    .content {
+      @apply leading-[16px] md:leading-[22px];
+    }
+
+    &.center {
+      @apply text-center;
+    }
+
+    &.right {
+      @apply text-right;
+    }
+  }
+
+  &__button {
+    button {
+      @apply !py-[6px] !px-[16px] !text-[14px] text-nowrap;
+    }
+  }
+}

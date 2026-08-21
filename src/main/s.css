@@ -1,0 +1,38 @@
+.contrast {
+  @apply block py-[--spacer9] px-[16px] h-[100vh] bg-[#e1e0f2];
+  --title-color: #43336c;
+  --subtitle-color: #827c95;
+  --heading-max-width: 763px;
+
+  &__heading {
+    @apply max-w-[--heading-max-width]  mb-[--spacer10];
+
+    .title {
+      @apply text-[--title-color];
+    }
+
+    .subtitle {
+      @apply mt-[16px]  text-[--subtitle-color];
+    }
+  }
+
+  &__wrapper {
+    @apply relative overflow-hidden rounded-[--radius2];
+
+    .image-overlay {
+      @apply absolute top-0 left-0 w-[--percent] h-full overflow-hidden;
+
+      .after {
+        @apply absolute top-0 left-0 w-full h-full object-cover object-left;
+      }
+    }
+
+    .image {
+      @apply w-full h-auto select-none pointer-events-none;
+    }
+
+    .slider-handle {
+      @apply absolute top-0 left-[--percent] w-[2px] h-full bg-[#FFF] cursor-ew-resize z-10;
+    }
+  }
+}

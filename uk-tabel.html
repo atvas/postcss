@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+    <style>
+        .early-bird__table {
+            padding: var(--spacer7) 16px;
+        }
+
+        .early-bird__table .table-collapse-wrap {
+            position: relative;
+        }
+
+        .early-bird__table .table_main {
+            max-height: 1300px;
+            overflow: hidden;
+        }
+
+        .early-bird__table .table_main.active {
+            max-height: none;
+        }
+
+        .early-bird__table h2 {
+            text-align: center;
+        }
+
+        .early-bird__table .desc {
+            font-weight: 400;
+            color: #666;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .early-bird__table .desc strong {
+            color: #181818;
+        }
+
+        .early-bird__table .container {
+            width: 100%;
+            max-width: 1320px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .early-bird__table .header {
+            margin-bottom: 48px;
+        }
+
+        .early-bird__table .table_tr {
+            display: flex;
+            padding: 19px 0;
+        }
+
+        .early-bird__table .table_tr>div:first-child {
+            width: 100%;
+            max-width: 368px;
+            margin-right: 120px;
+            text-align: left;
+            color: #666666;
+            align-items: flex-start;
+            font-size: 20px;
+            line-height: normal;
+        }
+
+        .early-bird__table .table_hading {
+            color: #181818;
+            padding: 19px 0;
+            font-size: 28px;
+        }
+
+        .early-bird__table .divider-line {
+            margin-top: 20px;
+            width: 100%;
+            height: 1px;
+            background: #CCC;
+        }
+
+        .early-bird__table .table_wrapper {
+            flex: 1;
+            display: flex;
+            gap: 150px;
+        }
+
+        .early-bird__table .table_wrapper>div {
+            width: 100%;
+            max-width: 282px;
+            display: flex;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .early-bird__table .table_th {
+            font-weight: 700;
+            line-height: 21px;
+            font-size: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+            justify-content: start !important;
+        }
+
+        .early-bird__table .table_td {
+            font-size: 14px;
+            line-height: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .early-bird__table .table_td:last-child {
+            color: #999999;
+        }
+
+        .early-bird__table .table_td img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .early-bird__table .table_th .buy-now {
+            display: block;
+            display: flex;
+            padding: 10px 22px;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            border-radius: 8px;
+            background: #181818;
+            font-size: 16px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 16px;
+        }
+
+        .early-bird__table .odds {
+            color: #8601FF;
+        }
+
+
+
+        .early-bird__table .table_tr:first-child .table_th {
+            font-size: var(--font-title-l);
+            gap: 0;
+            max-width: 310px;
+        }
+
+        .early-bird__table .table_tr .product-th {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: fit-content;
+        }
+
+        .early-bird__table .table_tr:first-child .table_th img {
+            width: 212px;
+            height: 121px;
+            object-fit: cover;
+        }
+
+        @media screen and (max-width:1120px) {
+            .early-bird__table .table_hading {
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .early-bird__table .table_wrapper>div {
+                font-size: 16px;
+                text-align: center;
+                align-items: center;
+                max-width: 50%;
+            }
+
+            .early-bird__table .table_tr>div:first-child {
+                max-width: 100%;
+                text-align: center;
+                align-items: center;
+            }
+
+            .early-bird__table .table_tr {
+                flex-direction: column;
+                border: none;
+            }
+
+            .early-bird__table .table_tr:first-child .table_th {
+                max-width: 50%;
+                align-items: center;
+            }
+
+            .early-bird__table .table_td img {
+                width: 24px;
+                height: 24px;
+            }
+
+
+
+            .early-bird__table .table_tr:first-child>div:first-child {
+                display: none;
+            }
+
+            .early-bird__table .table_tr>div:first-child {
+                margin-bottom: 12px;
+                margin-right: 0;
+                border-radius: 6px;
+                background: #F4F4F4;
+                padding: 4px 12px;
+                text-align: center;
+                font-size: 18px;
+                line-height: 140%;
+            }
+
+            .early-bird__table .table_tr {
+                padding: 0 0 24px;
+            }
+
+            .early-bird__table .table_tr:last-child {
+                padding-bottom: 0;
+            }
+
+
+            .early-bird__table .table_wrapper {
+                gap: 24px;
+            }
+        }
+
+        /* Toggle button */
+        .early-bird__table .toggle-btn-wrap {
+            display: flex;
+            justify-content: center;
+            padding: 32px 0 8px;
+        }
+
+        .early-bird__table .toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border: 1.5px solid #666666;
+            border-radius: 999px;
+            background: transparent;
+            font-size: 16px;
+            font-weight: 500;
+            color: #666666;
+            cursor: pointer;
+        }
+ 
+        .early-bird__table .toggle-btn .toggle-icon {
+            font-size: 18px;
+            line-height: 1;
+            font-weight: 400;
+        }
+
+        /* Gradient fade mask */
+        .early-bird__table .table-fade-mask {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40vh;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 10.1%, #FFF 97.84%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .early-bird__table .table-fade-mask.hidden {
+            display: none;
+        }
+
+        .early-bird__table .toggle-btn-wrap {
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width:768px) {
+            .early-bird__table h2 {
+                font-size: 26px;
+                max-width: 343px;
+                margin: 0 auto;
+            }
+
+            .early-bird__table .header {
+                margin-bottom: 32px;
+            }
+
+            .early-bird__table .table_tr>div:first-child {
+                font-size: 16px;
+            }
+
+            .early-bird__table .desc {
+                font-size: 16px;
+            }
+
+            .early-bird__table .table_wrapper>div {
+                font-size: 14px;
+            }
+
+            .early-bird__table .table_tr {
+                padding-bottom: 20px;
+            }
+
+            .early-bird__table .table_hading {
+                font-size: 18px;
+                padding: 32px 0 24px;
+            }
+
+            .early-bird__table .table_tr:first-child .table_th img {
+                width: 160px;
+                height: 91px;
+            }
+
+            .early-bird__table .table_th .buy-now {
+                padding: 8px 24px;
+            }
+        }
+    </style>
+
+    <div class="early-bird__table">
+        <div class="container">
+            <div class="header">
+                <h2 class="header-m">Specifications</h2>
+            </div>
+            <div class="table-collapse-wrap">
+            <div class="table_main" id="tableMain">
+                <div class="table_tr">
+                    <div class="table_th"></div>
+                    <div class="table_wrapper">
+                        <div class="table_th">
+                            <div class="product-th">
+                                <span>Vision Pro</span>
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/2_51378d97-29aa-401b-aa1e-d2a123dd17b2.png?v=1752644458"
+                                    alt="">
+                                <span class="price title-m">From £1,999.00</span>
+                                <a class="buy-now"  href="/products/wecreat-vision-pro">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="table_th">
+                            <div class="product-th">
+                                <span>Vision</span>
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___17570000_10fd5be1-6c25-4d6f-8e1b-bb7105bb1e6c.png?v=1752644458"
+                                    alt="">
+                                <span class="price title-m">From £1,299.00</span>
+                                <a class="buy-now" style="background: #fff;color: #181818;border:1px solid #181818;" href="/products/wecreat-vision">Learn More</a>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="table_hading title-l">Processing Capacity</div>
+
+                <div class="table_tr">
+                    <div class="table_th">Laser Power</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            45W Diode
+                        </div>
+                        <div class="table_td">
+                            20W Diode
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">BeamFocus</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Ultra-dense energy
+                        </div>
+                        <div class="table_td">
+                            -
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">Cutting Speed</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            600mm/s
+                        </div>
+                        <div class="table_td">
+                            600mm/s
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">Spot Size</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            0.08mm × 0.08mm
+                        </div>
+                        <div class="table_td">
+                            0.08mm × 0.06mm
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">Max Cutting Depth of Wood</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            25mm
+                        </div>
+                        <div class="table_td">
+                            10mm
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        Max. Laser Cutting Capacity <br>(Black Acrylic)
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            20mm
+                        </div>
+                        <div class="table_td">
+                            11mm
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Max. Laser Cutting Capacity <br>(Stainless Steel Sheet)
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            0.1mm
+                        </div>
+                        <div class="table_td">
+                            -
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        Working Area
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            19.7" × 12.6"
+                        </div>
+                        <div class="table_td">
+                            16.5'' × 11.4''
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Working Area with Auto Passthrough
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            18.1" × 137"
+                        </div>
+                        <div class="table_td">
+                            14.9'' × 137''
+                        </div>
+                    </div>
+                </div>
+                <div class="divider-line"></div>
+
+                <div class="table_hading title-l">Easy Operation</div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        World's 1st
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Auto Lifting
+                        </div>
+                        <div class="table_td">
+                            Auto Lifting
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Max Project Height without Riser
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            With tray: 100mm <br>
+                            Without tray: 140mm
+                        </div>
+                        <div class="table_td">
+                            With tray: 100mm <br>
+                            Without tray: 140mm
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        HD Camera
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Top-mounted
+                        </div>
+                        <div class="table_td">
+                            Top-mounted
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">Auto Focus</div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Fully compatitable with <br> LightBurn With Camera function
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Free Software
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        World's 1st QuickView
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider-line"></div>
+
+                <div class="table_hading title-l">Capabilities</div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        2W IR Switchable
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Expands to 300+ Materials
+                        </div>
+                        <div class="table_td">
+                            Expands to 300+ Materials
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        The Easiest Rotary
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Rotary Pro Set
+                        </div>
+                        <div class="table_td">
+                            Rotary Pro Set
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Rotary Projects
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            40 Oz <br>
+                            One Pass Full Wrap
+                        </div>
+                        <div class="table_td">
+                            40 Oz
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        3D Preview
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        No Calibration Need
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        No Riser Base Needed
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="divider-line"></div>
+
+                <div class="table_hading title-l">Safe</div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        Metal Enclosure
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Fume Extractor for clean air
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        FDA Class 1
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="divider-line"></div>
+
+                <div class="table_hading title-l">Software</div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        WeCreat MakeIt
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        LightBurn <br>
+                        (With Camera Function)
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                        <div class="table_td">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table_tr">
+                    <div class="table_th">
+                        Operating System
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            Windows / mac OS / iOS / Andriod
+                        </div>
+                        <div class="table_td">
+                            Windows / mac OS / iOS / Andriod
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Connection Method
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            USB / Wi-Fi
+                        </div>
+                        <div class="table_td">
+                            USB / Wi-Fi
+                        </div>
+                    </div>
+                </div>
+                <div class="table_tr">
+                    <div class="table_th">
+                        Supported Files
+                    </div>
+                    <div class="table_wrapper">
+                        <div class="table_td">
+                            svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp
+                        </div>
+                        <div class="table_td">
+                            svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div><!-- end table_main -->
+            <div class="table-fade-mask" id="specFadeMask"></div>
+            </div><!-- end table-collapse-wrap -->
+            <div class="toggle-btn-wrap">
+                <button class="toggle-btn" id="specToggleBtn" onclick="toggleSpec()">
+                    <span class="toggle-icon">+</span>
+                    <span class="toggle-label">See Full Comparison</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleSpec() {
+            var btn = document.getElementById('specToggleBtn');
+            var main = document.getElementById('tableMain');
+            var mask = document.getElementById('specFadeMask');
+            var label = btn.querySelector('.toggle-label');
+            var expanded = main.classList.toggle('active');
+            btn.classList.toggle('expanded', expanded);
+            mask.classList.toggle('hidden', expanded);
+            label.textContent = expanded ? 'Hide Full Comparison' : 'See Full Comparison';
+        }
+    </script>
+</body>
+
+</html>

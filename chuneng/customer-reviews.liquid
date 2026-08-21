@@ -1,0 +1,475 @@
+{% style %}
+  customer-reviews {
+    display: block;
+    max-width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    padding-top: var(--mob-padding-top);
+    padding-bottom: var(--mob-padding-bottom);
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews {
+      padding-top: var(--pc-padding-top);
+      padding-bottom: var(--pc-padding-bottom);
+    }
+  }
+
+  customer-reviews {
+    background-image: none;
+    background-image: var(--bg-image-mob, none);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews {
+      background-image: none;
+      background-image: var(--bg-image-pc, none);
+    }
+  }
+
+  customer-reviews .customer-reviews__heading {
+    margin-bottom: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__heading {
+      margin-bottom: 24px;
+    }
+  }
+
+  customer-reviews .customer-reviews__heading .title {
+    margin-bottom: 0px !important;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--section-title);
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__heading .title {
+      font-size: 40px;
+    }
+  }
+
+  customer-reviews .customer-reviews__heading .desc {
+    font-size: 16px;
+    color: var(--section-desc);
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__heading .desc {
+      font-size: 18px;
+    }
+  }
+
+  customer-reviews .customer-reviews__wrapper {
+    position: relative;
+    overflow: visible;
+    --swiper-navigation-size: 16px;
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    max-width: 80%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__wrapper .swiper-slide {
+      max-width: 460px;
+      gap: 16px;
+    }
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide .image {
+    aspect-ratio: 4/3;
+    width: 100%;
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide .image img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide .info .star {
+    font-size: 14px;
+    color: var(--star-color);
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__wrapper .swiper-slide .info .star {
+      font-size: 16px;
+    }
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-slide .info .content {
+    font-size: 14px;
+    line-height: 1.2;
+    color: var(--reviews-color);
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__wrapper .swiper-slide .info .content {
+      font-size: 16px;
+    }
+  }
+
+  /* PC 左右导航：仅 md 以上显示 */
+
+  customer-reviews .customer-reviews__wrapper .swiper-button-prev,
+  customer-reviews .customer-reviews__wrapper .swiper-button-next {
+    display: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__wrapper .swiper-button-prev,
+    customer-reviews .customer-reviews__wrapper .swiper-button-next {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-button-prev,
+  customer-reviews .customer-reviews__wrapper .swiper-button-next {
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    transition: background 0.3s ease;
+    --swiper-navigation-color: #fff;
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-button-prev:hover,
+  customer-reviews .customer-reviews__wrapper .swiper-button-next:hover {
+    background: rgba(0, 0, 0, 0.55);
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-button-prev::after,
+  customer-reviews .customer-reviews__wrapper .swiper-button-next::after {
+    font-weight: 700;
+  }
+
+  /* 移动端分页指示器：仅 md 以下显示 */
+
+  customer-reviews .customer-reviews__wrapper .swiper-pagination {
+    position: static;
+    margin-top: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (min-width: 768px) {
+    customer-reviews .customer-reviews__wrapper .swiper-pagination {
+      display: none;
+    }
+  }
+
+  customer-reviews .customer-reviews__wrapper .swiper-pagination {
+    --swiper-pagination-color: #fff;
+    --swiper-pagination-bullet-inactive-color: #fff;
+  }
+{% endstyle %}
+
+<customer-reviews
+  class="customer-reviews{% if section.settings.box_class != blank %} {{ section.settings.box_class }}{% endif %}"
+  style="
+    --bg-color: {{ section.settings.bg_color }};
+    --pc-padding-top: {{ section.settings.padding_top }}px;
+    --pc-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --mob-padding-top: {{ section.settings.padding_top_M }}px;
+    --mob-padding-bottom: {{ section.settings.padding_bottom_M }}px;
+    --section-title: {{ section.settings.section_title }};
+    --section-desc: {{ section.settings.section_desc }};
+    --star-color: {{ section.settings.star_color }};
+    --reviews-color: {{ section.settings.reviews_color }};
+    {% if section.settings.bg_image_pc != blank %}
+      --bg-image-pc: url('{{ section.settings.bg_image_pc | image_url: width: 1920 }}');
+    {% endif %}
+    {% if section.settings.bg_image_mob != blank %}
+      --bg-image-mob: url('{{ section.settings.bg_image_mob | image_url: width: 800 }}');
+    {% elsif section.settings.bg_image_pc != blank %}
+      --bg-image-mob: url('{{ section.settings.bg_image_pc | image_url: width: 800 }}');
+    {% endif %}
+  "
+  {% if section.settings.box_id != blank %}
+    id="{{ section.settings.box_id }}"
+  {% endif %}
+>
+  <div class="{{ section.settings.section_width }}">
+    {% if section.settings.heading_title != blank or section.settings.heading_desc != blank %}
+      <div class="customer-reviews__heading">
+        {% if section.settings.heading_title != blank %}
+          <h2 class="title">{{ section.settings.heading_title }}</h2>
+        {% endif %}
+        {% if section.settings.heading_desc != blank %}
+          <div class="desc">{{ section.settings.heading_desc }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="customer-reviews__wrapper swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide" {{ block.shopify_attributes }}>
+            {% if block.settings.image != blank %}
+              <div class="image">
+                {{
+                  block.settings.image
+                  | image_url: width: 1200
+                  | image_tag: loading: 'lazy', alt: block.settings.content
+                }}
+              </div>
+            {% endif %}
+            <div class="info">
+              {% if block.settings.star_count > 0 %}
+                <div class="star-list">
+                  {% for i in (1..block.settings.star_count) %}
+                    <span class="star">★</span>
+                  {% endfor %}
+                </div>
+              {% endif %}
+              {% if block.settings.content != blank %}
+                <div class="content">{{ block.settings.content }}</div>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</customer-reviews>
+
+<script>
+  window.customElements.get('customer-reviews') ||
+    window.customElements.define(
+      'customer-reviews',
+      class extends HTMLElement {
+        connectedCallback() {
+          document.readyState === 'loading'
+            ? window.addEventListener('DOMContentLoaded', () => this.init())
+            : this.init();
+        }
+        init() {
+          const wrapper = this.querySelector('.customer-reviews__wrapper.swiper');
+          if (!wrapper) return;
+          new Swiper(wrapper, {
+            slidesPerView: 'auto',
+            spaceBetween: 16,
+            navigation: {
+              prevEl: wrapper.querySelector('.swiper-button-prev'),
+              nextEl: wrapper.querySelector('.swiper-button-next'),
+            },
+            pagination: {
+              el: wrapper.querySelector('.swiper-pagination'),
+              clickable: true,
+            },
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "用户评价",
+  "disabled_on": {
+    "groups": ["footer", "header"]
+  },
+  "tag": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "容器宽度",
+      "default": "page-width",
+      "options": [
+        { "value": "full-width", "label": "全宽" },
+        { "value": "page-width", "label": "容器宽度" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "box_id",
+      "label": "盒子 ID 名"
+    },
+    {
+      "type": "text",
+      "id": "box_class",
+      "label": "盒子类名"
+    },
+    {
+      "type": "header",
+      "content": "标题区"
+    },
+    {
+      "type": "text",
+      "id": "heading_title",
+      "label": "标题",
+      "default": "Customer Reviews"
+    },
+    {
+      "type": "text",
+      "id": "heading_desc",
+      "label": "描述"
+    },
+    {
+      "type": "header",
+      "content": "背景图片"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image_pc",
+      "label": "PC 端背景图"
+    },
+    {
+      "type": "image_picker",
+      "id": "bg_image_mob",
+      "label": "移动端背景图",
+      "info": "留空则使用 PC 端背景图"
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC 端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC 端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_top_M",
+      "label": "移动端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_M",
+      "label": "移动端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "色值配置"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "color",
+      "id": "section_title",
+      "label": "标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "section_desc",
+      "label": "描述颜色",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "星星颜色",
+      "default": "#fbbf23"
+    },
+    {
+      "type": "color",
+      "id": "reviews_color",
+      "label": "评价文字颜色",
+      "default": "#000000"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "评价卡片",
+      "type": "review",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "图片"
+        },
+        {
+          "type": "range",
+          "id": "star_count",
+          "label": "星星数量",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "评价内容"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "用户评价",
+      "category": "新增功能版块"
+    }
+  ]
+}
+{% endschema %}

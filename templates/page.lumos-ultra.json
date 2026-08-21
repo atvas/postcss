@@ -1,0 +1,1864 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "components_banner_EM89RU": {
+      "type": "components-banner",
+      "blocks": {
+        "drawer_content_rGHbi7": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "most-savings",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "<style>\n  #shopify-section-template--25480371011881__section_content_meida_jjYWN7 .content-mediaNEW {\n    padding: var(--spacer9) 16px var(--spacer9);\n    --section-bg: ;\n    --h-title-color: #272727;\n    --h-msg-color: #272727;\n    --h-max-width: 800px;\n    --m-wrapper-radius: var(--radius0);\n    --h-icon-size: 200px;\n    --swiper-block-bg: #d3e7ff;\n  }\n</style>\n<div class=\"content-mediaNEW default\">\n  <div class=\"we-container\">\n    <!-- center  right mcenter -->\n    \n      <div class=\"heading center mcenter  \">\n        \n        \n          <h2 class=\"title header-l\">How to Get the Most Savings</h2>\n        \n        \n      </div>\n    \n\n    \n    \n\n    \n\n    \n      <div class=\"content-mediaNEW__wrapper  \" is=\"video-play-button\" data-media-type=\"image\" x-data=\"{ open: false}\">\n        \n          <div class=\"media_wrapper\">\n            <div class=\"media_wrapper__popup\">\n              <div class=\"popup_button\" x-bind:disabled=\"open\"></div>\n            </div>\n          </div>\n        \n        \n        \n          <!-- 图片 -->\n          \n            \n\n\n\n\n\n<img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=3082\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=400 400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=500 500w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=600 600w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=800 800w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=1200 1200w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=1400 1400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901.png?v=1775043910&amp;width=1600 1600w\" width=\"3082\" height=\"476\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n          \n          \n            \n\n\n\n\n\n<img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901_91e650de-9df6-422f-b6b3-673458681059.png?v=1775045110&amp;width=600\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901_91e650de-9df6-422f-b6b3-673458681059.png?v=1775045110&amp;width=400 400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901_91e650de-9df6-422f-b6b3-673458681059.png?v=1775045110&amp;width=500 500w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42901_91e650de-9df6-422f-b6b3-673458681059.png?v=1775045110&amp;width=600 600w\" width=\"600\" height=\"1052\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n          \n        \n      </div>\n    \n\n    \n  </div>\n</div>",
+            "liquid": "",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        },
+        "drawer_content_DCXWYF": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "priching-drawer",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "<style>\n    #drawer-scroll-container {\n\n      --section-bg: #000000;\n      --title-color: #ffffff;\n      --subtitle-color: #ffffff;\n      --block-bg: #000000;\n      --wrapper-max-width: 874px;\n      --content-color: #827C95;\n      --heading-max-width: 1320px;\n    }\n\n    #drawer-scroll-container .scroll-container__heading {\n      justify-content: center;\n      text-align: center;\n    }\n\n    @media(max-width:768px) {\n      #drawer-scroll-container .swiper-button {\n        display: none\n      }\n    }\n  </style>\n  <we-scroll-container id=\"drawer-scroll-container\" class=\"scroll-container\" data-slides-per-view=\"auto\" switch-button-type=\"benefit-value\" data-style-type=\"benefit-value\" data-pagination-type=\"bullets\">\n    <div class=\"we-container\">\n\n      <div class=\"scroll-container__heading\">\n        <div class=\"heading_wrapper\">\n          <h1 class=\"title header-l\">Find the Right Bundle. Lock the Best Price</h1>\n\n        </div> \n      </div>\n      <div class=\"scroll-container__wrapper\">\n        <div class=\"swiper scroll-container__swiper benefit-value swiper-initialized swiper-horizontal swiper-backface-hidden\">\n\n          <div class=\"swiper-wrapper\" id=\"swiper-wrapper-979ce7771bfec255\" aria-live=\"polite\" style=\"transition-duration: 0ms; transform: translate3d(0px, 0px, 0px); transition-delay: 0ms;\">\n\n            <div class=\"swiper-slide ultra_bundle swiper-slide-active\" data-tabs=\"1\" role=\"group\" aria-label=\"1 / 5\" style=\"margin-right: 16px;\">\n\n              <div class=\"swiper-slide__image\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1_600cc8e6-2e1c-49af-9c8a-b7bcc228d5e6.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1_600cc8e6-2e1c-49af-9c8a-b7bcc228d5e6.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"eager\" fetchpriority=\"high\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1_600cc8e6-2e1c-49af-9c8a-b7bcc228d5e6.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1_600cc8e6-2e1c-49af-9c8a-b7bcc228d5e6.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n\n\n              </div>\n\n              <div class=\"swiper-slide__info ultra_bundle\">\n                <div class=\"title subtitle only-uv\">6W UV Basic</div>\n                <div class=\"selling-points\">\n                  <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                </div>\n                <div class=\"price-contrast\">\n                  <div class=\"item\">\n                    <div class=\"price title-m\">$3,399\n                    </div>\n                    <p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$2,300</b> off MSRP</p>\n\n                    <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                  </div>\n                  <div class=\"item\">\n                    <div class=\"price title-m\">\n                      <span>$3,699</span>\n\n                      <span style=\"display:none\"></span>\n                    </div>\n                    <div class=\"tag\">Kickstarter Price</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n\n\n\n            <div class=\"swiper-slide ultra_bundle swiper-slide-next\" data-tabs=\"1\" role=\"group\" aria-label=\"2 / 5\" style=\"margin-right: 16px;\">\n\n              <div class=\"swiper-slide__image\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-1_eb14f8d1-5f5d-46b2-8fae-6b92e6457e92.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-1_eb14f8d1-5f5d-46b2-8fae-6b92e6457e92.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"eager\" fetchpriority=\"high\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-1_eb14f8d1-5f5d-46b2-8fae-6b92e6457e92.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-1_eb14f8d1-5f5d-46b2-8fae-6b92e6457e92.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n\n\n              </div>\n\n              <div class=\"swiper-slide__info ultra_bundle\">\n                <div class=\"title subtitle\">60W Duo Creator</div>\n                <div class=\"selling-points\">\n                  <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                  <div class=\"points\">MOPA 60W</div>\n                </div>\n                <div class=\"price-contrast\">\n                  <div class=\"item\">\n                    <div class=\"price title-m\">$5,490</div>\n                    <p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$3,509 </b> off MSRP</p>\n                    <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                  </div>\n                  <div class=\"item\">\n                    <div class=\"price title-m\">\n                      <span>$5,790</span>\n                      <span style=\"display:none\"></span>\n                    </div>\n                    <div class=\"tag\">Kickstarter Price</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n\n\n\n            <div class=\"swiper-slide ultra_bundle\" data-tabs=\"1\" role=\"group\" aria-label=\"3 / 5\" style=\"margin-right: 16px;\">\n\n              <div class=\"swiper-slide__image\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-2_c5691899-e854-45e6-b663-1f61c34e6365.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-2_c5691899-e854-45e6-b663-1f61c34e6365.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"eager\" fetchpriority=\"high\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-2_c5691899-e854-45e6-b663-1f61c34e6365.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-2_c5691899-e854-45e6-b663-1f61c34e6365.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n\n\n              </div>\n\n              <div class=\"swiper-slide__info ultra_bundle\">\n                <div class=\"title subtitle\">100W Duo Creator</div>\n                <div class=\"selling-points\">\n                  <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                  <div class=\"points\">MOPA 100W</div>\n                </div>\n                <div class=\"price-contrast\">\n                  <div class=\"item\">\n                    <div class=\"price title-m\">$6,690 <span>Limited</span>\n                    </div>\n                    <p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$5,009</b> off MSRP</p>\n                    <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                  </div>\n                  <div class=\"item\">\n                    <div class=\"price title-m\"> <span>$6,990 </span>\n                      <span>Limited</span>\n                    </div>\n                    <div class=\"tag\">Kickstarter Super Early Bird</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n\n\n\n            <div class=\"swiper-slide ultra_bundle\" data-tabs=\"1\" role=\"group\" aria-label=\"4 / 5\" style=\"margin-right: 16px;\">\n\n              <div class=\"swiper-slide__image\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-3_1e09055a-d905-429f-bbb3-b02c9569bb38.png?v=1774593929&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-3_1e09055a-d905-429f-bbb3-b02c9569bb38.png?v=1774593929&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"eager\" fetchpriority=\"high\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-3_1e09055a-d905-429f-bbb3-b02c9569bb38.png?v=1774593929&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-3_1e09055a-d905-429f-bbb3-b02c9569bb38.png?v=1774593929&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n\n\n              </div>\n\n              <div class=\"swiper-slide__info ultra_bundle\">\n                <div class=\"title subtitle\">60W Duo Deluxe</div>\n                <div class=\"selling-points\">\n                  <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                  <div class=\"points\">MOPA 60W</div>\n                  <div class=\"points\">Rotary Attachment</div>\n                  <div class=\"points\">Auto Conveyor</div>\n                  <div class=\"points\">AirGuard Ultra 2.0 Fume Extractor </div>\n                </div>\n                <div class=\"price-contrast\">\n                  <div class=\"item\">\n                    <div class=\"price title-m\">$6,890 <span>Limited</span>\n                    </div>\n                    <p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$5,209</b> off MSRP</p>\n                    <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                  </div>\n                  <div class=\"item\">\n                    <div class=\"price title-m\">\n                      <span>$7,190 </span>\n                      <span>Limited</span>\n                    </div>\n                    <div class=\"tag\">Kickstarter Super Early Bird</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n\n\n\n            <div class=\"swiper-slide ultra_bundle\" data-tabs=\"1\" role=\"group\" aria-label=\"5 / 5\" style=\"margin-right: 16px;\">\n\n              <div class=\"swiper-slide__image\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-4_b900bb90-bf49-431c-b140-f10e95ae72d4.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-4_b900bb90-bf49-431c-b140-f10e95ae72d4.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"eager\" fetchpriority=\"high\" sizes=\"100vw\" class=\" \n   pc-only\n\">\n\n\n\n\n\n\n\n                <img src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-4_b900bb90-bf49-431c-b140-f10e95ae72d4.png?v=1774593930&amp;width=454\" alt=\"\" srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/20240415-105719_1-4_b900bb90-bf49-431c-b140-f10e95ae72d4.png?v=1774593930&amp;width=400 400w\" width=\"454\" height=\"328\" loading=\"lazy\" fetchpriority=\"auto\" sizes=\"100vw\" class=\" \n   mob-only\n\">\n\n\n              </div>\n\n              <div class=\"swiper-slide__info ultra_bundle\">\n                <div class=\"title subtitle\">100W Duo Deluxe</div>\n                <div class=\"selling-points\">\n                  <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                  <div class=\"points\">MOPA 100W</div>\n                  <div class=\"points\">Rotary Attachment</div>\n                  <div class=\"points\">Auto Conveyor</div>\n                  <div class=\"points\">AirGuard Ultra 2.0 Fume Extractor </div>\n                </div>\n                <div class=\"price-contrast\">\n                  <div class=\"item\">\n                    <div class=\"price title-m\">$8,090 <span>Limited</span>\n                    </div>\n                    <p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$6,609</b> off MSRP</p>\n                    <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                  </div>\n                  <div class=\"item\">\n                    <div class=\"price title-m\">\n                      <span>$8,390</span><span>Limited</span>\n                    </div>\n\n                    <div class=\"tag\">Kickstarter Super Early Bird</div>\n                  </div>\n                </div>\n              </div>\n            </div>\n\n          </div>\n\n          <div class=\"swiper-button\">\n            <div class=\"swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-lock\">\n              <span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" aria-current=\"true\"></span>\n            </div>\n            <div class=\"button_wrapper\">\n              <div class=\"swiper-button-prev swiper-button-disabled swiper-button-lock\" tabindex=\"-1\" role=\"button\" aria-label=\"Previous slide\" aria-controls=\"swiper-wrapper-6bb8c1f45310c63e\" aria-disabled=\"true\"></div>\n              <div class=\"swiper-button-next swiper-button-lock swiper-button-disabled\" tabindex=\"-1\" role=\"button\" aria-label=\"Next slide\" aria-controls=\"swiper-wrapper-6bb8c1f45310c63e\" aria-disabled=\"true\"></div>\n            </div>\n          </div>\n\n          <div class=\"swiper-pagination\"></div>\n          <span class=\"swiper-notification\" aria-live=\"assertive\" aria-atomic=\"true\"></span>\n        </div>\n      </div>\n\n\n\n    </div>\n\n\n\n\n    <style>\n      .ultra-bundle-msg {\n        padding: var(--spacer5) 12px 0;\n      }\n\n      .ultra-bundle-msg p {\n        color: #999999;\n        font-weight: 400;\n        width: 100%;\n        display: block;\n      }\n\n      .ultra-bundle-msg .we-container {\n        gap: 24px;\n        align-items: center;\n        justify-content: center;\n      }\n\n      .ultra-bundle-msg button {\n        background: linear-gradient(90deg, #ae52ff 0%, #fb5047 100%);\n      }\n\n      @media (max-width: 768px) {\n        .ultra-bundle-msg p {\n          text-align: center;\n          font-size: 16px;\n        }\n      }\n    </style>\n    <div class=\"ultra-bundle-msg\">\n      <div class=\"we-container\">\n        <p class=\"title-m\">\n          <span style=\"color: #FC4D47;\">*</span> This limited-quantity VIP offer is available exclusively to deposit\n          holders who select Super Early Bird bundles.\n        </p>\n        <div class=\"banner_block_button\">\n          <a href=\"/products/lumos-ultra-deposit\"><button class=\"we-button  primary default  \">\n              <span>Unlock VIP Price with $50 Deposit</span>\n            </button>\n          </a>\n        </div>\n      </div>\n    </div>\n  </we-scroll-container>",
+            "liquid": "<style>\nwe-drawer#priching-drawer{\n--body-background: #000;\n    --max-width: 1660px;\n    --slor-max-width: 1352px;\n} \n</style>",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        },
+        "html_NC3E8q": {
+          "type": "html",
+          "settings": {
+            "html": "<style>\n\nwe-drawer[id=\"comparison-pp\"] {\n  --max-width: 960px;\n}\n.gradient-zs {\n   background: linear-gradient(to right, #AB4BFF, #3E93FB); \n  background-clip: text;\nfont-feature-settings: 'liga' off, 'clig' off; \n  color: transparent;\ntext-transform: capitalize;\n    font-size: calc(var(--font-text-s) - 4px);\n}\n.gradient-hs {\n   background: linear-gradient(to right, #FF564E, #AB4BFF); \n  background-clip: text;\nfont-feature-settings: 'liga' off, 'clig' off; \n  color: transparent;\ntext-transform: capitalize;\n    font-size: calc(var(--font-text-s) - 4px);\n}\n</style>\n<style>\n@media  (max-width: 479px) {\n    :root { \n        --spacer7: 60px; \n    }\n}\n@media screen and (min-width: 479px) and (max-width: 1399px) {\n    :root { \n        --spacer7: calc(60px + (64 - 60) * ((100vw - 479px) / (1399 - 479))); \n    }\n}\n</style>\n<style>\n  @media screen and (min-width: 768px) and (max-width: 1399px) {\n     .we-container,.section-image-tabs,.com-image-col{\n      padding-left: 16px !important;\n      padding-right: 16px !important;\n     }\n  }\n</style>"
+          }
+        },
+        "heading_jGqXE8": {
+          "type": "heading",
+          "settings": {
+            "heading": "World's First & Only One-stop <br>     <span style=\"color:#AB4BFF\">UV</span>+ <span style=\"color:#FF564E\">MOPA</span> Laser System",
+            "color": "#ffffff",
+            "font_size": "text-s"
+          }
+        },
+        "content_3iMhjM": {
+          "type": "content",
+          "settings": {
+            "content": "Reserve Your $300 VIP Credit with a $50 Deposit",
+            "color": "#cccccc",
+            "font_size": "title-l"
+          }
+        },
+        "button_gWKpyT": {
+          "type": "button",
+          "settings": {
+            "text": "Get VIP Access Now",
+            "class": "",
+            "attributes": "",
+            "link": "#deposit",
+            "open_tab": false
+          }
+        },
+        "drawer_content_zHJTgQ": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "comparison-pp",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "<div class=\"mopa-power-table\">\n      <div class=\"mopa-power-table__header\">\n        <div></div>\n\n        <div class=\"mopa-power-table__badge\">\n          <span>60W</span>\n          <small>MOPA</small>\n        </div>\n\n        <div class=\"mopa-power-table__badge\">\n          <span>100W</span>\n          <small>MOPA</small>\n        </div>\n      </div>\n\n      <!-- Gold -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Gold</div>\n        <div>≤ <span class=\"mopa-highlight\">1.5</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">2</span> mm</div>\n      </div>\n\n      <!-- Silver -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Silver</div>\n        <div>≤ <span class=\"mopa-highlight\">1.5</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">2</span> mm</div>\n      </div>\n\n      <!-- Titanium -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Titanium</div>\n        <div>≤ <span class=\"mopa-highlight\">3</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">4</span> mm</div>\n      </div>\n\n      <!-- Stainless Steel -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Stainless Steel</div>\n        <div>≤ <span class=\"mopa-highlight\">2</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">3</span> mm</div>\n      </div>\n\n      <!-- Brass -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Brass</div>\n        <div>≤ <span class=\"mopa-highlight\">2</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">3</span> mm</div>\n      </div>\n\n      <!-- Aluminum -->\n      <div class=\"mopa-power-table__row\">\n        <div class=\"mopa-power-table__material\">Aluminum</div>\n        <div>≤ <span class=\"mopa-highlight\">1.5</span> mm</div>\n        <div>≤ <span class=\"mopa-highlight\">2</span> mm</div>\n      </div>\n    </div>\n\n\n  <style>\n    /* ===== 组件根隔离 ===== */\n    .mopa-power-table {\n      display: flex;\n      flex-direction: column;\n      gap: 20px;\n    padding: 0 var(--spacer7);\n    }\n\n    /* 局部 reset 防止继承污染 */\n    .mopa-power-table *,\n    .mopa-power-table *::before,\n    .mopa-power-table *::after {\n      box-sizing: border-box;\n    }\n\n    /* header + row */\n    .mopa-power-table__header,\n    .mopa-power-table__row {\n      display: grid;\n      grid-template-columns:1.2fr 1fr 1fr;\n      align-items: center;\n    }\n\n    .mopa-power-table__header {\n      margin-bottom: 20px;\n    }\n\n    .mopa-power-table__row {\n      padding: 30px 0;\n      border-bottom: 1px solid #e5e5e5;\n    }\n\n    /* 第一行也有分割线时可以删除下面这句 */\n    .mopa-power-table__row:last-child {\n      border-bottom: none;\n    }\n\n    .mopa-power-table__material {\n      font-weight: 700;\n      font-size: 22px; \n    }\n\n    .mopa-highlight {\n      color: #e53935;\n      font-weight: 600;\n    }\n\n    /* badge */\n    .mopa-power-table__badge {\n      display: inline-flex;\n      flex-direction: column;\n      align-items: center;\n      justify-content: center;\n      width: 60px;\n      height: 60px;\n      border: 2px solid #e53935;\n      border-radius: 8px;\n      color: #e53935;\n      font-weight: 600;\n    }\n\n    .mopa-power-table__badge span {\n      font-size: 16px;\n    }\n\n    .mopa-power-table__badge small {\n      font-size: 11px;\n      margin-top: 4px;\n      letter-spacing: 1px;\n    }\n  @media(max-width:768px){\n    .mopa-power-table{\n      padding: 0;\n    }\n   .mopa-power-table__row{\n      padding: 16px 0;\n    }\n    .mopa-power-table__material{\n      font-size: 18px;\n    }\n    .mopa-power-table{\n      gap: 16px;\n    }\n  .mopa-power-table__badge{\n      width: 48px;\n      height: 48px;\n      padding: 4px;\n    }\n    .mopa-power-table__badge span{\n      font-size: 14px;\n    }\n.mopa-power-table__badge small{\n      margin-top: 0;\n    }\n  }\n  </style>",
+            "liquid": "",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "drawer_content_rGHbi7",
+        "drawer_content_DCXWYF",
+        "html_NC3E8q",
+        "heading_jGqXE8",
+        "content_3iMhjM",
+        "button_gWKpyT",
+        "drawer_content_zHJTgQ"
+      ],
+      "custom_css": [
+        "button {background: linear-gradient(90deg, #ae52ff 0%, #fb5047 100%); margin-top: var(--spacer6);}",
+        "button span {font-size: var(--body-subtitle);}",
+        ".container {padding: var(--spacer9) 0; max-width: 1500px;}",
+        ".desc p {font-size: 28px; font-weight: 400;}",
+        "@media (max-width: 768px) {h1 {font-size: 24px; } .container {padding: 44px 0; } .desc p {font-size: 14px; } .ksicon {height: 18px; } button {margin-top: 12px; }}"
+      ],
+      "name": "Banner",
+      "settings": {
+        "section_id": "productPageMain",
+        "image_size": "auto",
+        "image": "shopify://shop_images/Rectangle_1697_42f7208a-e2d9-48c6-87e6-730bce0f617e.png",
+        "image_mobile": "shopify://shop_images/Rectangle_1722.png",
+        "section_style": "tiling",
+        "content_width": 890,
+        "content_gap": "--spacer3",
+        "desktop_text_position": "center-left",
+        "mobile_text_position": "mobile-top",
+        "mobile_text_align": "mobile-text-center",
+        "mask": 0,
+        "animate__text": false,
+        "show_down_guidelines": false,
+        "section_background": "#000000",
+        "css": "@media(min-width:768px){\n  .components-banner-{{ section.id }} .container .wrapper{\nmargin-top: -20vh;\n}\n}\n@media(min-width:768px) and (max-width:1660px){\n  .components-banner-{{ section.id }} .container .wrapper h1{\n    font-size: 48px;\n  }\n  .components-banner-{{ section.id }} .container {\n    padding: var(--spacer9) 32px !important;\n  }\n\n  .components-banner-{{ section.id }}{\n    min-height: 660px;\n  }\n  .components-banner-{{ section.id }}>img{\n     min-height: 660px;\nobject-fit: cover;\n  }\n}",
+        "spacer_top": "--spacer0",
+        "spacer_bottom": "--spacer0",
+        "radius": "--radius0"
+      }
+    },
+    "section_anchor_nav_float_qf7hKW": {
+      "type": "section-anchor-nav-float",
+      "blocks": {
+        "item_8ttbUH": {
+          "type": "item",
+          "settings": {
+            "title": "VIP Offer",
+            "section_id": "deposit"
+          }
+        },
+        "item_9DaRiL": {
+          "type": "item",
+          "settings": {
+            "title": "Why Lumos Ultra",
+            "section_id": "why-ultra"
+          }
+        },
+        "item_cqNJF9": {
+          "type": "item",
+          "settings": {
+            "title": "UV + MOPA Power",
+            "section_id": "ultra-uv-mopa"
+          }
+        },
+        "item_T77fyF": {
+          "type": "item",
+          "settings": {
+            "title": "One-Click Workflow",
+            "section_id": "workflow"
+          }
+        },
+        "item_LmbYQK": {
+          "type": "item",
+          "settings": {
+            "title": "Boost Your ROI",
+            "section_id": "roi"
+          }
+        },
+        "item_PdxwGY": {
+          "type": "item",
+          "settings": {
+            "title": "Bundles & Pricing",
+            "section_id": "pricing"
+          }
+        },
+        "item_zah3R6": {
+          "type": "item",
+          "settings": {
+            "title": "FAQ",
+            "section_id": "faq"
+          }
+        }
+      },
+      "block_order": [
+        "item_8ttbUH",
+        "item_9DaRiL",
+        "item_cqNJF9",
+        "item_T77fyF",
+        "item_LmbYQK",
+        "item_PdxwGY",
+        "item_zah3R6"
+      ],
+      "custom_css": [],
+      "name": "Anchor Nav Float",
+      "settings": {
+        "title": "Unlock $300 VIP Savings",
+        "trigger_element": "productPageMain",
+        "scroll_offset": 100,
+        "btn_text": "Pay $50 Deposit Now",
+        "btn_url": "/products/lumos-ultra-deposit",
+        "nav_heading_bg": "#ffffff",
+        "btn_bg_color": "#7e00ff",
+        "btn_text_color": "#ffffff",
+        "bg_color": "rgba(255, 255, 255, 0.70)",
+        "nav_item_bg": "rgba(0, 0, 0, 0.08)",
+        "item_color": "#666666",
+        "nav_item_active_bg": "#ffffff",
+        "item_active_color": "#181818"
+      }
+    },
+    "section_content_meida_hnKVkF": {
+      "type": "section-content-meida",
+      "blocks": {
+        "custom_html_ig6kFg": {
+          "type": "custom_html",
+          "settings": {
+            "html": "<style> \n        .steps-wrapper {\n          position: relative;\n          margin-bottom: 60px;\n        }\n\n\n        .steps-wrapper .title {\n          text-align: center;\n        }\n\n        .steps-wrapper .cart-small {\n          color: rgba(255, 255, 255, 0.60);\n        }\n\n        .cart-desc {\n          font-weight: 400;\n          opacity: 0.8;\n          text-align: left;\n        }\n\n        .steps-cards {\n          margin-top: 12px;\n          display: grid;\n          grid-template-columns: repeat(3, 1fr);\n          gap: 14px;\n          color: #fff;\n          padding-top: 20px;\n        }\n\n        .steps-cards .steps-card__item {\n          min-height: 240px;\n          border-radius: 20px;\n          padding: 40px 30px;\n          background: rgba(255, 255, 255, 0.2);\n          backdrop-filter: blur(12px);\n          border: 1px solid rgba(255, 255, 255, 0.2);\n          box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);\n          display: flex;\n          flex-direction: column;\n          gap: 14px;\n        }\n\n        .steps-cards .cart-small {\n          margin-top: auto;\n          display: flex;\n          gap: 4px;\n          justify-content: space-between;\n\n        }\n\n        .steps-cards .cart-small button {\n          font-size: 14px;\n          background: transparent !important;\n          border: none;\n          width: fit-content;\n          color: #fff;\n          padding: 0 !important;\n          text-decoration: underline;\n        }\n\n        .steps-head {\n          margin-top: var(--spacer6);\n          display: grid;\n          grid-template-columns: repeat(3, 1fr);\n          gap: 16px;\n          align-items: center;\n        }\n\n\n        .step-num {\n          font-size: 36px;\n          font-weight: 700;\n          line-height: 1;\n          display: flex;\n          align-items: center;\n          gap: 10px;\n          opacity: 0.3;\n          position: relative;\n        }\n\n        .step-num .time {\n          position: absolute;\n          top: 0;\n          font-weight: 400;\n          color: #fff;\n          left: 0;\n          transform: translateY(calc(-100% - 18px));\n        }\n\n\n        .step-num.active {\n          opacity: 1;\n        }\n\n        .step-num:first-child .line::after {\n          left: -24px;\n        }\n\n        .step-num:first-child .line {\n          width: calc(100% - 38px);\n          margin-left: 30px;\n        }\n\n        .step-num .line {\n          height: 3px;\n          width: calc(100% - 24px);\n          background: rgba(255, 255, 255, 0.92);\n          position: relative;\n          margin-left: 12px;\n\n        }\n\n        .step-num .line::after {\n          content: \"\";\n          position: absolute;\n          left: -24px;\n          top: 50%;\n          width: 12px;\n          height: 12px;\n          background: #fff;\n          border-radius: 50px;\n          transform: translateY(-50%) rotate(45deg);\n        }\n\n        .step-num.last .line {\n          display: none;\n        }\n\n        .cart-title {\n          display: flex;\n          align-items: center;\n          gap: 14px;\n          text-align: left;\n        }\n\n        .cart-title img {\n          width: 40px;\n          height: 40px;\n        }\n\n        @media(max-width: 768px) {\n          .steps-cards .steps-card__item {\n            padding: 20px 16px;\n          }\n\n\n          .steps-cards .cart-small {\n            flex-direction: column;\n            align-items: safe;\ngap:8px\n          }\n\n          .cart-title img {\n            width: 28px;\n            height: 28px;\n          }\n          .steps-wrapper{\n            margin-bottom: 32px;\n          }\n\n          .steps-cards {\n            grid-template-columns: repeat(1, 1fr);\n            padding-left: 24px;\n          }\n\n          .steps-cards .steps-card__item:first-child {\n            min-height: 136px;\n          }\n\n          .steps-cards .steps-card__item {\n            min-height: auto;\n            gap: 8px;\n            border-radius: 8px;\n            min-height: 154px;\n          }\n\n          .steps-cards .steps-card__item:nth-child(2) {\n            min-height: 187px;\n          }\n\n          .steps-main {\n            padding-left: 16px;\n            padding-right: 16px;\n          }\n\n          .step-num:first-child .line {\n            width: 4px;\n            margin-left: 0;\n          }\n\n          .steps-head {\n            position: absolute;\n            top: 0;\n            left: 0px;\n            height: 100%;\n            grid-template-columns: 1fr;\n            grid-template-rows: 168px 213px 1fr;\n            margin-top: 0;\n          }\n\n          .step-num {\n            align-items: center;\n            font-size: 28px;\n            height: calc(100% - 12px);\n          }\n\n          .cart-title {\n            font-size: 18px;\n          }\n\n          .cart-desc {\n            font-size: 14px;\n          }\n\n          .steps-cards {\n            padding-left: 0;\n          }\n\n          .step-num .line {\n            height: 100%;\n            width: 4px;\n            margin-left: 0;\n            margin-top: 6px;\n          }\n\n          .step-num .line::after {\n            bottom: 0;\n            top: auto;\n            left: 50%;\n            transform: translateX(-50%);\n          }\n\n          .steps-cards {\n            gap: 45px;\n          }\n\n          .step-num .time {\n            top: 0;\n            left: 20px;\n            font-size: 14px;\n            white-space: nowrap;\n            transform: translateY(-100%);\n          }\n\n          .step-num .line::after {\n            bottom: auto;\n            top: -20px;\n          }\n\n          .step-num:first-child .line::after {\n            left: 50%;\n            transform: translateX(-50%);\n          }\n\n        }\n      </style>\n     <div class=\"steps-wrapper\">\n        <div class=\"steps-main\">\n          <div class=\"steps-main\">\n            <div class=\"steps-head\">\n              <div class=\"step-num active\">\n                <span class=\"time title-l\">Before April 21</span>\n                <span class=\"line\"></span>\n              </div>\n              <div class=\"step-num\">\n                <span class=\"time title-l\">April 21 – May 31</span>\n                <span class=\"line\"></span>\n              </div>\n              <div class=\"step-num\">\n                <span class=\"time title-l\">Starting From June</span>\n                <span class=\"line\"></span>\n              </div>\n            </div>\n          </div>\n\n          <div class=\"steps-cards\">\n            <article class=\"steps-card__item active\">\n              <div class=\"cart-title title-l\">\n                <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/unlock_1.png?v=1775037630\" alt=\"\">\n                <span>Reserve VIP Perks with $50</span>\n              </div>\n              <div class=\"cart-desc body-base\">Fully refundable. Zero risk. VIP access locked. Place your deposit by April 21.</div>\n            </article>\n\n            <article class=\"steps-card__item\">\n              <div class=\"cart-title title-l\">\n                <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/unlock_2.png?v=1775037620\" alt=\"\">\n                <span>Back us on Kickstarter</span>\n              </div>\n              <div class=\"cart-desc body-base\">Kickstarter bundles start from $3,699. Grab limited Super Early Bird\n                spots on select tiers for the best public launch price.</div>\n              <div class=\"cart-small body-small\">\n                <button id=\"priching-drawer\">View All Bundle Pricing &gt;</button>\n                <button id=\"most-savings\">Save More with Deposit &gt;</button>\n\n              </div>\n            </article>\n\n            <article class=\"steps-card__item\">\n              <div class=\"cart-title title-l\">\n                <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/unlock_2.png?v=1775037620\" alt=\"\">\n                <span>\n                  Receive your $300 VIP Cashback\n                </span>\n              </div>\n              <div class=\"cart-desc body-base\">Includes your $50 Deposit Refund + $250 VIP Cashback. \n</div>\n            </article>\n          </div>\n        </div>\n      </div>\n<div class=\"banner_block_button\"> \n  <a href=\"/products/lumos-ultra-deposit\"><button class=\"we-button  primary default  \">\n       <span>Lock Your $3,399 Price for $50</span> \n    </button> </a>\n<p class=\"title-s\" style=\"margin-top:16px;color:#ffffffa7;font-weight: 400;\">Available Markets:   <b style=\"color:#ffffff;\">Contiguous US</b> | <b style=\"color:#ffffff;\">CA</b> | <b style=\"color:#ffffff;\">EU</b> | <b style=\"color:#ffffff;\">UK</b></p>\n<p class=\"title-s\" style=\"margin-top:8px;color:#ffffffa7;font-weight: 400;\">Free Shipping • VAT &amp; Customs Covered</p>\n          </div>"
+          }
+        }
+      },
+      "block_order": [
+        "custom_html_ig6kFg"
+      ],
+      "custom_css": [
+        ".we-container {display: flex; flex-direction: column; position: relative;}",
+        ".content-mediaNEW__blocks {order: 1;}",
+        "button {background: linear-gradient(90deg, #ae52ff 0%, #fb5047 100%);}",
+        "button span {font-size: var(--body-subtitle);}",
+        "@media (max-width: 768px) {.msg {font-size: 16px; } button {padding: 12px 20px; }}"
+      ],
+      "name": "Content Media",
+      "settings": {
+        "section_id": "deposit",
+        "title": "Unlock $300 VIP Savings with a $50 Deposit",
+        "desc": "Enjoy our best launch deal on Kickstarter (from $3,699) —and $300 Extra VIP Cashback",
+        "pc_image": "shopify://shop_images/Frame_6601_264f17b3-a92a-46dc-8988-7e8be89fe4ec.png",
+        "mb_image": "shopify://shop_images/Frame_66021.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mcenter",
+        "bg_color": "rgba(0,0,0,0)",
+        "title_color": "#ffffff",
+        "desc_color": "#f8f8f8",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "max_width": 1100,
+        "heading_icon_size": 350,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "#shopify-section-{{ section.id }} .content-mediaNEW {\n  background: url(\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Section-3_de5d6837-5ee4-47c9-943e-f07724ea6b70.png?v=1772779053\")\n    no-repeat center center;\n  background-size: cover;\n}",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "section_content_meida_jjYWN7": {
+      "type": "section-content-meida",
+      "disabled": true,
+      "name": "Content Media",
+      "settings": {
+        "section_id": "",
+        "title": "How to Get the Most Savings",
+        "desc": "",
+        "pc_image": "shopify://shop_images/Frame_42901.png",
+        "mb_image": "shopify://shop_images/Frame_42901_91e650de-9df6-422f-b6b3-673458681059.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mcenter",
+        "bg_color": "",
+        "title_color": "#272727",
+        "desc_color": "#272727",
+        "spacer": "--spacer9",
+        "spacer_bottom": "--spacer9",
+        "radius": "--radius0",
+        "heading_font_size": "header-l",
+        "content_font_size": "body-base",
+        "max_width": 800,
+        "heading_icon_size": 200,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "components_banner_qneGEC": {
+      "type": "components-banner",
+      "blocks": {
+        "heading_KqPD9V": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lumos Ultra",
+            "color": "#f1f1f1",
+            "font_size": "header-l"
+          }
+        },
+        "content_aEAeky": {
+          "type": "content",
+          "settings": {
+            "content": "<span style=\"font-weight: 400;\">\nUV Meets MOPA.<br>\n One Machine. Endless Applications.</span>",
+            "color": "#f1f1f1",
+            "font_size": "title-l"
+          }
+        },
+        "video_mNJiN6": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/20260319_WeCreat Lumos Ultra_众筹.mp4",
+            "btn_bg_video": "shopify://files/videos/ultra 开场10s介绍片.mp4",
+            "video_play_button": "",
+            "video_background": true,
+            "custom_button_text": "",
+            "custom_button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_KqPD9V",
+        "content_aEAeky",
+        "video_mNJiN6"
+      ],
+      "custom_css": [
+        ".popup_video {justify-content: center; margin-top: 14px;}",
+        "button {box-shadow: 8px 0 20px 0 rgba(255, 86, 78, 0.6), -8px 0 20px 0 rgba(171, 75, 255, 0.6);}",
+        "button span {display: none;}",
+        ".we-container {flex-direction: column-reverse; display: flex;}",
+        "video {border-radius: 20px;}",
+        ".container {position: relative; padding: 0 16px 32px; align-items: center;}",
+        "@media (max-width: 768px) {.desc p {font-size: 14px; } .popup_video {margin-top: 0; align-items: center; } button {height: 48px; } video {border-radius: 0; }}"
+      ],
+      "name": "Banner",
+      "settings": {
+        "section_id": "",
+        "image_size": "auto",
+        "video": "shopify://files/videos/ultra 官网 环绕.mp4",
+        "video_mobile": "shopify://files/videos/ultra 官网 环绕.mp4",
+        "section_style": "safe_zone",
+        "content_width": 800,
+        "content_gap": "--spacer3",
+        "desktop_text_position": "top-center",
+        "mobile_text_position": "mobile-top",
+        "mobile_text_align": "mobile-text-center",
+        "mask": 0,
+        "animate__text": false,
+        "show_down_guidelines": false,
+        "section_background": "#000000",
+        "css": "@media(max-width:768px){\n    .components-banner-{{ section.id }}.safe_zone{\n        padding: var(--spacer7) 0;\n      }\n     .components-banner-{{ section.id }}.safe_zone .container{\n      background: linear-gradient(182deg, #000 76.78%, rgba(0, 0, 0, 0.00) 98.45%);\n        margin-bottom: -60px;\n      }\n      .components-banner-{{ section.id }}.safe_zone .we-container>video{\n        min-height: 410px;\n        object-fit: cover;\n      }\n  }",
+        "spacer_top": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius0"
+      }
+    },
+    "section_content_meida_ybYgj9": {
+      "type": "section-content-meida",
+      "custom_css": [
+        ".content-mediaNEW__wrapper {margin-top: 0;}"
+      ],
+      "name": "Content Media",
+      "settings": {
+        "section_id": "why-ultra",
+        "title": "",
+        "desc": "",
+        "pc_image": "shopify://shop_images/Rectangle_1738.png",
+        "mb_image": "shopify://shop_images/M_1_3f29772e-ffc5-4ea5-81b0-1808e99835d4.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mcenter",
+        "bg_color": "#000000",
+        "title_color": "#272727",
+        "desc_color": "#272727",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius0",
+        "heading_font_size": "header-m",
+        "content_font_size": "body-base",
+        "max_width": 800,
+        "heading_icon_size": 200,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "user_endorsement_rTCaEd": {
+      "type": "user-endorsement",
+      "blocks": {
+        "block_7xAdm7": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6788_a0f53252-82da-4700-b54c-c555df90f8c8.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_geHt9G": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Group_260.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_gJxcKW": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6786_91309d25-d327-4f00-95af-6f9065f6fe01.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_QhL7nw": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Group_261.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_WK7VYg": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6790_825372e0-d8eb-41ea-b6fa-a7d938fe94ae.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_KXzej8": {
+          "type": "block",
+          "disabled": true,
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6789_611cdc16-bb9a-41ea-a9b3-b5f656668de5.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_TczhMC": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6788_a0f53252-82da-4700-b54c-c555df90f8c8.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_ycYiJp": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Group_260.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_98ftV6": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6786_91309d25-d327-4f00-95af-6f9065f6fe01.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_xhNd4q": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/Frame_6790_825372e0-d8eb-41ea-b6fa-a7d938fe94ae.png",
+            "media_type": "image",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_7xAdm7",
+        "block_geHt9G",
+        "block_gJxcKW",
+        "block_QhL7nw",
+        "block_WK7VYg",
+        "block_KXzej8",
+        "block_TczhMC",
+        "block_ycYiJp",
+        "block_98ftV6",
+        "block_xhNd4q"
+      ],
+      "custom_css": [
+        ".content-wrapper {display: none;}",
+        ".media-wrapper {min-height: auto; background: #fff; height: 100%;}",
+        ".desc {color: #666;}",
+        ".swiper-slide {display: flex; flex-direction: column; width: auto; max-width: 100%; height: 591px; border-radius: 0;}",
+        ".lumos-ultra-mob-image img {width: 100%;}",
+        "@media (max-width: 768px) {.desc {font-size: 16px; } .user-endorsement__wrapper {display: none; } .lumos-ultra-mob-image {margin-top: 20px; }}"
+      ],
+      "name": "User Endorsement",
+      "settings": {
+        "title": "<span style=\"color:#AB4BFF\">UV</span> Refinement + <span style=\"color:#FF564E\">MOPA</span>  Brilliance",
+        "desc": "Hybrid Materials. Precision Craft. Exceptional Value.",
+        "html": "<div class=\"lumos-ultra-mob-image mob-only\">\n <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_7025.png?v=1772605109\" alt=\"\" class=\"full\">\n</div>",
+        "heading_t_color": "#181818",
+        "section_id": "",
+        "bg_color": "#ffffff",
+        "heading_max_width": 1320,
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "black_friday": false,
+        "infinite_scroll": true,
+        "block_centered": true,
+        "block_max_width": 318,
+        "block_title_color": "#272727",
+        "block_desc_color": "#666666",
+        "block_mask": "linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(0, 0, 0, 0) 97%)"
+      }
+    },
+    "components_banner_wm73KE": {
+      "type": "components-banner",
+      "blocks": {
+        "heading_wNDwnC": {
+          "type": "heading",
+          "settings": {
+            "heading": "10+ Processes. Countless Materials. <br>\nInfinite Creative Freedom.",
+            "color": "#ffffff",
+            "font_size": "header-l"
+          }
+        },
+        "content_GyP8Bq": {
+          "type": "content",
+          "settings": {
+            "content": "Cold UV precision meets MOPA’s atomic-level control—master 2,500+ materials and 10+ processes in one desktop system.",
+            "color": "#ffffff",
+            "font_size": "title-l"
+          }
+        },
+        "content_cQizV7": {
+          "type": "content",
+          "settings": {
+            "content": "<style>\n.colored-btn{\n    color: #fff;\n    display: flex;\n    flex-direction: column;\n    text-align: left;\n    padding: 30px 48px;\n    align-items: center;\n    justify-content: center;\n    border-radius: 20px;\n    border: 8px solid #FF564E;\n    background: rgba(0, 0, 0, 0.40);\n    box-shadow: 0 0 90px 0 rgba(171, 75, 255, 0.60), 0 0 30px 0 rgba(171, 75, 255, 0.60) inset;\n    min-width: 380px;\n}\n}\n</style>\n\n<div class=\"drawer-btn-wrapper\">\n<button id=\"processes\" class=\"colored-btn\">\n<span class=\"text-s\">10+ </span>\n<span class=\"title-l\">Processes </span> \n</button>\n<button id=\"explore-materials\" class=\"colored-btn\">\n<span class=\"text-s\">2,500+</span>\n<span class=\"title-l\">Materials </span> \n</button>\n</div>\n<style>\nwe-drawer#processes{\n--max-width:1720px;\n--slor-max-width:1654px;\n--body-background:#f4f4f4\n}\n</style>",
+            "color": "#ffffff",
+            "font_size": "title-m"
+          }
+        },
+        "drawer_content_eQapFx": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "processes",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "",
+            "liquid": "<section\n  id=\"shopify-section-template--25480371011881__wec_section_grid_KmGaki\"\n  class=\"shopify-section section-wec-grid\"\n>\n  <section\n    id=\"wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\"\n    class=\"wec-section-grid-section\"\n    style=\"\n      --lg-columns: 10;\n      --lg-columns-mobile: 2;\n      --lg-grid-template-rows: none;\n      --lg-grid-template-columns: repeat(10, minmax(0, 1fr));\n      --lg-row-height-desktop: 120px;\n      --lg-row-height-mobile: 120px;\n      --lg-gap: 16px;\n      --lg-gap-mobile: 8px;\n      --lg-mobile-swiper-slides: 1.2;\n      --lg-padding-top: var(--spacer0);\n      --lg-padding-bottom: var(--spacer0);\n      --lg-bg: #f4f4f4;\n      --lg-heading-color: #272727;\n      --lg-subtitle-color: #666666;\n      --lg-card-radius: var(--radius1);\n      --lg-card-bg: #ffffff;\n      --lg-content-space-top: 30px;\n      --lg-content-space-right: 8px;\n      --lg-content-space-bottom: 30px;\n      --lg-content-space-left: 8px;\n      --lg-content-space-top-mobile: 16px;\n      --lg-content-space-right-mobile: 8px;\n      --lg-content-space-bottom-mobile: 16px;\n      --lg-content-space-left-mobile: 8px;\n    \"\n  >\n    <div class=\"we-container wec-section-grid-section__inner\">\n      <header class=\"wec-section-grid-section__header center\">\n        <h2 class=\"header-l\" style=\"color: var(--lg-heading-color);\">\n          One Machine, <span class=\"gradient-zs\">10+</span> Laser Processes\n        </h2>\n\n        <p class=\"title-l wec-section-grid-section__subtitle\" style=\"color: var(--lg-subtitle-color);\">\n          Covering All Mainstream Laser Applications\n        </p>\n      </header>\n\n      <div class=\"wec-section-grid\" role=\"list\">\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717_4037bd11-dc6f-4384-a7ba-59d3fd0b834a.png?v=1772777174&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717_4037bd11-dc6f-4384-a7ba-59d3fd0b834a.png?v=1772777174&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Glass surface Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-1_2b72bad7-855f-431a-9176-2957614d0dbb.png?v=1772762864&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-1_2b72bad7-855f-431a-9176-2957614d0dbb.png?v=1772762864&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Glass Inner Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-2.png?v=1772780254&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-2.png?v=1772780254&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">16K Precision Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-3.png?v=1772762599&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-3.png?v=1772762599&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Cold Processing</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-4.png?v=1772780278&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-4.png?v=1772780278&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Vivid Color Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-5.png?v=1772780320&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-5.png?v=1772780320&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Black Marking</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-6.png?v=1772762840&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-6.png?v=1772762840&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Iridescent Color Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-7.png?v=1772785442&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-7.png?v=1772785442&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Metal Cutting</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-8.png?v=1772762651&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-8.png?v=1772762651&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">3D Relief Engraving</p>\n          </div>\n        </div>\n\n        <div\n          class=\"wec-section-grid__item is-mode-stacked block group\"\n          style=\"\n            --col-span: 2;\n            --row-span: 1;\n            --col-span-mobile: 1;\n            --row-span-mobile: 1;\n            --overlay-opacity: 0.45;\n            --text-color: #ffffff;\n            --title-color: #272727;\n            --desc-color: #ffffff;\n          \"\n        >\n          <div class=\"wec-section-grid__media\">\n            <img\n              src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-9.png?v=1772791733&amp;width=477\"\n              alt=\"\"\n              srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717-9.png?v=1772791733&amp;width=400 400w\"\n              width=\"477\"\n              height=\"390\"\n              loading=\"lazy\"\n              fetchpriority=\"auto\"\n              sizes=\"100vw\"\n              class=\"   wec-section-grid__image wec-section-grid__image-desktop\"\n            >\n          </div>\n\n          <div class=\"wec-section-grid__content center\">\n            <p class=\"title-l wec-section-grid__title title\">Deep Engraving</p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <style data-shopify=\"\">\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki {\n      background: var(--lg-bg);\n      padding-top: var(--lg-padding-top);\n      padding-bottom: var(--lg-padding-bottom);\n      padding-left: 0;\n      padding-right: 0;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__inner {\n      box-sizing: border-box;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__header {\n      margin-bottom: var(--spacer5);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__header .icon {\n      margin-bottom: var(--spacer5);\n      max-width: var(--pc-icon-size);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__header .icon img {\n      width: 100%;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__subtitle {\n      margin-top: var(--spacer3);\n      font-weight: 400;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .left {\n      text-align: left;\n    }\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .center {\n      text-align: center;\n    }\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .right {\n      text-align: right;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid {\n      display: grid;\n      grid-template-columns: var(--lg-grid-template-columns);\n      grid-template-rows: var(--lg-grid-template-rows);\n      grid-auto-rows: minmax(var(--lg-row-height-desktop), auto);\n      gap: var(--lg-gap);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__item {\n      position: relative;\n      overflow: hidden;\n      border-radius: var(--lg-card-radius);\n      height: 100%;\n      grid-column: span var(--col-span);\n      grid-row: span var(--row-span);\n      text-decoration: none;\n      color: var(--text-color);\n      isolation: isolate;\n      background: var(--lg-card-bg);\n      --content-space-top: var(--lg-content-space-top);\n      --content-space-right: var(--lg-content-space-right);\n      --content-space-bottom: var(--lg-content-space-bottom);\n      --content-space-left: var(--lg-content-space-left);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__media {\n      position: relative;\n      width: 100%;\n      height: 100%;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-overlay\n      .wec-section-grid__media {\n      position: absolute;\n      inset: 0;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__item.is-mode-stacked {\n      display: flex;\n      flex-direction: column;\n      height: auto;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-stacked\n      .wec-section-grid__media {\n      flex: 1 1 auto;\n      min-height: 0;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__image,\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__placeholder {\n      width: 100%;\n      height: 100%;\n      object-fit: cover;\n      display: block;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__image-mobile {\n      display: none;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__overlay {\n      position: absolute;\n      inset: 0;\n      background: linear-gradient(180deg, rgba(0, 0, 0, 0.02) 30%, rgba(0, 0, 0, 0.68) 100%);\n      opacity: var(--overlay-opacity);\n      z-index: 1;\n      transition: opacity 240ms ease;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item:hover\n      .wec-section-grid__overlay {\n      opacity: min(calc(var(--overlay-opacity) + 0.1), 1);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__badge {\n      display: inline-flex;\n      align-items: center;\n      padding: 2px 8px;\n      border-radius: 999px;\n      background: rgba(0, 0, 0, 0.56);\n      color: #ffffff;\n      line-height: 1.2;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__content {\n      display: flex;\n      flex-direction: column;\n      gap: 16px;\n      padding: var(--content-space-top) var(--content-space-right) var(--content-space-bottom) var(--content-space-left);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-overlay\n      .wec-section-grid__badge {\n      position: absolute;\n      left: var(--spacer3);\n      bottom: var(--spacer3);\n      z-index: 3;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-overlay\n      .wec-section-grid__content {\n      position: absolute;\n      z-index: 2;\n      left: 0;\n      right: 0;\n      bottom: 0;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-stacked\n      .wec-section-grid__badge {\n      margin: var(--spacer3) var(--spacer3) 0;\n      width: fit-content;\n      background: rgba(0, 0, 0, 0.78);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__item.is-mode-stacked\n      .wec-section-grid__content {\n      position: relative;\n      background: var(--lg-card-bg);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__content.center {\n      text-align: center;\n      align-items: center;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__content.right {\n      text-align: right;\n      align-items: flex-end;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__title,\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__desc {\n      margin: 0;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__title {\n      color: var(--title-color);\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__desc {\n      color: var(--desc-color);\n      font-weight: 400;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__mobile-indicator {\n      display: none;\n      margin-top: 12px;\n      justify-content: center;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__mobile-indicator-track {\n      min-width: 90px;\n      padding: 6px 10px;\n      border-radius: 999px;\n      background: #c8c8c8;\n      display: inline-flex;\n      align-items: center;\n      justify-content: center;\n      gap: 8px;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__mobile-indicator-dot {\n      width: 8px;\n      height: 8px;\n      border-radius: 999px;\n      background: rgba(255, 255, 255, 0.45);\n      transition: width 220ms ease, background-color 220ms ease;\n    }\n\n    #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n      .wec-section-grid__mobile-indicator-dot.is-active {\n      width: 22px;\n      background: #ffffff;\n    }\n\n    @media (max-width: 768px) {\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__subtitle {\n        font-size: 16px;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid-section__header .icon {\n        max-width: var(--mob-icon-size);\n        margin-bottom: 16px;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid {\n        grid-template-columns: repeat(var(--lg-columns-mobile), minmax(0, 1fr));\n        grid-template-rows: auto;\n        grid-auto-rows: minmax(var(--lg-row-height-mobile), auto);\n        gap: var(--lg-gap-mobile);\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__item {\n        min-height: var(--lg-row-height-mobile);\n        grid-column: span var(--col-span-mobile);\n        grid-row: span var(--row-span-mobile);\n        --content-space-top: var(--lg-content-space-top-mobile);\n        --content-space-right: var(--lg-content-space-right-mobile);\n        --content-space-bottom: var(--lg-content-space-bottom-mobile);\n        --content-space-left: var(--lg-content-space-left-mobile);\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__content {\n        gap: 8px;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n        .wec-section-grid__media.has-mobile-image\n        .wec-section-grid__image-desktop {\n        display: none;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki\n        .wec-section-grid__media.has-mobile-image\n        .wec-section-grid__image-mobile {\n        display: block;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki.is-mobile-swiper-enabled .wec-section-grid {\n        display: flex;\n        overflow-x: auto;\n        overflow-y: hidden;\n        scroll-snap-type: x mandatory;\n        -webkit-overflow-scrolling: touch;\n        gap: var(--lg-gap-mobile);\n        grid-template-columns: none;\n        grid-template-rows: none;\n        grid-auto-rows: auto;\n        scrollbar-width: none;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki.is-mobile-swiper-enabled\n        .wec-section-grid::-webkit-scrollbar {\n        display: none;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki.is-mobile-swiper-enabled\n        .wec-section-grid__item {\n        flex: 0 0\n          calc((100% - (var(--lg-gap-mobile) * (var(--lg-mobile-swiper-slides) - 1))) / var(--lg-mobile-swiper-slides));\n        grid-column: auto;\n        grid-row: auto;\n        scroll-snap-align: start;\n      }\n\n      #wec-section-grid-template--25480371011881__wec_section_grid_KmGaki.is-mobile-swiper-enabled\n        .wec-section-grid__mobile-indicator {\n        display: flex;\n      }\n    }\n  </style>\n\n  <style>\n    #shopify-section-template--25480371011881__wec_section_grid_KmGaki .we-container {\n      max-width: 1920px;\n    }\n    #shopify-section-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__title {\n      font-weight: 400;\n    }\n    @media screen and (min-width: 768px) and (max-width: 1200px) {\n      #shopify-section-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid {\n        --lg-grid-template-columns: repeat(4, minmax(0, 1fr));\n      }\n    }\n    @media (max-width: 768px) {\n      #shopify-section-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__title {\n        font-size: 12px !important;\n        color: #fff;\n      }\n      #shopify-section-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__item {\n        position: relative;\n        border-radius: 8px;\n      }\n      #shopify-section-template--25480371011881__wec_section_grid_KmGaki .wec-section-grid__content {\n        position: absolute !important;\n        padding: 4px 6px;\n        bottom: 8px;\n        left: 8px;\n        background: rgba(5, 5, 5, 0.7) !important;\n        border-radius: 50px;\n      }\n    }\n  </style>\n</section>",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        },
+        "drawer_content_h4q9AR": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "explore-materials",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "",
+            "liquid": "<section id=\"shopify-section-template--25480371011881__section_content_meida_pGiVFr\" class=\"shopify-section\">\n  <style>\n    #shopify-section-template--25480371011881__section_content_meida_pGiVFr .content-mediaNEW {\n      padding: var(--spacer0) 0 var(--spacer0);\n      --section-bg: #ffffff;\n      --h-title-color: #181818;\n      --h-msg-color: #666666;\n      --h-max-width: 1100px;\n      --m-wrapper-radius: var(--radius2);\n      --h-icon-size: 350px;\n      --swiper-block-bg: #d3e7ff;\n    }\n  </style>\n\n  <!-- Blocks -->\n\n  <div class=\"content-mediaNEW default\">\n    <div class=\"we-container\">\n      <!-- center  right mcenter -->\n\n      <div class=\"heading center mcenter  \">\n        <h2 class=\"title header-l\">\n          One-Stop Laser System Built for <span class=\"gradient-zs\"> 2,500+ </span> Materials\n        </h2>\n\n        <div class=\"msg title-l\">\n          <span style=\"color:#AB4BFF\">UV</span> Handles Almost Anything. <br>\n          <span style=\"color:#FF564E\">MOPA</span> Dominates Every Metal.\n        </div>\n      </div>\n\n      <div class=\"content-mediaNEW__wrapper  \" is=\"video-play-button\" data-media-type=\"image\" x-data=\"{ open: false}\">\n        <div class=\"media_wrapper\" @click=\"open = !open\">\n          <div class=\"media_wrapper__popup\">\n            <div class=\"popup_button\" x-bind:disabled=\"open\" @click=\"open = !open\"></div>\n          </div>\n        </div>\n\n        <!-- 图片 -->\n\n        <img\n          src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=1980\"\n          alt=\"\"\n          srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=400 400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=500 500w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=600 600w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=800 800w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=1200 1200w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=1400 1400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_118.png?v=1773127571&amp;width=1600 1600w\"\n          width=\"1980\"\n          height=\"822\"\n          loading=\"lazy\"\n          fetchpriority=\"auto\"\n          sizes=\"100vw\"\n          class=\"   pc-only\"\n        >\n\n        <img\n          src=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1811.png?v=1773127600&amp;width=515\"\n          alt=\"\"\n          srcset=\"//cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1811.png?v=1773127600&amp;width=400 400w, //cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1811.png?v=1773127600&amp;width=500 500w\"\n          width=\"515\"\n          height=\"282\"\n          loading=\"lazy\"\n          fetchpriority=\"auto\"\n          sizes=\"100vw\"\n          class=\"   mob-only\"\n        >\n      </div>\n    </div>\n  </div>\n\n  <script>\n    window.customElements.get('anchor-link') ||\n      window.customElements.define(\n        'anchor-link',\n        class extends HTMLElement {\n          constructor() {\n            super();\n          }\n\n          connectedCallback() {\n            window.addEventListener('DOMContentLoaded', () => {\n              this.anchorLinks = this.querySelectorAll('.list_wrapper .item');\n              this.handleScroll();\n              setTimeout(() => {\n                this.scrollHover();\n              }, 500);\n            });\n\n            window.addEventListener('scroll', () => {\n              this.scrollHover();\n            });\n          }\n\n          handleScroll() {\n            const parentElement = this.parentElement;\n            const scrollElements = Array.from(this.anchorLinks).map((item) => item.getAttribute('data-scrollto'));\n\n            window.addEventListener('scroll', () => {\n              const lastElement = document\n                .querySelector(`${scrollElements[scrollElements.length - 1]}`)\n                .getBoundingClientRect().bottom;\n              const elementTop = parentElement.getBoundingClientRect().top;\n              if (elementTop <= 0 && lastElement >= 0) {\n                this.classList.add('fixed_top');\n              } else {\n                this.classList.remove('fixed_top');\n              }\n            });\n          }\n\n          scrollHover() {\n            if (!this.anchorLinks) return;\n            this.anchorLinks.forEach((el, index) => {\n              const id = el.getAttribute('data-scrollto');\n              const targetElement = document.querySelector(`${id}`);\n              const targetElementPosition = targetElement.getBoundingClientRect().top;\n              if (targetElementPosition <= 50) {\n                this.anchorLinks.forEach((sibling) => {\n                  if (sibling !== el) {\n                    sibling.classList.remove('active');\n                  }\n                });\n                el.classList.add('active');\n                weUtil.containerAutoScoll(this.querySelector('.list_wrapper'), el);\n              }\n            });\n          }\n        }\n      );\n\n    if (!window.customElements.get('card-swiper')) {\n      window.customElements.define(\n        'card-swiper',\n        class extends HTMLElement {\n          constructor() {\n            super();\n            this._initSwiper = this._initSwiper.bind(this);\n          }\n          connectedCallback() {\n            window.addEventListener('DOMContentLoaded', () => {\n              this.swiperStyle = this.getAttribute('data-style');\n              this._initSwiper();\n            });\n          }\n          _initSwiper() {\n            this._changeMediaType.bind(this)();\n          }\n\n          _initSwiper() {\n            this.swiper = new Swiper(this, {\n              pagination: {\n                el: this.querySelector('.swiper-pagination'),\n              },\n              breakpoints:\n                this.swiperStyle == 'pc_tiling'\n                  ? {\n                      0: {\n                        //当屏幕宽度大于等于320\n                        slidesPerView: 1,\n                        spaceBetween: 10,\n                      },\n                      768: {\n                        //当屏幕宽度大于等于768\n                        slidesPerView: 2,\n                        spaceBetween: 16,\n                      },\n                    }\n                  : {\n                      0: {\n                        //当屏幕宽度大于等于320\n                        slidesPerView: 1,\n                        spaceBetween: 10,\n                      },\n                      768: {\n                        //当屏幕宽度大于等于768\n                        slidesPerView: 3,\n                        spaceBetween: 16,\n                      },\n                    },\n            });\n          }\n        }\n      );\n    }\n\n    document.addEventListener('pageFormSuccess', (e) => {\n      const successSection = document.querySelector(\n        '#shopify-section-template--25480371011881__section_content_meida_pGiVFr .promotion-form__success'\n      );\n      if (successSection) {\n        successSection.classList.add('active');\n        document.querySelector(\n          '#shopify-section-template--25480371011881__section_content_meida_pGiVFr .content-mediaNEW__blocks'\n        ).style.display = 'none';\n      }\n    });\n  </script>\n\n  <style>\n    @media (max-width: 768px) {\n      #shopify-section-template--25480371011881__section_content_meida_pGiVFr .heading .msg {\n        font-size: 16px;\n      }\n    }\n  </style>\n</section>",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_wNDwnC",
+        "content_GyP8Bq",
+        "content_cQizV7",
+        "drawer_content_eQapFx",
+        "drawer_content_h4q9AR"
+      ],
+      "custom_css": [
+        ".wrapper > .desc p {font-weight: 400;}",
+        ".wrapper {height: 100%;}",
+        ".wrapper > .desc:has(.drawer-btn-wrapper) {margin-top: auto;}",
+        ".drawer-btn-wrapper {display: flex; gap: var(--spacer7); justify-content: center;}",
+        "@media (min-width: 890px) {.glass-btn {font-size: 28px; padding: 26px 52px; gap: 20px; } .glass-btn svg {width: 30px; height: 30px; }}",
+        "@media (max-width: 768px) {.drawer-btn-wrapper {flex-direction: column; gap: 10px; } .wrapper > .desc p {font-size: 16px; } .glass-btn {font-size: 16px; padding: 12px 28px; gap: 10px; width: 280px; margin: 0 auto; }}"
+      ],
+      "name": "Banner",
+      "settings": {
+        "section_id": "",
+        "image_size": "auto",
+        "image": "shopify://shop_images/Section-3_75ad8da1-8af8-4008-bc12-e8cfd54c173f.png",
+        "image_mobile": "shopify://shop_images/2c3dd3ea4da4deb69b41b3907219539b.png",
+        "section_style": "tiling",
+        "content_width": 1320,
+        "content_gap": "--spacer3",
+        "desktop_text_position": "top-center",
+        "mobile_text_position": "mobile-top",
+        "mobile_text_align": "mobile-text-center",
+        "mask": 0,
+        "animate__text": false,
+        "show_down_guidelines": false,
+        "section_background": "",
+        "css": "",
+        "spacer_top": "--spacer0",
+        "spacer_bottom": "--spacer0",
+        "radius": "--radius0"
+      }
+    },
+    "wec_section_grid_8hQwQp": {
+      "type": "wec-section-grid",
+      "blocks": {
+        "item_MJKqYB": {
+          "type": "item",
+          "settings": {
+            "video": "shopify://files/videos/水母.mp4",
+            "badge": "",
+            "title": "The 3D Textured Inner Engraving",
+            "description": "Delivers sharper contours and finer details, up to 5× faster than standard 3D inner engraving.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#060606",
+            "description_color": "#666666",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 8,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_ngMyez": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1717_10c8d562-2b85-4269-8697-89d7a7ac5834.png",
+            "badge": "",
+            "title": "",
+            "description": "3D Inner Engraving",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "title-l",
+            "description_size": "title-l",
+            "title_color": "#000000",
+            "description_color": "#272727",
+            "overlay_opacity": 45,
+            "content_align": "center",
+            "content_mode": "stacked",
+            "col_span_desktop": 2,
+            "row_span_desktop": 1,
+            "col_span_mobile": "1",
+            "row_span_mobile": 1
+          }
+        },
+        "item_abemby": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1717-1_8e29fd8a-82f6-49ba-a8e8-5f658ef18866.png",
+            "badge": "",
+            "title": "",
+            "description": "2.5D Inner Engraving",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "title-l",
+            "description_size": "title-l",
+            "title_color": "#000000",
+            "description_color": "#272727",
+            "overlay_opacity": 45,
+            "content_align": "center",
+            "content_mode": "stacked",
+            "col_span_desktop": 2,
+            "row_span_desktop": 1,
+            "col_span_mobile": "1",
+            "row_span_mobile": 1
+          }
+        },
+        "item_pntrLP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1717-2_33731050-111b-4309-94e5-fd2848fe661f.png",
+            "badge": "",
+            "title": "",
+            "description": "2D Inner Engraving",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "title-l",
+            "description_size": "title-l",
+            "title_color": "#000000",
+            "description_color": "#272727",
+            "overlay_opacity": 45,
+            "content_align": "center",
+            "content_mode": "stacked",
+            "col_span_desktop": 2,
+            "row_span_desktop": 1,
+            "col_span_mobile": "1",
+            "row_span_mobile": 1
+          }
+        },
+        "item_inCTde": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1717-3_56722332-a01f-4e14-a6c9-d46f2c39c8f4.png",
+            "badge": "",
+            "title": "",
+            "description": "Surface Engraving ",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "title-l",
+            "description_size": "title-l",
+            "title_color": "#000000",
+            "description_color": "#272727",
+            "overlay_opacity": 45,
+            "content_align": "center",
+            "content_mode": "stacked",
+            "col_span_desktop": 2,
+            "row_span_desktop": 1,
+            "col_span_mobile": "1",
+            "row_span_mobile": 1
+          }
+        }
+      },
+      "block_order": [
+        "item_MJKqYB",
+        "item_ngMyez",
+        "item_abemby",
+        "item_pntrLP",
+        "item_inCTde"
+      ],
+      "custom_css": [
+        ".desc {font-weight: 700;}",
+        ".wec-section-grid__item:nth-child(1) .desc {font-weight: 400;}",
+        "@media (max-width: 768px) {.wec-section-grid__item {border-radius: 8px; position: relative; } .title {font-size: 18px; } .desc {font-size: 14px; font-weight: 400; } .wec-section-grid__item:nth-child(n + 2) .desc {font-size: 11px; color: #fff; } .wec-section-grid__item:nth-child(n + 2) .wec-section-grid__content {position: absolute; padding: 4px 6px; bottom: 8px; left: 8px; background: rgba(5, 5, 5, 0.7) !important; border-radius: 50px; }}"
+      ],
+      "name": "Grid",
+      "settings": {
+        "heading_icon": "shopify://shop_images/UV.png",
+        "heading_icon_size": "154,100",
+        "heading": "5 Glass Engraving Modes <br> From Surface to  <span class=\"gradient-zs\">  True 3D Inside. </span>",
+        "heading_size": "header-l",
+        "subtitle": "",
+        "subtitle_size": "body-subtitle",
+        "text_align": "left",
+        "heading_color": "#272727",
+        "subtitle_color": "#666666",
+        "section_id": "ultra-uv-mopa",
+        "background_color": "#f5f5f5",
+        "padding_top": "--spacer7",
+        "padding_bottom": "--spacer5",
+        "col_widths_desktop": "",
+        "row_heights_desktop": "",
+        "desktop_columns": 8,
+        "row_height_desktop": 120,
+        "gap_desktop": 16,
+        "mobile_columns": "2",
+        "row_height_mobile": 120,
+        "gap_mobile": 8,
+        "enable_mobile_swiper": false,
+        "mobile_swiper_slides": "1.2",
+        "card_radius": "radius1",
+        "block_color": "#ffffff",
+        "content_space_desktop": "30,32,30,32",
+        "content_space_mobile": "16,20,16,20"
+      }
+    },
+    "section_mouseover_video_MhXqkA": {
+      "type": "section-mouseover-video",
+      "blocks": {
+        "video_eTN76G": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/ultra 官网动图 冷雕刻.mp4",
+            "media_type": "video",
+            "title": "<span class=\"gradient-zs\">No-Burn</span> <br>No Char, No Flaws.",
+            "desc": "UV laser engraving uses photochemical, cold processing to eliminate melting, charring, and burning. Ideal for plastics, resins, leather, and coated surfaces—delivering sharp edges, high contrast, and precise details, even on delicate or layered designs.",
+            "custom_liquid": "",
+            "reversal": true,
+            "heading_font_size": "header-s",
+            "desc_max_width": 558
+          }
+        },
+        "video_Q3qCbQ": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/ultra 官网动图 16K-3.mp4",
+            "media_type": "video",
+            "title": "Ultra-fine<br>  <span class=\"gradient-zs\">16K</span> Precision Engraving",
+            "desc": "From delicate lines to complex micro-textures, every detail is rendered clean, sharp, and distortion-free—reaching genuine 16K precision beyond traditional laser limits.",
+            "custom_liquid": "<div class=\"laser-banner-wrapper\">\n      <div class=\"body-subtitle laser-title\">Ultra-Fine 0.0019mm Laser Spot</div>\n\n      <div class=\"laser-banner\">\n        <div class=\"laser-left\">\n          <div class=\"laser-item\">\n            <span class=\"dot red\"></span>\n            <span class=\"label\">CO₂ Average Laser spot</span>\n            <span class=\"value\">0.5mm</span>\n          </div>\n\n          <div class=\"laser-item\">\n            <span class=\"dot purple\"></span>\n            <span class=\"label\">Ultra-Fine Laser Spot</span>\n            <span class=\"value highlight\">0.0019mm</span>\n          </div>\n        </div>\n\n        <div class=\"laser-right\">\n          <div class=\"laser-right-icon\">\n            <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/526x.png?v=1770890588\" alt=\"\">\n          </div>\n          <div class=\"sub-text\">Finer than CO2</div>\n        </div>\n      </div>\n    </div>\n  </div>\n  <style>\n    .laser-banner-wrapper {\n      display: flex;\n      flex-direction: column;\n      gap: 20px;\n     margin-top: var(--spacer6);\n   }\n\n    .laser-banner-wrapper .laser-title {\n      font-weight: 700;\n    }\n\n\n\n    .laser-banner {\n      display: flex;\n      justify-content: space-between;\n      align-items: flex-end;\n    }\n\n    .laser-item {\n      display: flex;\n      align-items: center;\n      margin-bottom: 14px;\n      font-size: 16px;\n    }\n\n    .laser-item .label {\n      margin-left: 10px;\n      color: #666;\n      flex: 1;\n    }\n\n    .laser-item .value {\n      color: #999;\n    }\n\n    .laser-item .value.highlight {\n      color: #8b5cf6;\n      font-weight: 600;\n    }\n\n    .dot {\n      width: 10px;\n      height: 10px;\n      border-radius: 50%;\n    }\n\n    .dot.red {\n      border: 2px solid #ff4d4f;\n      background: transparent;\n      width: 24px;\n      height: 24px;\n      background: #FFD6D6;\n    }\n\n    .dot.purple {\n      border: 2px solid #AB4BFF;\n      background: transparent;\n      margin: 0 8px;\n      background: #E0BEFF;\n    }\n    .laser-left{\n      min-width: 326px;\n    }\n\n    .laser-right {\n      text-align: left;\n    }\n\n    .big-number {\n      background: linear-gradient(90deg, #8b5cf6, #a855f7);\n      -webkit-background-clip: text;\n      -webkit-text-fill-color: transparent;\n    }\n\n    .sub-text {\n      font-size: 12px;\n      color: #666666;\n    }\n    .laser-right-icon img{\n      height: 60px;\n      width: auto;\n    }\n    @media(max-width: 768px) {\n      .laser-banner {\n        flex-direction: column-reverse;\n        align-items: flex-end;\n        gap: 8px;\n      }\n      .laser-banner-wrapper .laser-title{\n        position: absolute;\n        left: 0;\nfont-size:14px;\n        top: 9px;\n      }\n      .laser-left{\n        width: 100%;\nmin-width: auto;\n      }\n      .laser-banner-wrapper{\n        position: relative;\n      }\n      .laser-right-icon img{\n        height: 27px ! important;\n      }\n\n      .laser-right {\n        text-align: right;\ndisplay: flex;\n        flex-direction: column;\n        align-items: flex-end;\n      }\n      .sub-text{\n        font-size: 12px;\n        margin-top: 0;\n      }\n.laser-banner-wrapper {  margin-top:0  }\n    }\n  </style>",
+            "reversal": false,
+            "heading_font_size": "header-s",
+            "desc_max_width": 680
+          }
+        }
+      },
+      "block_order": [
+        "video_eTN76G",
+        "video_Q3qCbQ"
+      ],
+      "custom_css": [
+        ".title {color: #181818;}",
+        ".desc {color: #666666; font-weight: 400;}",
+        "img {height: 100%; object-fit: cover;}",
+        ".gradient-zs {font-size: var(--font-header-m);}",
+        ".media_video_item .content {justify-content: center;}",
+        ".media_video_list {gap: var(--spacer5);}",
+        ".header-s {line-height: normal;}",
+        "@media (max-width: 768px) {.media_video_item {flex-direction: column; } .media_video_play_heading {text-align: center; padding: 0; } .content {padding: 18px 16px; }}",
+        "@media (min-width: 1024px) {.media_video_item .content {max-width: var(--desc-max-width); }}"
+      ],
+      "name": "Module: Video Slider",
+      "settings": {
+        "title": "",
+        "desc": "",
+        "section_id": "",
+        "section_style": "horizontal_graphics",
+        "slides_perView": 2,
+        "pc_hover_play": false,
+        "content_font_size": "title-m",
+        "title_color": "#201f21",
+        "desc_color": "#656367",
+        "bg_color": "#f5f5f5",
+        "content_bg_color": "#f5f5f5",
+        "block_color": "#ffffff",
+        "spacer": "--spacer5",
+        "spacer_bottom": "--spacer7"
+      }
+    },
+    "wec_section_grid_Wzjpgb": {
+      "type": "wec-section-grid",
+      "blocks": {
+        "item_gzPhGj": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1762_c1fb2e6f-ca18-423f-a62a-04d5b19439c7.png",
+            "video": "shopify://files/videos/ultra 官网动图 炫彩_bca60ff7-afd2-4277-a7f4-94358d6b7cd5.mp4",
+            "badge": "",
+            "title": "Iridescent Color Engraving ",
+            "description": "MOPA laser creates micro-structured surfaces that refract light, delivering dynamic, shimmering color shifts.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#ffffff",
+            "description_color": "#ffffff",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_QqQH9h": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1762_ba1b1817-6ffc-4c93-b5c8-a0e747e56377.png",
+            "video": "shopify://files/videos/ultra 官网动图 实彩_d5c84f6a-ecdb-429b-8629-e947e8754955.mp4",
+            "badge": "",
+            "title": "Vivid Color Engraving ",
+            "description": "MOPA technology can precisely control oxide layers to produce stable, saturated colors.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#ffffff",
+            "description_color": "#ffffff",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        }
+      },
+      "block_order": [
+        "item_gzPhGj",
+        "item_QqQH9h"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.wec-section-grid__title {font-size: 18px; } .wec-section-grid__content {padding: 16px 20px; gap: 8px; } .wec-section-grid__desc {font-size: 14px; line-height: normal; }}"
+      ],
+      "name": "Grid",
+      "settings": {
+        "heading_icon": "shopify://shop_images/MOPA.png",
+        "heading_icon_size": "336,212",
+        "heading": "<span class=\"gradient-hs\">Two Color Engraving Modes </span><br>Make Your Metal Pop",
+        "heading_size": "header-l",
+        "subtitle": "From refined logos to expressive metal artwork, two distinct color effects bring awe-inspiring visual impact to metal pieces.",
+        "subtitle_size": "title-m",
+        "text_align": "left",
+        "heading_color": "#ffffff",
+        "subtitle_color": "#f0f0f0",
+        "section_id": "",
+        "background_color": "#262626",
+        "padding_top": "--spacer7",
+        "padding_bottom": "--spacer5",
+        "col_widths_desktop": "",
+        "row_heights_desktop": "",
+        "desktop_columns": 6,
+        "row_height_desktop": 80,
+        "gap_desktop": 16,
+        "mobile_columns": "2",
+        "row_height_mobile": 120,
+        "gap_mobile": 8,
+        "enable_mobile_swiper": false,
+        "mobile_swiper_slides": "1.2",
+        "card_radius": "radius1",
+        "block_color": "#3f3f3f",
+        "content_space_desktop": "40,32,40,32",
+        "content_space_mobile": "8,16,16,16"
+      }
+    },
+    "animation_container_8fxhiG": {
+      "type": "animation-container",
+      "custom_css": [
+        ".title .gradient-hs {font-size: var(--font-header-l);}",
+        ".title {line-height: normal;}",
+        "we-contrast.contrast {padding-top: var(--spacer5); padding-bottom: var(--spacer5);}",
+        ".contrast__heading {max-width: 1120px;}"
+      ],
+      "name": "Animation Container",
+      "settings": {
+        "section_id": "",
+        "title": "3D Relief Engraving:  <br> <span class=\"gradient-hs\"> Deeper, Faster, Sharper.</span>",
+        "subtitle": "MOPA laser enables true metal relief and deep engraving with clean edges and consistent depth—ideal for professional engraving, jewelry making, \nand functional metal parts. ",
+        "media_type": "image",
+        "heading_t_color": "#ffffff",
+        "heading_st_color": "#ededed",
+        "bg_color": "#262626",
+        "mask_style": "dark",
+        "contrast_pc_image_before": "shopify://shop_images/Group_263.png",
+        "contrast_mb_image_before": "shopify://shop_images/Group_263.png",
+        "contrast_pc_image_after": "shopify://shop_images/Group_262_12ca02f2-7ec8-46d2-bd4b-efec115e677b.png",
+        "contrast_mb_image_after": "shopify://shop_images/Group_262_12ca02f2-7ec8-46d2-bd4b-efec115e677b.png",
+        "section_style": "contrast",
+        "contrast_type": "slide",
+        "pin_type": false,
+        "mob_not": false,
+        "heading_font_size": "header-s",
+        "content_font_size": "body-subtitle"
+      }
+    },
+    "section_mouseover_video_xUGw9V": {
+      "type": "section-mouseover-video",
+      "blocks": {
+        "video_YRJKgp": {
+          "type": "video",
+          "settings": {
+            "image": "shopify://shop_images/Frame_7127.png",
+            "media_type": "image",
+            "title": "MOPA   <span class=\"gradient-hs\">Metal Cutting</span> , <br> Built for Real Work",
+            "desc": "High-power MOPA laser delivers powerful metal cutting performance — precised, controlled, and reliable for prototyping, custom parts, and industrial components.\n\n <button id=\"comparison-pp\" class=\"glass-btn\" style=\"margin-top:var(--spacer6)\">\n60W vs 100W Cutting Comparison\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewbox=\"0 0 20 20\" fill=\"none\">\n  <path d=\"M10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20C4.47715 20 0 15.5228 0 10C0 4.47715 4.47715 0 10 0ZM10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2ZM10.625 9.375H14.375V10.625H10.625V14.375H9.375V10.625H5.625V9.375H9.375V5.625H10.625V9.375Z\" fill=\"white\"></path>\n</svg>\n</button>",
+            "custom_liquid": "<style>\n\n.glass-btn { \n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n        gap: 8px;\n        padding: 20px 24px;\n             line-height: 19px;\n        border-radius: 999px; \n        background: rgba(255, 255, 255, 0.1);  \n        backdrop-filter: blur(10px);  \n        -webkit-backdrop-filter: blur(10px); \n         \n        border: 1px solid rgba(255, 255, 255, 0.15); \n        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1); \n        color: white;\n        font-size: 16px;\n        font-weight: 700;\n        text-decoration: none;\n        cursor: pointer;\n        transition: all 0.3s ease;\n    }\n \n    .glass-btn:hover {\n        background: rgba(255, 255, 255, 0.15);\n        border-color: rgba(255, 255, 255, 0.3);\n    }\n\n@media(max-width:768px){\n     #shopify-section-{{ section.id }} .media_video_list{\n    position: relative;\n    padding-bottom: 70px !important;\n\n  }\n  #shopify-section-{{ section.id }} .media_video_list .media_video_item .content{\n    position: static !important;\n  }\n   #shopify-section-{{ section.id }} .glass-btn{\n      margin-top: 0;\n      position: absolute;\n      bottom: 0;\n      padding: 16px 24px;\n      font-size: 14px;\n      left: 50%;\n      transform: translateX(-50%);\n      white-space: nowrap;\n    }\n  }\n\n</style>",
+            "reversal": true,
+            "heading_font_size": "header-s",
+            "desc_max_width": 560
+          }
+        },
+        "video_VMeF73": {
+          "type": "video",
+          "settings": {
+            "media_type": "image",
+            "title": "Compare Machines Easily",
+            "desc": "Effortlessly compare different Wecreat machines to discover the perfect fit for your needs!\n\n <button id=\"comparison-pp\" class=\"we-button-primary\">\nlearn more\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewbox=\"0 0 20 20\" fill=\"none\">\n  <path d=\"M10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20C4.47715 20 0 15.5228 0 10C0 4.47715 4.47715 0 10 0ZM10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10C18 5.58172 14.4183 2 10 2ZM10.625 9.375H14.375V10.625H10.625V14.375H9.375V10.625H5.625V9.375H9.375V5.625H10.625V9.375Z\" fill=\"white\"></path>\n</svg>\n</button>",
+            "custom_liquid": "<style>\n    #shopify-section-{{ section.id }} .media_video_item:last-child {\n      background: url('http://cdn.shopify.com/s/files/1/0734/9773/9561/files/Rectangle_1717_9adf7dbd-c06a-4e9a-9f89-323da3f3a11b.png?v=1775180522&width=1600') no-repeat center center;\n      --desc-bg-color: transparent;\n      min-height: 322px;\n    }\n\n   #shopify-section-{{ section.id }} .media_video_item:last-child .content {\n      padding: 0 var(--spacer6) !important;\n    }\n\n   #shopify-section-{{ section.id }} .media_video_item:last-child .content .title,\n   #shopify-section-{{ section.id }} .media_video_item:last-child .desc {\n      color: #181818 !important;\n    }\n\n   #shopify-section-{{ section.id }} .media_video_item:last-child .desc {\n      display: flex;\n      flex-direction: column;\n    }\n\n   #shopify-section-{{ section.id }} .media_video_item:last-child .desc button {\n      margin-top: var(--spacer6);\n      width: fit-content;\n      gap: 10px;\n    }\n  </style>",
+            "reversal": true,
+            "heading_font_size": "header-s",
+            "desc_max_width": 560
+          }
+        }
+      },
+      "block_order": [
+        "video_YRJKgp",
+        "video_VMeF73"
+      ],
+      "custom_css": [
+        ".desc {color: #ededed; font-weight: 400;}",
+        ".title {color: #ffffff;}",
+        "img,video {height: 100%; object-fit: cover; border-radius: var(--radius2); overflow: hidden;}",
+        ".content {justify-content: center; padding: 0 0 0 var(--spacer6);}",
+        ".gradient-hs {font-size: var(--font-header-l);}",
+        ".media_video_item.reversal .content {padding: var(--spacer2) var(--spacer7) var(--spacer2) 0;}",
+        ".media_video_list {gap: var(--spacer7);}",
+        "@media (max-width: 768px) {.media_video_list .media_video_item .content {padding: 0 0 16px 0; text-align: center; }}"
+      ],
+      "name": "Module: Video Slider",
+      "settings": {
+        "title": "",
+        "desc": "",
+        "section_id": "",
+        "section_style": "horizontal_graphics",
+        "slides_perView": 2,
+        "pc_hover_play": false,
+        "content_font_size": "title-m",
+        "title_color": "#201f21",
+        "desc_color": "#656367",
+        "bg_color": "#262626",
+        "content_bg_color": "#262626",
+        "block_color": "#262626",
+        "spacer": "--spacer5",
+        "spacer_bottom": "--spacer7"
+      }
+    },
+    "section_mouseover_video_k3Pmqc": {
+      "type": "section-mouseover-video",
+      "blocks": {
+        "video_yzxK4x": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/ultra 官网动图 金属水晶.mp4",
+            "media_type": "video",
+            "title": "UV & MOPA <span class=\"gradient-hs\">One-Click</span> Switching",
+            "desc": "Switch seamlessly between UV and MOPA with a single click and no complex setup. From brilliant metal engraving and cutting, to beautiful crystal and glass detailing, Lumos Ultra fits snugly into your workflow—one device, one software, one smooth process.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-l",
+            "desc_max_width": 1320
+          }
+        },
+        "video_JCnP8U": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/ultra 官网动图 2D 转3D.mp4",
+            "media_type": "video",
+            "title": "Powerful <span class=\"gradient-zs\"> AI Generation</span>  for 3D Models and Images",
+            "desc": "One-click AI generation turns text or images into vectors, height maps, and 2.5D/3D models—simplifying design, accelerating workflows, and unlocking new creative possibilities.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-l",
+            "desc_max_width": 1320
+          }
+        }
+      },
+      "block_order": [
+        "video_yzxK4x",
+        "video_JCnP8U"
+      ],
+      "custom_css": [
+        ".media_video_play {padding: 0 !important;}",
+        ".we-container {max-width: 100%;}",
+        ".media_video_list {gap: 0;}",
+        ".media_video_item {padding: var(--spacer7) 16px;}",
+        ".desc {color: #666; font-size: 20px;}",
+        "video {min-height: 200px;}",
+        ".media_video_item > div {max-width: 1320px; margin-left: auto; margin-right: auto; width: 100%; text-align: center;}",
+        ".media_video_item:last-child {background: #efefef;}",
+        "@media (max-width: 768px) {.desc {font-size: 16px; }}"
+      ],
+      "name": "Module: Video Slider",
+      "settings": {
+        "title": "",
+        "desc": "",
+        "section_id": "workflow",
+        "section_style": "vertical_arrangement",
+        "slides_perView": 2,
+        "pc_hover_play": false,
+        "content_font_size": "title-l",
+        "title_color": "#201f21",
+        "desc_color": "#656367",
+        "bg_color": "#ffffff",
+        "content_bg_color": "#ffffff",
+        "block_color": "#edf6f7",
+        "spacer": "--spacer0",
+        "spacer_bottom": "--spacer0"
+      }
+    },
+    "wec_section_grid_CDrBJd": {
+      "type": "wec-section-grid",
+      "blocks": {
+        "item_WnpRxN": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1762_c998b65e-6364-4c41-8c4d-74b69133c75c.png",
+            "badge": "",
+            "title": "Numerous Ready-to-Use Projects",
+            "description": "Access a rich project library and start engraving instantly—no design skills required.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#201f21",
+            "description_color": "#666666",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_kV7h7B": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1762-1_5cb565f8-d219-44f2-b2c0-6446a89f38bf.png",
+            "badge": "",
+            "title": "3-Step Color Engraving",
+            "description": "Access a rich project library and start engraving instantly—no design skills required.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#201f21",
+            "description_color": "#666666",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_fdXNyY": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/iwEeAqNqcGcDAQTRBRgF0QLQBrDD4Fxn52XsVQmS3LmTAIoAB9MAAAABOtWXBwgACaJpbQoAC9IAA0qC.jpg",
+            "badge": "",
+            "title": "Field-Lens Auto Detection",
+            "description": "Access a rich project library and start engraving instantly—no design skills required.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#201f21",
+            "description_color": "#666666",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_PcjgAm": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/iwEcAqNqcGcDAQTRBRgF0QLQBrDnzZa7o7cQ6gmS3LmTAIoBB9MAAAABOtWXBwgACaJpbQoAC9IACuVd.jpg",
+            "badge": "",
+            "title": "Smart Fill Powered by 50MP Camera",
+            "description": "Access a rich project library and start engraving instantly—no design skills required.",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#201f21",
+            "description_color": "#666666",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        }
+      },
+      "block_order": [
+        "item_WnpRxN",
+        "item_kV7h7B",
+        "item_fdXNyY",
+        "item_PcjgAm"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.wec-section-grid__title {font-size: 18px; } h2 {max-width: 375px; margin: 0 auto; }}"
+      ],
+      "name": "Grid",
+      "settings": {
+        "heading_icon_size": "150,80",
+        "heading": "From Ideas to Masterpiece in  <span class=\"gradient-zs\"> One Smooth Workflow</span>",
+        "heading_size": "header-l",
+        "subtitle": "Lumos Ultra’s all-in-one software removes complexity and turns professional workflows into simple, intuitive actions.",
+        "subtitle_size": "title-m",
+        "text_align": "center",
+        "heading_color": "#272727",
+        "subtitle_color": "#5d5d5d",
+        "section_id": "",
+        "background_color": "#f7f7f7",
+        "padding_top": "--spacer7",
+        "padding_bottom": "--spacer7",
+        "col_widths_desktop": "",
+        "row_heights_desktop": "",
+        "desktop_columns": 6,
+        "row_height_desktop": 120,
+        "gap_desktop": 16,
+        "mobile_columns": "2",
+        "row_height_mobile": 120,
+        "gap_mobile": 8,
+        "enable_mobile_swiper": true,
+        "mobile_swiper_slides": "1",
+        "card_radius": "radius1",
+        "block_color": "#ffffff",
+        "content_space_desktop": "40,32,40,32",
+        "content_space_mobile": "16,18,16,18"
+      }
+    },
+    "section_content_meida_9DP9LD": {
+      "type": "section-content-meida",
+      "custom_css": [
+        ".content-mediaNEW__wrapper {margin-top: var(--spacer7);}",
+        "@media (max-width: 768px) {.heading .icon {max-width: 200px; margin-bottom: -16px; }}"
+      ],
+      "name": "Content Media",
+      "settings": {
+        "section_id": "roi",
+        "heading_icon": "shopify://shop_images/Text_Container.png",
+        "title": "Ultra-Fast Engraving",
+        "desc": "Powered by a high-speed galvo system, Lumos Ultra reaches up to 16,000 mm/s—delivering real productivity gains for professional creators.",
+        "pc_image": "shopify://shop_images/Frame_6901.png",
+        "mb_image": "shopify://shop_images/Frame_7052.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mcenter",
+        "bg_color": "#181818",
+        "title_color": "#ffffff",
+        "desc_color": "#ffffff",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "body-subtitle",
+        "max_width": 1320,
+        "heading_icon_size": 390,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "section_content_meida_WA6Ran": {
+      "type": "section-content-meida",
+      "custom_css": [
+        "@media (max-width: 768px) {.msg {font-size: 16px; }}"
+      ],
+      "name": "Content Media",
+      "settings": {
+        "section_id": "",
+        "title": "Multiple Attachments. Unlimited Creativity.",
+        "desc": "Integrated accessories and software unlock more forms, higher output, and premium creations—designed for scalable production and limitless creativity.",
+        "pc_image": "shopify://shop_images/Frame_6950_fff00bb2-d507-40e8-be24-e13f945d84e3.png",
+        "mb_image": "shopify://shop_images/Frame_7044_bec0147c-2814-4fa3-bab8-6a2337652a59.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mcenter",
+        "bg_color": "#ffffff",
+        "title_color": "#272727",
+        "desc_color": "#666666",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "max_width": 1320,
+        "heading_icon_size": 390,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "scroll_container_cTWKkW": {
+      "type": "scroll-container",
+      "blocks": {
+        "benefit_block_9QUjEa": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/4-4_103d2fec-87c6-45fb-a23d-abe7a1b9e117.png",
+            "html": "<div class=\"title-l title\">Crystal Portrait &amp; Brass Pendant Necklace</div>\n  <div class=\"item body-base cost\">\n       <div class=\"label body-small\" style=\"--tag-bg:#AB4BFF\">UV</div>\n      <div class=\"label body-small\" style=\"--tag-bg:#FF564E\">MOPA</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Estimated Cost:</div>\n    <div class=\"value\">$30</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Selling Price:</div>\n    <div class=\"value\">$150</div>\n  </div>\n  <div class=\"dividing\"></div>\n  <div class=\"item last body-base\">\n    <div class=\"label bold body-small\">Profit:</div>\n    <div class=\"value header-l\" style=\"color: transparent;background: linear-gradient(90deg, #AB4BFF 0%, #FF564E 100%);background-clip: text;-webkit-background-clip: text;\">$120</div>\n  </div>"
+          }
+        },
+        "benefit_block_chrgwQ": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/4-2_09cef03c-34fa-4a0d-8317-2c8a33ec0199.png",
+            "html": "<div class=\"title-l title\">Custom Brass &amp; Wood Storefront Sign</div>\n  <div class=\"item body-base cost\">\n       <div class=\"label body-small\" style=\"--tag-bg:#FF564E\">MOPA</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Estimated Cost:</div>\n    <div class=\"value\">$60</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Selling Price:</div>\n    <div class=\"value\">$280</div>\n  </div>\n  <div class=\"dividing\"></div>\n  <div class=\"item last body-base\">\n    <div class=\"label bold body-small\">Profit:</div>\n    <div class=\"value header-l\" style=\"color: #FF564E;\">$220</div>\n  </div>"
+          }
+        },
+        "benefit_block_Cn7CP8": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/4-3_c295875b-0448-41e4-b2df-89bd396d24fb.png",
+            "html": "<div class=\"title-l title\">Engraved Crystal Memory Trophy</div>\n  <div class=\"item body-base cost\">\n   <div class=\"label body-small\" style=\"--tag-bg:#AB4BFF\">UV</div>\n\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Estimated Cost:</div>\n    <div class=\"value\">$45</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Selling Price:</div>\n    <div class=\"value\">$200</div>\n  </div>\n  <div class=\"dividing\"></div>\n  <div class=\"item last body-base\">\n    <div class=\"label bold body-small\">Profit:</div>\n    <div class=\"value header-l\" style=\"color: #AB4BFF;\">$155</div>\n  </div>"
+          }
+        },
+        "benefit_block_zg8REQ": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/4-1_47e58526-0224-405c-afcb-96a0b83bbcbc.png",
+            "html": "<div class=\"title-l title\">Color Engraved Stainless Tumbler</div>\n  <div class=\"item body-base cost\">\n       <div class=\"label body-small\" style=\"--tag-bg:#FF564E\">MOPA</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Estimated Cost:</div>\n    <div class=\"value\">$20</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Selling Price:</div>\n    <div class=\"value\">$110</div>\n  </div>\n  <div class=\"dividing\"></div>\n  <div class=\"item last body-base\">\n    <div class=\"label bold body-small\">Profit:</div>\n    <div class=\"value header-l\" style=\"color: #FF564E;\">$90</div>\n  </div>"
+          }
+        },
+        "benefit_block_mqfCXE": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/4_2b385ae9-1452-4ba0-b19a-6fd536ea4b57.png",
+            "html": "<div class=\"title-l title\">Crystal Portrait Pendant</div>\n  <div class=\"item body-base cost\">\n    <div class=\"label body-small\" style=\"--tag-bg:#AB4BFF\">UV</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Estimated Cost:</div>\n    <div class=\"value\">$28</div>\n  </div>\n  <div class=\"item body-base\">\n    <div class=\"label\">Selling Price:</div>\n    <div class=\"value\">$130</div>\n  </div>\n  <div class=\"dividing\"></div>\n  <div class=\"item last body-base\">\n    <div class=\"label bold body-small\">Profit:</div>\n    <div class=\"value header-l\" style=\"color: #AB4BFF;\">$102</div>\n  </div>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_block_9QUjEa",
+        "benefit_block_chrgwQ",
+        "benefit_block_Cn7CP8",
+        "benefit_block_zg8REQ",
+        "benefit_block_mqfCXE"
+      ],
+      "custom_css": [
+        ".scroll-container__heading {justify-content: center; text-align: center;}",
+        ".subtitle {display: flex; flex-direction: column; gap: calc(var(--spacer7) - 6px); font-weight: 400;}",
+        ".swiper-slide__info.lflex {height: 100%;}",
+        ".item.cost {margin-top: auto; justify-content: flex-start; gap: 8px;}",
+        "@media (max-width: 768px) {.scroll-container__heading .title {max-width: 220px; margin: 0 auto; } .scroll-container .benefit-value .swiper-slide {max-width: 260px; } .subtitle {gap: 32px; font-size: 16px; }}"
+      ],
+      "name": "Scroll Container",
+      "settings": {
+        "title": "One Machine That Pays for Itself",
+        "subtitle": "<span>Premium Quality Drives Bigger Profits</span>\n<span>A one-stop laser system built for premium, layered creations and high-margin custom products—without multiple machines.</span>",
+        "heading_t_color": "#272727",
+        "heading_st_color": "#5d5d5d",
+        "bg_color": "#f3f3f3",
+        "block_color": "#ffffff",
+        "section_id": "",
+        "section_type": "benefit-value",
+        "custom_style": "lflex",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-m",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "heading_max_width": 1320,
+        "html": ""
+      }
+    },
+    "custom_html_LDmKfQ": {
+      "type": "custom-html",
+      "custom_css": [
+        "div.section-full {padding: 0;}"
+      ],
+      "name": "Custom HTML",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "html": "<style>\n    .vp-contrast {\n      padding-top: var(--spacer7);\n      padding-bottom: var(--spacer7);\n    }\n\n    @media (min-width: 768px) {\n\n      .vp-contrast {\n        padding-left: 16px;\n        padding-right: 16px;\n      }\n    }\n\n    .vp-contrast .heading {\n      margin-left: auto;\n      margin-right: auto;\n      margin-bottom: var(--spacer5); \n      padding-left: 16px;\n      padding-right: 16px;\n      text-align: center; \ncolor:#fff\n    } \n \n\n    @media (min-width: 640px) {\n\n      .vp-contrast .heading {\n        max-width: 100%;\n      }\n    }\n\n    .vp-contrast .scroll-wrapper {\n      position: relative;\n      display: -webkit-box;\n      display: -ms-flexbox;\n      display: flex;\n      height: 407px;\n      scroll-snap-type: x var(--tw-scroll-snap-strictness);\n      overflow-x: auto;\n      scroll-behavior: smooth;\n    }\n\n    @media (min-width: 768px) {\n\n      .vp-contrast .scroll-wrapper {\n        height: auto;\n      }\n\n\n      .vp-contrast .scrollbar_wrapper {\n        display: none;\n      }\n\n    }\n\n    .vp-contrast img.pc-only {\n      width: 100%;\n    }\n\n    .vp-contrast img.mob-only {\n      height: 100%;\n      width: auto;\n      max-width: fit-content;\n    }\n\n    .vp-contrast img.mob-only.float {\n      position: sticky;\n      left: 0px;\n      top: 0px;\n      z-index: 2; \n    }\n\n    .vp-contrast .scrollbar_wrapper {\n      padding: 0 16px;\n    }\n\n    .vp-contrast .scrollbar {\n      width: 100%;\n      background: #F4F4F4;\n      height: 8px;\n      border-radius: 50px;\n      margin-top: 20px;\n\n    }\n\n    .vp-contrast .scrollbar span {\n      display: block;\n      width: var(--progress);\n      height: 100%;\n      background: #8100F5;\n      border-radius: 50px;\n    }\n  </style>\n  <div class=\"vp-contrast\">\n    <div class=\"we-container\">\n      <div class=\"heading\">\n        <h2 class=\"title header-m\">Why Choose WeCreat's <span class=\"gradient-hs\"> One-stop </span> Productivity\n            Machine</h2>\n      </div>\n      <div class=\"scroll-wrapper\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_1_21209b02-eea4-4d8d-b01c-111d7d928cca.png?v=1773822921\" alt=\"\" class=\"pc-only\">\n        <img fetchpriority=\"high\" src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/iwEcAqNqcGcDAQTRAogF0QXcBrCVyUCy1HjqzQmRolN6hI4BB9MAAAABOtWXBwgACaJpbQoAC9IAAZAM_1.png?v=1773822755\" alt=\"\" class=\"mob-only float\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/iwEdAqNqcGcDAQTRHgoF0QXcBrAfp_NCw-h-DwmRolN6hI4AB9MAAAABOtWXBwgACaJpbQoAC9IAGoC1_1.png?v=1773822755\" alt=\"\" fetchpriority=\"high\" class=\"mob-only\">\n      </div>\n      <div class=\"scrollbar_wrapper\" style=\"--progress:5%\">\n        <div class=\"scrollbar\">\n          <span></span>\n        </div>\n      </div>\n    </div>\n  </div>\n\n  <script> \n    const vpScrollWrapper = document.querySelector('.vp-contrast .scroll-wrapper');\n    const vpProgressBar = document.querySelector('.vp-contrast .scrollbar_wrapper')\n\n    vpScrollWrapper.addEventListener('scroll', () => {\n      const scrollLeft = vpScrollWrapper.scrollLeft;\n      const scrollWidth = vpScrollWrapper.scrollWidth;\n      const clientWidth = vpScrollWrapper.clientWidth;\n\n      const maxScrollLeft = scrollWidth - clientWidth;\n\n      let scrollPercentage = 0;\n      if (maxScrollLeft > 0) {\n        scrollPercentage = (scrollLeft / maxScrollLeft) * 100;\n      }\n\n        const minProgress = 5; \n      const finalPercentage = Math.max(minProgress, scrollPercentage);\n\n      vpProgressBar.style.setProperty('--progress', `${finalPercentage}%`);\n    });\n  </script>",
+        "background": "#000000",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "scroll_container_WXwLxn": {
+      "type": "scroll-container",
+      "blocks": {
+        "benefit_block_7WXcCf": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/20240415-105719_1_600cc8e6-2e1c-49af-9c8a-b7bcc228d5e6.png",
+            "html": "<div class=\"title subtitle only-uv\">6W UV Basic</div>\n                    <div class=\"selling-points\">\n                      <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                    </div>\n                    <div class=\"price-contrast\">\n                      <div class=\"item\">\n                        <div class=\"price title-m\">$3,399\n</div>\n<p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$2,300</b> off MSRP</p>\n\n                        <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                      </div>\n                      <div class=\"item\">\n                        <div class=\"price title-m\">\n<span>$3,699</span>\n\n<span style=\"display:none\"></span>\n</div>\n                        <div class=\"tag\">Kickstarter Price</div>\n                      </div>\n                    </div>"
+          }
+        },
+        "benefit_block_k7wpYU": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/20240415-105719_1-1_eb14f8d1-5f5d-46b2-8fae-6b92e6457e92.png",
+            "html": "<div class=\"title subtitle\">60W Duo Creator</div>\n                    <div class=\"selling-points\">\n                      <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                      <div class=\"points\">MOPA 60W</div>\n                    </div>\n                    <div class=\"price-contrast\">\n                      <div class=\"item\">\n                        <div class=\"price title-m\">$5,490</div>\n<p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$3,509</b> off MSRP</p>\n                        <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                      </div>\n                      <div class=\"item\">\n                        <div class=\"price title-m\">\n<span>$5,790</span>\n<span style=\"display:none\"></span>\n</div>\n                        <div class=\"tag\">Kickstarter Price</div>\n                      </div>\n                    </div>"
+          }
+        },
+        "benefit_block_ztx6GD": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/20240415-105719_1-2_c5691899-e854-45e6-b663-1f61c34e6365.png",
+            "html": "<div class=\"title subtitle\">100W Duo Creator</div>\n                    <div class=\"selling-points\">\n                      <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                      <div class=\"points\">MOPA 100W</div>\n                    </div>\n                    <div class=\"price-contrast\">\n                      <div class=\"item\">\n                        <div class=\"price title-m\">$6,690 <span>Limited</span>\n</div>\n<p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$5,009</b> off MSRP</p>\n                        <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                      </div>\n                      <div class=\"item\">\n                        <div class=\"price title-m\"> <span>$6,990 </span>\n<span>Limited</span>\n</div>\n                        <div class=\"tag\">Kickstarter Super Early Bird</div>\n                      </div>\n                    </div>"
+          }
+        },
+        "benefit_block_fK8Mmj": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/20240415-105719_1-3_1e09055a-d905-429f-bbb3-b02c9569bb38.png",
+            "html": "<div class=\"title subtitle\">60W Duo Deluxe</div>\n                    <div class=\"selling-points\">\n                      <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                      <div class=\"points\">MOPA 60W</div>\n <div class=\"points\">Rotary Attachment</div>\n                      <div class=\"points\">Auto Conveyor</div>\n                      <div class=\"points\">AirGuard Ultra 2.0 Fume Extractor </div>\n                    </div>\n                    <div class=\"price-contrast\">\n                      <div class=\"item\">\n                        <div class=\"price title-m\">$6,890 <span>Limited</span>\n</div>\n<p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b> $5,209 </b> off MSRP</p>\n                        <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                      </div>\n                      <div class=\"item\">\n                        <div class=\"price title-m\">\n<span>$7,190 </span>\n<span>Limited</span>\n</div>\n                        <div class=\"tag\">Kickstarter Super Early Bird</div>\n                      </div>\n                    </div>"
+          }
+        },
+        "benefit_block_bxGGnm": {
+          "type": "benefit_block",
+          "settings": {
+            "tabs": 1,
+            "image": "shopify://shop_images/20240415-105719_1-4_b900bb90-bf49-431c-b140-f10e95ae72d4.png",
+            "html": "<div class=\"title subtitle\">100W Duo Deluxe</div>\n                    <div class=\"selling-points\">\n                      <div class=\"points\">Lumos Ultra 6W UV laser engraver</div>\n                      <div class=\"points\">MOPA 100W</div>\n <div class=\"points\">Rotary Attachment</div>\n                      <div class=\"points\">Auto Conveyor</div>\n                      <div class=\"points\">AirGuard Ultra 2.0 Fume Extractor </div>\n                    </div>\n                    <div class=\"price-contrast\">\n                      <div class=\"item\">\n                        <div class=\"price title-m\">$8,090 <span>Limited</span>\n</div>\n<p class=\"body-small\" style=\"color:#FC4D47;margin-top:-6px\">Save <b>$6,609</b> off MSRP</p>\n                        <div class=\"tag\">VIP Price (Deposit Holders Only)</div>\n                      </div>\n                      <div class=\"item\">\n                        <div class=\"price title-m\"> \n<span>$8,390</span><span>Limited</span>\n</div>\n\n                        <div class=\"tag\">Kickstarter Super Early Bird</div>\n                      </div>\n                    </div>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_block_7WXcCf",
+        "benefit_block_k7wpYU",
+        "benefit_block_ztx6GD",
+        "benefit_block_fK8Mmj",
+        "benefit_block_bxGGnm"
+      ],
+      "custom_css": [
+        ".scroll-container__heading {justify-content: center; text-align: center;}",
+        ".subtitle {font-weight: 400;}",
+        "@media (max-width: 768px) {.scroll-container__heading .title {max-width: 256px; margin: 0 auto; } .subtitle {font-size: 16px; }}"
+      ],
+      "name": "Scroll Container",
+      "settings": {
+        "title": "Find the Right Bundle. Lock the Best Price",
+        "subtitle": "3 Interest-Free Payments with Kickstarter's Pledge Over Time",
+        "heading_t_color": "#ffffff",
+        "heading_st_color": "#ffffff",
+        "bg_color": "#000000",
+        "block_color": "#000000",
+        "section_id": "pricing",
+        "section_type": "benefit-value",
+        "custom_style": "ultra_bundle",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "heading_max_width": 1320,
+        "html": "<style>\n    .ultra-bundle-msg {\n      padding: var(--spacer5) 12px 0;\n    }\n    .ultra-bundle-msg p {\n      color: #999999;\n      font-weight: 400;\n      width: 100%;\n      display: block;\n    }\n    .ultra-bundle-msg .we-container {\n      gap: 24px;\n      align-items: center;\n      justify-content: center;\n    }\n\n    .ultra-bundle-msg button {\n      background: linear-gradient(90deg, #ae52ff 0%, #fb5047 100%);\n    }\n\n    @media (max-width: 768px) {\n      .ultra-bundle-msg p {\n        text-align: center;\n        font-size: 16px;\n      }\n    }\n  </style>\n  <div class=\"ultra-bundle-msg\">\n    <div class=\"we-container\">\n      <p class=\"title-m\">\n        <span style=\"color: #FC4D47;\">*</span> This limited-quantity VIP offer is available exclusively to deposit\n        holders who select Super Early Bird bundles.\n      </p>\n      <div class=\"banner_block_button\">\n        <a href=\"/products/lumos-ultra-deposit\"><button class=\"we-button  primary default  \">\n            <span>Unlock VIP Price with $50 Deposit</span>\n          </button>\n        </a>\n      </div>\n    </div>\n  </div>"
+      }
+    },
+    "components_banner_P6eR9V": {
+      "type": "components-banner",
+      "blocks": {
+        "html_WBKKGY": {
+          "type": "html",
+          "settings": {
+            "html": "<style>\nwe-drawer#l-comparison{\n  --slor-max-width: 1320px;\n--max-width: 1440px;\n}\n</style>"
+          }
+        },
+        "heading_QjcmNp": {
+          "type": "heading",
+          "settings": {
+            "heading": "See What's Best for You",
+            "color": "#ffffff",
+            "font_size": "header-m"
+          }
+        },
+        "button_EEA3kb": {
+          "type": "button",
+          "settings": {
+            "text": "Compare & Choose",
+            "class": "",
+            "attributes": "id=\"l-comparison\"",
+            "link": "",
+            "open_tab": false
+          }
+        },
+        "drawer_content_4REeC3": {
+          "type": "drawer_content",
+          "settings": {
+            "drawer_id": "l-comparison",
+            "btn_text": "",
+            "title": "",
+            "content": "",
+            "html": "",
+            "liquid": "{% render 'l-series-comparison' %}",
+            "btn_text_color": "",
+            "btn_bg_color": "",
+            "title_color": "#181818",
+            "content_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "html_WBKKGY",
+        "heading_QjcmNp",
+        "button_EEA3kb",
+        "drawer_content_4REeC3"
+      ],
+      "custom_css": [
+        ".container {padding: var(--spacer7);}",
+        "h2 {color: #000 !important;}",
+        "@media (max-width: 768px) {div.mobile-top {padding: 0; } h1 {color: #000 !important; } .container {padding: 26px; } img {min-height: 290px; }}"
+      ],
+      "name": "Banner",
+      "settings": {
+        "section_id": "compare-choose",
+        "image_size": "auto",
+        "image": "shopify://shop_images/Rectangle_1717_f8721b6a-6afe-4185-89c0-9193c6c6ebaa.png",
+        "image_mobile": "shopify://shop_images/Sw-B_2_1.png",
+        "section_style": "safe_zone",
+        "content_width": 800,
+        "content_gap": "--spacer4",
+        "desktop_text_position": "center-left",
+        "mobile_text_position": "mobile-top",
+        "mobile_text_align": "mobile-text-center",
+        "mask": 0,
+        "animate__text": false,
+        "show_down_guidelines": false,
+        "section_background": "#f3f3f3",
+        "css": "",
+        "spacer_top": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius0"
+      }
+    },
+    "wec_section_grid_x3KdkN": {
+      "type": "wec-section-grid",
+      "blocks": {
+        "item_kCUEgB": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_1717_d9f33d8a-5e39-4137-8a78-f42e328b9ce2.png",
+            "badge": "",
+            "title": "One-Stop Finish for 3D Printing",
+            "description": "",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#181818",
+            "description_color": "#ffffff",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        },
+        "item_wax3Bg": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_6601_ce1f6819-cd7f-4a7e-936c-9b94c3cb9ed7.png",
+            "badge": "",
+            "title": "PCB Fabrication at Your Fingertips",
+            "description": "",
+            "link": "",
+            "text_color": "#ffffff",
+            "title_size": "header-s",
+            "description_size": "body-subtitle",
+            "title_color": "#181818",
+            "description_color": "#ffffff",
+            "overlay_opacity": 45,
+            "content_align": "left",
+            "content_mode": "stacked",
+            "col_span_desktop": 3,
+            "row_span_desktop": 1,
+            "col_span_mobile": "2",
+            "row_span_mobile": 1
+          }
+        }
+      },
+      "block_order": [
+        "item_kCUEgB",
+        "item_wax3Bg"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.wec-section-grid__title {font-size: 18px; } .wec-section-grid__content {padding: 16px 20px; gap: 8px; } .wec-section-grid__desc {font-size: 14px; line-height: normal; }}"
+      ],
+      "name": "Grid",
+      "settings": {
+        "heading_icon_size": "336,212",
+        "heading": "<span class=\"gradient-zs\">One</span> Platform. <span class=\"gradient-zs\">Infinite</span>  Applications.",
+        "heading_size": "header-l",
+        "subtitle": "UV precision meets MOPA power—unlocking surface engraving, metal processing, and PCB fabrication in a single system.",
+        "subtitle_size": "title-m",
+        "text_align": "center",
+        "heading_color": "#000000",
+        "subtitle_color": "#5d5d5d",
+        "section_id": "",
+        "background_color": "#f3f3f3",
+        "padding_top": "--spacer7",
+        "padding_bottom": "--spacer7",
+        "col_widths_desktop": "",
+        "row_heights_desktop": "",
+        "desktop_columns": 6,
+        "row_height_desktop": 80,
+        "gap_desktop": 16,
+        "mobile_columns": "2",
+        "row_height_mobile": 120,
+        "gap_mobile": 8,
+        "enable_mobile_swiper": false,
+        "mobile_swiper_slides": "1.2",
+        "card_radius": "radius1",
+        "block_color": "#ffffff",
+        "content_space_desktop": "40,32,40,32",
+        "content_space_mobile": "16,18,16,18"
+      }
+    },
+    "components_heading_Waebne": {
+      "type": "components-heading",
+      "custom_css": [
+        ".com-heading {background: url(\"https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Section-7.png?v=1772608039\") no-repeat 100% 100%; background-size: cover;}",
+        ".com-heading .wrapper {gap: var(--spacer7);}",
+        ".we-button.primary {border-radius: 68px; background: linear-gradient(90deg, #ae52ff 0%, #fb5047 100%);}",
+        "@media (max-width: 768px) {.com-heading .wrapper {gap: 32px; }}"
+      ],
+      "name": "Heading",
+      "settings": {
+        "heading": "Join Our Facebook Group for the Latest News and Offers",
+        "description": "",
+        "button_text": "Join Our Facebook Group",
+        "button_link": "https://www.facebook.com/groups/wecreatlumosultraofficialgroup",
+        "section_id": "",
+        "heading_font_size": "header-l",
+        "content_font_size": "body-base",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "flex_content": "center",
+        "flex_content_m": "center",
+        "heading_color": "#ffffff",
+        "content_color": "#201f21",
+        "background_color": "#383838",
+        "max_width": 1320,
+        "gap": 16,
+        "spcer_type": false,
+        "pc_top_pading": 80,
+        "pc_bottom_pading": 80,
+        "m_top_pading": 64,
+        "m_bottom_pading": 64,
+        "animate__text": false,
+        "custom_liquid": ""
+      }
+    },
+    "faq_zdzVpX": {
+      "type": "faq",
+      "blocks": {
+        "item_NyrEdm": {
+          "type": "item",
+          "settings": {
+            "title": "1. What is the difference between VIP Price and Kickstarter pricing?",
+            "content": "<p>VIP Price is the final effective price exclusive only to deposit holders. It's an additional $300 lower than the prices listed for all bundles on Kickstarter, as it includes the $50 Deposit and a $250 VIP Cashback.<br/><br/>Kickstarter Pricing is available to all backers other than deposit holders, and includes:<br/>Super Early Bird (SEB): The lowest public price, available in limited quantities for select bundles only.<br/>Early Bird (EB): The standard early bird price for all bundles, including those without SEB availability, or once SEB units are sold out.</p>",
+            "html": ""
+          }
+        },
+        "item_Lcr6Qe": {
+          "type": "item",
+          "settings": {
+            "title": "2. How do I know if I got the Super Early Bird (SEB) deal? What if I miss it?",
+            "content": "<p>SEB spots are limited and available on a first-come, first-served basis immediately after kickstarter launch. You’ll know you’ve secured it if the reward tier explicitly includes “Super Early Bird” and the real-time stock indicator shows units remaining.<br/><br/>If you miss the SEB: No worries—you can still back the project at Early Bird (EB) pricing. While SEB offers the lowest price, Early Bird still provides significant savings over the future retail price.<br/><br/>Note: As a VIP Deposit holder, your $300 savings apply to both Super Early Bird and Early Bird prices.</p>",
+            "html": ""
+          }
+        },
+        "item_KmUAmd": {
+          "type": "item",
+          "settings": {
+            "title": "3. Where do you ship to, and when will I receive my order?",
+            "content": "<p>We currently ship to the Contiguous US, UK, Canada, and the EU. Free Shipping is included and Customs & VAT Covered (No extra fees upon delivery).<br/><br/><strong>Estimated Delivery Timeline</strong><br/>We will begin shipment from June in the order of the final payment. Due to limited production capacity, orders will be fulfilled in batches.<br/><br/>Contiguous US: ~20 Days (Starting June)<br/><br/>Canada: 30–35 Days (Starting June)<br/><br/>European Union: ~40 Days (Starting June)<br/><br/>United Kingdom: 60–75 Days (Starting June)</p>",
+            "html": ""
+          }
+        },
+        "item_6qJEnK": {
+          "type": "item",
+          "settings": {
+            "title": "4. Is installment payment available?",
+            "content": "<p>Yes. Secure your deal with 3 interest-free payments via Kickstarter's Pledge Over Time. Split the total cost over 3 months at 0% interest. For Kickstarter's Pledge Over Time users, please note that your order will be fulfilled once your pledge is fully paid as per Kickstarter's policy. The same goes for deposit holders; the $300 VIP Cashback will be issued only after the final payment is complete.</p>",
+            "html": ""
+          }
+        },
+        "item_qPFKdT": {
+          "type": "item",
+          "settings": {
+            "title": "5. What is the difference between a UV laser and a diode laser?",
+            "content": "<p>The key differences are:</p><ul><li><strong>Wavelength:</strong> UV lasers use a shorter wavelength, allowing better absorption on transparent and reflective materials.</li><li><strong>Heat impact</strong>: UV lasers generate less heat, reducing burn marks and material deformation.</li><li><strong>Material compatibility</strong>: UV lasers can engrave glass and clear acrylic directly, which diode lasers typically cannot.</li></ul>",
+            "html": ""
+          }
+        },
+        "item_jiamiR": {
+          "type": "item",
+          "settings": {
+            "title": "6. What is the working area of the Lumos Ultra laser?",
+            "content": "<p>The working area varies depending on the selected mode and accessory:<br/></p><ul><li>Flat Engraving Mode: 210 × 210 mm</li><li>3D Crystal Engraving (Inner Engraving): 70 × 70 × 135 mm</li><li>With Slide Extension: 183 × 520 mm</li><li>Rotary + Slider Combination:<br/>Maximum diameter: 100 mm<br/>Maximum length: 380 mm </li><li>Conveyor Feeder Mode: <br/>Single processing area: 206 × 206 mm<br/>Supports continuous cycle engraving for batch production<br/>This modular design ensures flexibility for small detailed projects as well as extended and batch engraving tasks.<br/><br/></li></ul>",
+            "html": ""
+          }
+        },
+        "item_qhnEPN": {
+          "type": "item",
+          "settings": {
+            "title": "7. What materials can WeCreat Lumos Ultra 6W UV + 60W/100W MOPA laser engrave?",
+            "content": "<p>The Lumos Ultra laser is specially designed for high-precision engraving on a wide range of materials. UV handles almost anything. MOPA dominates every metal.</p>",
+            "html": "",
+            "images": "shopify://shop_images/Snipaste_2026-03-13_11-24-41.png"
+          }
+        },
+        "item_whhzfw": {
+          "type": "item",
+          "settings": {
+            "title": "8. Can the Lumos Ultra laser engrave transparent materials?",
+            "content": "<p>Yes. Unlike diode lasers, UV lasers operate at a shorter wavelength, which allows them to engrave directly on transparent materials such as glass without applying coatings.</p>",
+            "html": ""
+          }
+        },
+        "item_mN3pqY": {
+          "type": "item",
+          "settings": {
+            "title": "9. Can Lumos Ultra laser engrave in multiple colors?",
+            "content": "<p>Yes. The 60W/100W MOPA laser can engrave in 100+ different colors.</p>",
+            "html": ""
+          }
+        },
+        "item_gYzMAw": {
+          "type": "item",
+          "settings": {
+            "title": "10. What is the main difference between the 60W and 100W MOPA?",
+            "content": "<p>The main differences are processing efficiency, engraving depth, and metal cutting capability.</p>",
+            "html": "",
+            "images": "shopify://shop_images/Snipaste_2026-03-13_11-25-23.png"
+          }
+        },
+        "item_qcwHbP": {
+          "type": "item",
+          "settings": {
+            "title": "11. Why is it only 6W for UV laser? Is 6W powerful enough?",
+            "content": "<p>Yes, 6W is absolutely sufficient for a UV laser system.<br/>UV lasers work differently from diode or CO₂ lasers. Thanks to the shorter 355nm wavelength, UV light is absorbed much more efficiently by many materials. This allows the Lumos Ultra 6W to achieve:<br/></p><ul><li>Extremely fine detail engraving</li><li>High-contrast marking</li><li>Minimal heat impact</li><li>Clean results on delicate materials<br/>Higher wattage is not always better for UV applications. In fact, excessive power may damage fine materials. The 6W output is carefully optimized for precision engraving, color marking, and detailed 3D work.<br/></li></ul>",
+            "html": ""
+          }
+        },
+        "item_PEr66n": {
+          "type": "item",
+          "settings": {
+            "title": "12. Does the Lumos Ultra support multiple field lenses?",
+            "content": "<p>Yes. The Lumos Ultra supports interchangeable field lenses. <br/>Green field lens for crystal inner engraving<br/>Purple field lens for flat or cylindrical engraving<br/>Red field lens for MOPA device using<br/>Users can choose the appropriate lens based on their application needs. Please refer to the product specifications for compatible lens models.<br/></p>",
+            "html": ""
+          }
+        },
+        "item_WYpeEi": {
+          "type": "item",
+          "settings": {
+            "title": "13. What materials are suitable for 3D internal engraving?",
+            "content": "<p>Currently K9 crystal only. It allows the UV laser to focus energy inside the material without damaging the surface. <br/></p>",
+            "html": ""
+          }
+        },
+        "item_JbbwrQ": {
+          "type": "item",
+          "settings": {
+            "title": "14. What software does the Lumos Ultra support?",
+            "content": "<p>The Lumos Ultra supports:</p><ul><li>WeCreat official software (recommended for optimized compatibility)</li><li>LightBurn (depending on version compatibility and configuration)<br/>The official software provides guided setup, parameter presets, and easier workflow. Advanced users may adjust detailed parameters such as power, frequency, and speed for professional applications.<br/></li></ul>",
+            "html": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_NyrEdm",
+        "item_Lcr6Qe",
+        "item_KmUAmd",
+        "item_6qJEnK",
+        "item_qPFKdT",
+        "item_jiamiR",
+        "item_qhnEPN",
+        "item_whhzfw",
+        "item_mN3pqY",
+        "item_gYzMAw",
+        "item_qcwHbP",
+        "item_PEr66n",
+        "item_WYpeEi",
+        "item_JbbwrQ"
+      ],
+      "custom_css": [
+        ".section-stack__intro .h2 {font-size: 32px; font-weight: bold;}",
+        ".rounded {padding: 0;}",
+        "img {margin-top: 32px;}",
+        ".section-stack {gap: 0;}",
+        ".section-stack__intro {margin-bottom: var(--spacer6);}",
+        "div.section-blends {padding-bottom: var(--spacer9); padding-top: var(--spacer7);}",
+        ".section-stack__intro .h2 {font-size: var(--header-m); color: #272727;}",
+        ".prose {color: #656367;}",
+        ".accordion-box > :last-child {border-bottom: 1px solid #dbd9dc;}",
+        "@media (max-width: 768px) {div {--spacer9: 48px; --spacer6: 24px; }}"
+      ],
+      "name": "FAQ",
+      "settings": {
+        "full_width": true,
+        "expand_only_one": false,
+        "first_open": false,
+        "subheading": "",
+        "title": "FAQ",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "components_banner_EM89RU",
+    "section_anchor_nav_float_qf7hKW",
+    "section_content_meida_hnKVkF",
+    "section_content_meida_jjYWN7",
+    "components_banner_qneGEC",
+    "section_content_meida_ybYgj9",
+    "user_endorsement_rTCaEd",
+    "components_banner_wm73KE",
+    "wec_section_grid_8hQwQp",
+    "section_mouseover_video_MhXqkA",
+    "wec_section_grid_Wzjpgb",
+    "animation_container_8fxhiG",
+    "section_mouseover_video_xUGw9V",
+    "section_mouseover_video_k3Pmqc",
+    "wec_section_grid_CDrBJd",
+    "section_content_meida_9DP9LD",
+    "section_content_meida_WA6Ran",
+    "scroll_container_cTWKkW",
+    "custom_html_LDmKfQ",
+    "scroll_container_WXwLxn",
+    "components_banner_P6eR9V",
+    "wec_section_grid_x3KdkN",
+    "components_heading_Waebne",
+    "faq_zdzVpX"
+  ]
+}

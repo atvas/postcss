@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <script src="./dist/index.js"></script>
+</head>
+
+<body>
+    <style>
+        .rotary_table {
+            padding: var(--spacer7) 16px;
+        }
+
+        .rotary_table h2 {
+            text-align: center;
+        }
+
+        .rotary_table .desc {
+            font-weight: 400;
+            color: #666;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .rotary_table .desc strong {
+            color: #181818;
+        }
+
+        .rotary_table .container {
+            width: 100%;
+            max-width: 1320px;
+            margin: 0 auto;
+        }
+
+        .rotary_table .header {
+            margin-bottom: 48px;
+        }
+
+        .rotary_table .table_tr {
+            display: flex;
+            padding: 24px 0;
+            border-bottom: 1px solid #CCCCCA
+        }
+
+        .rotary_table .table_tr>div:first-child {
+            width: 100%;
+            max-width: 368px;
+            margin-right: 80px;
+        }
+
+        .rotary_table .table_wrapper {
+            flex: 1;
+            display: flex;
+            gap: 108px;
+        }
+
+        .rotary_table .table_wrapper>div {
+            width: 100%;
+            max-width: 274px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .rotary_table .table_th {
+            font-weight: 700;
+            line-height: 21px;
+            font-size: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            justify-content: start !important;
+        }
+
+        .rotary_table .table_td {
+            font-size: 14px;
+            line-height: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .rotary_table .table_td img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .rotary_table .table_th .buy-now {
+            display: block;
+            display: flex;
+            padding: 10px 22px;
+            justify-content: center;
+            align-items: center;
+            min-width: 129px;
+            gap: 8px;
+            border-radius: 30px;
+            background: #8100F5;
+            font-size: 16px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .rotary_table .table_th.plain button {
+            background: #ffffff;
+            border: 1.5px solid #8100f5;
+            color: #8100f5 !important;
+            padding: 10px 22px !important;
+            line-height: normal;
+            font-size: 16px;
+        }
+
+        .rotary_table .table_th.plain button:hover {
+            color: #ffffff !important;
+        }
+
+
+        .rotary_table .table_th .buy-now.plain {
+            background: #ffffff;
+            color: #8100F5;
+            border: 1.5px solid #8100F5;
+
+        }
+
+        .rotary_table .odds {
+            color: #8601FF;
+        }
+
+        .rotary_table .table_tr:first-child .table_th {
+            font-size: var(--font-title-l);
+        }
+
+        @media(min-width:1120px) {
+            .rotary_table .table_tr>div:first-child {
+                text-align: left;
+                align-items: flex-start;
+            }
+        }
+
+        @media screen and (max-width:1120px) {
+            .rotary_table .table_tr {
+                flex-direction: column;
+                border: none;
+            }
+
+            .rotary_table .table_wrapper>div {
+                max-width: 50%;
+            }
+
+            .rotary_table .table_tr>div:first-child {
+                max-width: 100%;
+            }
+
+            .rotary_table .table_td img {
+                width: 24px;
+                height: 24px;
+            }
+
+
+            .rotary_table .table_tr:first-child>div:first-child {
+                display: none;
+            }
+
+            .rotary_table .table_tr>div:first-child {
+                margin-bottom: 12px;
+                margin-right: 0;
+                border-radius: 6px;
+                background: #F4F4F4;
+                padding: 4px 12px;
+                text-align: center;
+                font-size: 14px;
+                line-height: 140%;
+            }
+
+            .rotary_table .table_tr {
+                padding: 0 0 24px;
+            }
+
+            .rotary_table .table_tr:last-child {
+                padding-bottom: 0;
+            }
+
+
+            .rotary_table .table_wrapper {
+                gap: 24px;
+            }
+        }
+
+        /* Collapse */
+        .rotary_table .table-collapse-wrap {
+            position: relative;
+        }
+
+        .rotary_table .table_main {
+            max-height: 700px;
+            overflow: hidden;
+        }
+
+        .rotary_table .table_main.active {
+            max-height: none;
+        }
+
+        .rotary_table .table-fade-mask {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40vh;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 10.1%, #FFF 97.84%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .rotary_table .table-fade-mask.hidden {
+            display: none;
+        }
+
+        .rotary_table .toggle-btn-wrap {
+            display: flex;
+            justify-content: center;
+            padding: 32px 0 8px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .rotary_table .toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border: 1.5px solid #666666;
+            border-radius: 999px;
+            background: transparent;
+            font-size: 16px;
+            font-weight: 500;
+            color: #666666;
+            cursor: pointer;
+        }
+
+        .rotary_table .toggle-btn .toggle-icon {
+            font-size: 18px;
+            line-height: 1;
+            font-weight: 400;
+        }
+
+        @media screen and (max-width:768px) {
+            .rotary_table h2 {
+                font-size: 26px;
+                max-width: 343px;
+                margin: 0 auto;
+            }
+
+            .rotary_table .header {
+                margin-bottom: 32px;
+            }
+
+            .rotary_table .desc {
+                font-size: 16px;
+            }
+        }
+    </style>
+
+    <div class="rotary_table">
+        <div class="container">
+            <div class="header">
+                <h2 class="header-m">Upgrade Easily. Create Sustainably.</h2>
+                <div class="desc title-l">
+                    Transform your <strong>original Rotary</strong> into the powerful Rotary Pro with our simple
+                    <strong>Upgrade Kit</strong>. Minimize waste while unlocking advanced features and infinite new
+                    project possibilities.
+                </div>
+            </div>
+            <div class="table-collapse-wrap">
+                <div class="table_main" id="rotaryTableMain">
+                    <div class="table_tr">
+                        <div class="table_th"></div>
+                        <div class="table_wrapper">
+                            <div class="table_th">
+                                <span>Rotary Pro</span>
+                                <button id="rotary-bundle__btn" onclick="weDrawerRoutaryHandle()" class="buy-now">Buy
+                                    Now</a>
+                            </div>
+                            <div class="table_th plain">
+                                <span>Rotary</span>
+                                {%- capture product_form_id -%}product-form-{{ product.id }}-{{ section.id }}{%-
+                                endcapture -%}
+                                {%- form 'product', product, is: 'product-form', id: product_form_id -%}
+                                <input type="hidden" class="product-input" id="{{ section.id }}-variant-id" name="id"
+                                    value="49470369333545">
+                                <buy-buttons class="buy-bar-buttons" template="{{ product.template_suffix | escape }}"
+                                    form="{{ product_form_id }}">
+                                    {%- render 'button', content: 'Buy Upgrade Kit', type: 'submit' -%}
+                                </buy-buttons>
+                                {% endform %}
+                                {% comment %} <a class="buy-now plain" href="">Buy Upgrade Kit</a> {% endcomment %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Compatible Machines</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                Vista / Vision / Vision Pro
+                            </div>
+                            <div class="table_td">
+                                Vista / Vision / Vision Pro
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Internal Expansion</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                                <span>(Zero dead zones, full surface access)</span>
+                            </div>
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_621e2763-8859-49b6-b0eb-67a128888ea1.png?v=1780393112"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">External Clamping</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                            </div>
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Chuck Rotary</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                                <span>(40oz Tumbler top-to-bottom full wrap)</span>
+                            </div>
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Sphere Rotary</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                            </div>
+                            <div class="table_td"> <img
+                                    src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt=""> </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Ring Rotary</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt="">
+                            </div>
+                            <div class="table_td"> <img
+                                    src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986"
+                                    alt=""> </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Diameter Range</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                Chuck: 3-100mm <br>
+                                Sphere: 10-37mm <br>
+                                Ring: 10-37mm
+                            </div>
+                            <div class="table_td">
+                                Chuck: 3-100mm <br>
+                                Sphere: 10-37mm <br>
+                                Ring: 10-37mm
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Software</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                WeCreat MakeIt! <br>
+                                LightBurn
+                            </div>
+                            <div class="table_td">
+                                WeCreat MakeIt! <br>
+                                LightBurn
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Product Size</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                155 × 80 × 85mm (Vision / Vision Pro) <br>
+                                188 × 91 × 91mm (Vista)
+                            </div>
+                            <div class="table_td">
+                                230 × 130 × 105mm (Vision / Vision Pro) <br>
+                                190 × 103 × 115mm (Vista)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table_tr">
+                        <div class="table_th">Product Weight</div>
+                        <div class="table_wrapper">
+                            <div class="table_td">
+                                1.385kg (Vision / Vision Pro) <br>
+                                1.455kg (Vista)
+                            </div>
+                            <div class="table_td">
+                                0.615kg (Vision / Vision Pro) <br>
+                                0.86kg (Vista)
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- end table_main -->
+                <div class="table-fade-mask" id="rotaryFadeMask"></div>
+            </div><!-- end table-collapse-wrap -->
+            <div class="toggle-btn-wrap">
+                <button class="toggle-btn" id="rotaryToggleBtn" onclick="toggleRotary()">
+                    <span class="toggle-icon">+</span>
+                    <span class="toggle-label">See Full Comparison</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <style>
+        we-drawer#rotary-bundle-select {
+            --max-width: 648px;
+            --spacer6: 40px;
+            --spacer8: 40px;
+        }
+
+        .rotary-bundle {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 0 24px;
+
+        }
+
+        .rotary-bundle__title {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1.3;
+            color: #181818;
+            margin-top: -36px;
+            margin-bottom: 8px;
+        }
+
+        .rotary-bundle__options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .rotary-bundle__option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 24px;
+            border: 1.5px solid #E0E0E0;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: border-color 0.15s;
+        }
+
+        .rotary-bundle__option.selected {
+            border-color: #8100F5;
+        }
+
+        .rotary-bundle__option img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .rotary-bundle__option-info {
+            flex: 1;
+        }
+
+        .rotary-bundle__option-name {
+            font-size: 20px;
+            font-weight: 600;
+            color: #181818;
+            margin-bottom: 8px;
+        }
+
+        .rotary-bundle__option-price {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 18px;
+        }
+
+        .rotary-bundle__option-price .price-current {
+            font-weight: 700;
+            color: #181818;
+        }
+
+        .rotary-bundle__option-price .price-original {
+            color: #999;
+            text-decoration: line-through;
+            font-size: 14px;
+        }
+
+        .rotary-bundle__option-price .price-off {
+            color: #FB4545;
+            font-size: 14px;
+        }
+
+        .rotary-bundle__checkbox {
+            width: 18px;
+            height: 18px;
+            border: 1.5px solid #ccc;
+            border-radius: 4px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .rotary-bundle__option.selected .rotary-bundle__checkbox {
+            background: #8100F5;
+            border-color: #8100F5;
+        }
+
+        .rotary-bundle__checkbox svg {
+            display: none;
+        }
+
+        .rotary-bundle__option.selected .rotary-bundle__checkbox svg {
+            display: block;
+        }
+
+        .rotary-bundle__footer {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 14px;
+        }
+
+        .rotary-bundle__qty {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1.5px solid #E0E0E0;
+            border-radius: 999px;
+            padding: 17px 18px;
+            min-width: 155px;
+            justify-content: space-between;
+        }
+
+        .rotary-bundle__qty button {
+            background: none;
+            border: none;
+            font-size: 20px;
+            color: #181818;
+            cursor: pointer;
+            line-height: 1;
+            padding: 0;
+        }
+
+        .rotary-bundle__qty span {
+            font-size: 16px;
+            font-weight: 500;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .rotary-bundle__form {
+            flex: 1;
+            display: flex;
+        }
+
+        .rotary-bundle__form buy-buttons,
+        .rotary-bundle__form .buy-bar-buttons {
+            flex: 1;
+            display: flex;
+        }
+
+        .rotary-bundle__form .button {
+            flex: 1;
+            padding: 17px 24px !important;
+            background: #8100F5;
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        @media(max-width:768px) {
+            .rotary-bundle__title{
+                font-size: 18px;
+                margin-top: -24px;
+            }
+            .rotary-bundle {
+                padding: 0;
+            }
+
+            .rotary-bundle__option {
+                padding: 12px 16px !important;
+            }
+
+            .rotary-bundle__option-name {
+                font-size: 16px;
+            }
+
+            .rotary-bundle__option-price {
+                font-size: 16px;
+            }
+
+            .rotary-bundle__option-price .price-original {
+                font-size: 12px;
+            }
+
+            .rotary-bundle__option-price .price-off {
+                font-size: 12px;
+            }
+
+            .rotary-bundle__footer {
+                margin-top: 8px;
+            }
+
+            .rotary-bundle__qty {
+                min-width: 122px;
+            }
+        }
+    </style>
+
+    {%- assign rotary_pro = all_products['wecreat-rotary-pro'] -%}
+    {%- capture rotary_form_id -%}product-form-{{ rotary_pro.id }}-{{ section.id }}{%- endcapture -%}
+    <we-drawer small id="rotary-bundle-select">
+        <div class="rotary-bundle">
+            <div class="rotary-bundle__title">Please Select The Model You Want</div>
+            <div class="rotary-bundle__options">
+                {%- assign first_rendered = false -%}
+                {%- for variant in rotary_pro.variants -%}
+                    {% if variant.id != 49470369333545 %}
+                        {%- assign is_first = false -%}
+                        {%- if first_rendered == false -%}{%- assign is_first = true -%}{%- assign first_rendered = true -%}{%- endif -%}
+                        <label class="rotary-bundle__option{% if is_first %} selected{% endif %}"
+                            onclick="selectBundle(this)"
+                            data-variant-id="{{ variant.id }}">
+                            {%- if variant.featured_image -%}
+                            <img src="{{ variant.featured_image | image_url: width: 120 }}" alt="{{ variant.title }}">
+                            {%- else -%}
+                            <img src="{{ rotary_pro.featured_image | image_url: width: 120 }}" alt="{{ variant.title }}">
+                            {%- endif -%}
+                            <div class="rotary-bundle__option-info">
+                                <div class="rotary-bundle__option-name">{{ variant.title }}</div>
+                                <div class="rotary-bundle__option-price">
+                                    <span class="price-current">{{ variant.price | money }}</span>
+                                    {%- if variant.compare_at_price > variant.price -%}
+                                    <span class="price-original">{{ variant.compare_at_price | money }}</span>
+                                    <span class="price-off">{{ variant.compare_at_price | minus: variant.price | money }} off</span>
+                                    {%- endif -%}
+                                </div>
+                            </div>
+                            <div class="rotary-bundle__checkbox">
+                                <svg width="13" height="10" viewBox="0 0 13 10" fill="none">
+                                    <path d="M1 5L5 9L12 1" stroke="white" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </label>
+                    {% endif %}
+                
+                {%- endfor -%}
+            </div>
+            <div class="rotary-bundle__footer">
+                <div class="rotary-bundle__qty">
+                    <button onclick="changeQty(-1)">−</button>
+                    <span id="bundleQty">1</span>
+                    <button onclick="changeQty(1)">+</button>
+                </div>
+                {%- form 'product', rotary_pro, is: 'product-form', id: rotary_form_id, class: 'rotary-bundle__form' -%}
+                    <input type="hidden" class="product-input rotary-bundle__variant-id" id="{{ section.id }}-variant-id" name="id" value="{{ rotary_pro.first_available_variant.id }}">
+                    <input type="hidden" name="quantity" class="rotary-bundle__qty-input" value="1">
+                    <buy-buttons class="buy-bar-buttons" template="{{ rotary_pro.template_suffix | escape }}" form="{{ rotary_form_id }}">
+                        {%- render 'button', content: 'Add to Cart', type: 'submit' -%}
+                    </buy-buttons>
+                {%- endform -%}
+            </div>
+        </div>
+    </we-drawer>
+
+    <script>
+        function weDrawerRoutaryHandle() {
+            const drawerEl = document.querySelector('we-drawer#rotary-bundle-select')
+            if (drawerEl) drawerEl.open()
+        }
+
+        document.addEventListener('variant:add', function() {
+            document.querySelector('we-drawer#rotary-bundle-select')?.close()
+        })
+
+        function selectBundle(el) {
+            document.querySelectorAll('.rotary-bundle__option').forEach(o => o.classList.remove('selected'))
+            el.classList.add('selected')
+            var variantId = el.dataset.variantId
+            if (variantId) {
+                document.querySelector('.rotary-bundle__variant-id').value = variantId
+            }
+        }
+
+        function changeQty(delta) {
+            var el = document.getElementById('bundleQty')
+            var val = Math.max(1, parseInt(el.textContent) + delta)
+            el.textContent = val
+            var qtyInput = document.querySelector('.rotary-bundle__qty-input')
+            if (qtyInput) qtyInput.value = val
+        }
+        function toggleRotary() {
+            var btn = document.getElementById('rotaryToggleBtn');
+            var main = document.getElementById('rotaryTableMain');
+            var mask = document.getElementById('rotaryFadeMask');
+            var label = btn.querySelector('.toggle-label');
+            var expanded = main.classList.toggle('active');
+            btn.querySelector('.toggle-icon').textContent = expanded ? '−' : '+';
+            mask.classList.toggle('hidden', expanded);
+            label.textContent = expanded ? 'Hide Full Comparison' : 'See Full Comparison';
+        }
+    </script>
+</body>
+
+</html>

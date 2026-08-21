@@ -1,0 +1,653 @@
+{% style %}
+  /* accessory-switch */
+
+  .accessory-switch {
+    display: block;
+    background-color: var(--main-bg);
+  }
+
+  .accessory-switch__heading {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: var(--spacer5);
+    max-width: var(--heading-max-width);
+    text-align: center;
+  }
+
+  .accessory-switch__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: var(--item-mob-gap);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__wrapper {
+      gap: 16px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__wrapper {
+      gap: var(--item-gap);
+    }
+  }
+
+  .accessory-switch__main {
+    display: none;
+    height: auto;
+    width: 100%;
+    max-width: calc(520 / 1320 * 100%);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__main {
+      display: block;
+    }
+  }
+
+  .accessory-switch__main .item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: var(--item-bg);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__main .item {
+      border-radius: 16px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__main .item {
+      border-radius: 24px;
+    }
+  }
+
+  .accessory-switch__main .item img {
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 100%;
+  }
+
+  .accessory-switch__main .item .info {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 30px;
+  }
+
+  .accessory-switch__main .item .info .title {
+    color: var(--item-title-color);
+  }
+
+  .accessory-switch__main .item .info .desc {
+    margin-top: 8px;
+    color: var(--item-desc-color);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__main .item .info .desc {
+      margin-top: 12px;
+    }
+  }
+
+  .accessory-switch__main .item .info a {
+    margin-top: 20px;
+    display: block;
+    --accent-color: #000;
+  }
+
+  .accessory-switch__list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex: 1 1 0%;
+    flex-wrap: wrap;
+    gap: var(--item-mob-gap);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list {
+      gap: 16px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__list {
+      gap: var(--item-gap);
+    }
+  }
+
+  .accessory-switch__list .item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: auto;
+    width: 100%;
+    max-width: calc((100% - (var(--item-mob-gap) * 2)) / 3);
+    max-width: calc(calc(100% - calc(var(--item-mob-gap) * 2)) / 3);
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: var(--item-bg);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item {
+      max-width: calc((100% - (var(--item-gap) * 2)) / 3);
+      max-width: calc(calc(100% - calc(var(--item-gap) * 2)) / 3);
+      border-radius: 16px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__list .item {
+      border-radius: 24px;
+    }
+  }
+
+  .accessory-switch__list .item {
+    border: 1px solid transparent;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item.active {
+      border: 1px solid #000;
+    }
+  }
+
+  .accessory-switch__list .item.row {
+    flex-direction: row;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item.row {
+      flex-direction: column;
+    }
+  }
+
+  .accessory-switch__list .item.row img {
+    width: 50%;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item.row img {
+      width: 100%;
+    }
+  }
+
+  .accessory-switch__list .item.row .info {
+    flex: 1 1 0%;
+    justify-content: center;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item.row .info {
+      justify-content: flex-start;
+    }
+  }
+
+  .accessory-switch__list .item:nth-child(-n + 2) {
+    max-width: 100%;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item:nth-child(-n + 2) {
+      max-width: calc((100% - var(--item-gap)) / 2);
+      max-width: calc(calc(100% - var(--item-gap)) / 2);
+    }
+  }
+
+  .accessory-switch__list .item:nth-child(n + 3) .title {
+    font-size: 14px;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item:nth-child(n + 3) .title {
+      font-size: 18px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__list .item:nth-child(n + 3) .title {
+      font-size: 24px;
+    }
+  }
+
+  .accessory-switch__list .item:nth-child(2) .info {
+    padding-bottom: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item:nth-child(2) .info {
+      padding-bottom: 30px;
+    }
+  }
+
+  .accessory-switch__list .item img {
+    width: 100%;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+  }
+
+  .accessory-switch__list .item .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 5px;
+    padding-bottom: 12px;
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item .info {
+      padding-left: 20px;
+      padding-right: 20px;
+      padding-bottom: 30px;
+    }
+  }
+
+  .accessory-switch__list .item .title {
+    color: var(--item-title-color);
+  }
+
+  .accessory-switch__list .item .desc {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--item-desc-color);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list .item .desc {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__list .item .desc {
+      font-size: 18px;
+    }
+  }
+
+  .accessory-switch__list.bottom {
+    margin-top: var(--item-mob-gap);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list.bottom {
+      margin-top: 16px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .accessory-switch__list.bottom {
+      margin-top: var(--item-gap);
+    }
+  }
+
+  .accessory-switch__list.bottom .item {
+    max-width: calc((100% - (var(--item-mob-gap))) / 2);
+    max-width: calc(calc(100% - calc(var(--item-mob-gap))) / 2);
+  }
+
+  @media (min-width: 768px) {
+    .accessory-switch__list.bottom .item {
+      max-width: calc((100% - (var(--item-gap) * 3)) / 4);
+      max-width: calc(calc(100% - calc(var(--item-gap) * 3)) / 4);
+    }
+  }
+
+  .accessory-switch__list.bottom .item.row {
+    flex-direction: column;
+  }
+
+  .accessory-switch__list.bottom .item.row img {
+    width: 100%;
+  }
+{% endstyle %}
+
+<style>
+  #shopify-section-{{ section.id }} accessory-switch {
+    padding: var({{section.settings.spacer}}) 16px var({{section.settings.spacer_bottom}});
+  }
+</style>
+<accessory-switch
+  class="accessory-switch"
+  style="
+    --main-bg:{{ section.settings.section_bg }};
+    --heading-max-width: 1320px;
+    --heading-title-color: {{ section.settings.heading_title_color }};
+    --item-bg: {{ section.settings.block_bg }};
+    --item-gap:24px;
+    --item-mob-gap:8px;
+    --item-title-color: #000;
+    --item-desc-color: #999999;
+    --active-item-border-color:#000;
+  "
+>
+  <div class="we-container">
+    <div class="accessory-switch__heading">
+      <div class="title header-l">{{ section.settings.title }}</div>
+    </div>
+
+    <script type="application/json" class="accessory-switch__data">
+      [
+        {% for block in section.blocks %}
+          {
+            "index": {{ forloop.index0 }},
+            "title": {{ block.settings.title | json }},
+            "msg": {{ block.settings.msg | json }},
+            "image": {% if block.settings.image %}{{ block.settings.image | image_url: width: 1000 | json }}{% else %}null{% endif %}
+          }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    </script>
+
+    <div class="accessory-switch__wrapper">
+      <div class="accessory-switch__main">
+        <div class="item">
+          {% if section.blocks.first.settings.image %}
+            {% render 'media', media: section.blocks.first.settings.image %}
+          {% endif %}
+          <div class="info">
+            <div class="title title-l">{{ section.blocks.first.settings.title }}</div>
+            {% if section.blocks.first.settings.msg != blank %}
+              <div class="desc body-subtitle">{{ section.blocks.first.settings.msg }}</div>
+            {% endif %}
+            <a href="">
+              <button class="we-button-primary">Buy Now</button>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="accessory-switch__list">
+        {% for block in section.blocks %}
+          {% if forloop.index <= 5 %}
+            <div
+              class="item {% if forloop.first %}row active{% endif %}"
+              data-index="{{ forloop.index0 }}"
+              {{ block.shopify_attributes }}
+            >
+              {% render 'media', media: block.settings.image, class: 'pc-only' %}
+
+              {% if block.settings.mob_image %}
+                {% render 'media', media: block.settings.mob_image, class: 'mob-only' %}
+              {% else %}
+                {% render 'media', media: block.settings.image, class: 'mob-only' %}
+              {% endif %}
+              <div class="info">
+                <div class="title title-l">{{ block.settings.title }}</div>
+                {% if block.settings.msg != blank %}
+                  <div class="desc body-subtitle">{{ block.settings.msg }}</div>
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+    {% if section.blocks.size >= 6 %}
+      <div class="accessory-switch__list bottom">
+        {% for block in section.blocks %}
+          {% if forloop.index >= 6 %}
+            <div class="item row" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+              {% render 'media', media: block.settings.image, class: 'pc-only' %}
+
+              {% if block.settings.mob_image %}
+                {% render 'media', media: block.settings.mob_image, class: 'mob-only' %}
+              {% else %}
+                {% render 'media', media: block.settings.image, class: 'mob-only' %}
+              {% endif %}
+              <div class="info">
+                <div class="title title-l">{{ block.settings.title }}</div>
+                {% if block.settings.msg != blank %}
+                  <div class="desc body-subtitle">{{ block.settings.msg }}</div>
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</accessory-switch>
+
+<script>
+  window.customElements.get('accessory-switch') ||
+    window.customElements.define(
+      'accessory-switch',
+      class extends HTMLElement {
+        connectedCallback() {
+          const dataEl = this.querySelector('script.accessory-switch__data');
+          if (!dataEl) return;
+
+          const items = JSON.parse(dataEl.textContent);
+          const main = this.querySelector('.accessory-switch__main');
+          const allListItems = this.querySelectorAll('.accessory-switch__list .item');
+
+          // 预加载所有图片
+          const imageCache = {};
+          items.forEach((item) => {
+            if (item.image) {
+              const img = new Image();
+              img.src = item.image;
+              imageCache[item.image] = img;
+            }
+          });
+
+          const esc = (s) =>
+            (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+          const renderMain = (index) => {
+            const item = items[index];
+            if (!item || !main) return;
+            const mainItem = main.querySelector('.item');
+            if (!mainItem) return;
+
+            mainItem.innerHTML = `
+              ${item.image ? `<img src="${esc(item.image)}" alt="${esc(item.title)}">` : ''}
+              <div class="info">
+                <div class="title title-l">${esc(item.title)}</div>
+                ${item.msg ? `<div class="desc body-subtitle">${esc(item.msg)}</div>` : ''}
+                <a href=""><button class="we-button-primary">Buy Now</button></a>
+              </div>
+            `;
+          };
+
+          allListItems.forEach((el) => {
+            el.addEventListener('click', () => {
+              if (window.innerWidth < 768) {
+                // TODO: navigate to product URL
+                return;
+              }
+              const index = parseInt(el.dataset.index, 10);
+              allListItems.forEach((li) => li.classList.remove('active'));
+              el.classList.add('active');
+              renderMain(index);
+            });
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Accessories Switch",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Heading Title"
+    },
+    {
+      "type": "header",
+      "content": "Style Settings"
+    },
+    {
+      "type": "color",
+      "id": "heading_title_color",
+      "label": "Block Background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "section_bg",
+      "label": "Section Background",
+      "default": "#F6F6F6"
+    },
+    {
+      "type": "color",
+      "id": "block_bg",
+      "label": "Block Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "select",
+      "id": "spacer",
+      "label": "Element top padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer7"
+    },
+    {
+      "type": "select",
+      "id": "spacer_bottom",
+      "label": "Element bottom padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer7"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Block",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "mob_image",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "msg",
+          "label": "Message"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Accessories Switch"
+    }
+  ]
+}
+{% endschema %}

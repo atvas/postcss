@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+ 
+<notification-bar class="notification-bar">
+    <div class="we-container">
+        <div class="notification-bar__wrapper">
+            <div class="content">
+                <span>Looking for the latest documentation? Visit our new Help Center for the most up-to-date
+                    guides and resources.</span>
+                <a href="https://help.wecreat.com/">Go to Help Center</a>
+            </div>
+        </div>
+    </div>
+</notification-bar>
+
+
+<!--  -->
+
+<product-feature-navigation style="
+    --section-bg:#F5F6FA;
+    --text-color:#666666;
+    --active-text-color:#8701FF;
+    --btn-bg:#8701FF;
+    --btn-color:#ffffff
+  ">
+    <div class="we-container">
+        <div class="navigation-wrapper">
+            <a href="#overview">Overview</a>
+            <a href="#dual-laser-power">Dual Laser Power</a>
+            <a href="#max-efficiency">Max Efficiency</a>
+            <a href="#50mp-camera">50MP Camera</a>
+            <a href="#specs">Specs</a>
+            <a href="#faqs">FAQs</a>
+        </div>
+        <div class="product-wrapper">
+            <div class="info">
+                <div class="title mob-only">WeCreat Lumos Flex</div>
+                <div class="price pc-only">$2,289.00</div>
+                <div class="financing">Starting at $65/mo or 0% APR with Affirm.</div>
+            </div>
+            <a href="">Shop Now</a>
+        </div>
+    </div>
+</product-feature-navigation>
+
+<body>
+    <section id="overview" style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">
+        Overview</section>
+    <section id="dual-laser-power"
+        style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">Dual Laser Power
+    </section>
+    <section id="max-efficiency"
+        style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">Max Efficiency
+    </section>
+    <section id="50mp-camera"
+        style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">50MP Camera
+    </section>
+    <section id="specs" style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">
+        Specs</section>
+    <section id="faqs" style="height:100vh;display:flex;align-items:center;justify-content:center;font-size:2rem;">FAQs
+    </section>
+
+    <script>
+        window.customElements.get('product-feature-navigation') ||
+            window.customElements.define(
+                'product-feature-navigation',
+                class extends HTMLElement {
+
+                    connectedCallback() {
+                        if (document.readyState === 'loading') {
+                            window.addEventListener('DOMContentLoaded', () => {
+                                this._init();
+                            });
+                        } else {
+                            this._init();
+                        }
+                    }
+
+                    _init() {
+                        const wrapper = this.querySelector('.navigation-wrapper');
+                        const links = [...wrapper.querySelectorAll('a')];
+
+                        // 收集所有有效 section
+                        const sections = links.reduce((acc, link) => {
+                            const id = (link.getAttribute('href') || '').slice(1);
+                            if (id) {
+                                const el = document.getElementById(id);
+                                if (el) acc.push(el);
+                            }
+                            return acc;
+                        }, []);
+
+                        if (!sections.length) return;
+
+                        const setActive = (id) => {
+                            links.forEach(link => {
+                                const isActive = link.getAttribute('href') === `#${id}`;
+                                link.classList.toggle('active', isActive);
+                                if (isActive) this._scrollToCenter(wrapper, link);
+                            });
+                        };
+
+                        // 首屏默认激活第一项
+                        const firstId = sections[0].id;
+                        setActive(firstId);
+
+                        const observer = new IntersectionObserver((entries) => {
+                            entries.forEach(entry => {
+                                if (entry.isIntersecting) {
+                                    setActive(entry.target.id);
+                                }
+                            });
+                        }, {
+                            // 视口中线附近触发，避免多个 section 同时命中
+                            rootMargin: '-45% 0px -45% 0px',
+                            threshold: 0,
+                        });
+
+                        sections.forEach(section => observer.observe(section));
+                    }
+
+                    _scrollToCenter(wrapper, activeLink) {
+                        const scrollLeft =
+                            activeLink.offsetLeft - wrapper.offsetWidth / 2 + activeLink.offsetWidth / 2;
+                        wrapper.scrollTo({ left: scrollLeft, behavior: 'smooth' });
+                    }
+                }
+            );
+    </script>
+</body>
+
+</html>

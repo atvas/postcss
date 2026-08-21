@@ -1,0 +1,206 @@
+{% style %}
+  accessories-scroll {
+    display: block;
+    background-color: var(--s-bg);
+  }
+
+  accessories-scroll .we-container {
+    max-width: 1352px;
+  }
+
+  accessories-scroll .heading {
+    margin-bottom: var(--spacer5);
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  accessories-scroll .heading.center {
+    text-align: center;
+  }
+
+  accessories-scroll .swiper {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: auto;
+    max-width: 251px;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 20px;
+    background-color: var(--b-bg);
+    padding: 12px;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .image {
+    aspect-ratio: 1/1;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .image img {
+    aspect-ratio: 1/1;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .info .title {
+    margin-bottom: 10px;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .info .msg {
+    color: #656367;
+    color: var(--m-color, #656367);
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .operate {
+    margin-top: 4px;
+    width: 100%;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .operate button {
+    width: 100%;
+    cursor: pointer;
+    border-radius: 50px;
+    border-style: none;
+    background-color: #8100f5;
+    background-color: var(--btn-bg, #8100f5);
+    padding-top: 12px;
+    padding-top: var(--b-py, 12px);
+    padding-bottom: 12px;
+    padding-bottom: var(--b-py, 12px);
+    padding-left: 32px;
+    padding-left: var(--b-px, 32px);
+    padding-right: 32px;
+    padding-right: var(--b-px, 32px);
+    color: #fff;
+    color: var(--btn-color, #fff);
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+    transition-duration: 0.3s;
+  }
+
+  accessories-scroll .swiper-wrapper .swiper-slide .operate button:hover {
+    background-color: #9a32f7;
+    background-color: var(--btn-hover-bg, #9a32f7);
+  }
+
+  accessories-scroll .swiper-pagination {
+    --swiper-pagination-color: #000;
+    position: static !important;
+    margin-top: 32px;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+{% endstyle %}
+
+<style>
+  accessories-scroll {
+    padding: var(--spacer9) 0;
+    --s-bg: #f6f6f7;
+    --b-bg: #fff;
+  }
+</style>
+
+<accessories-scroll>
+  <div class="we-container">
+    <div class="heading center">
+      <div class="title header-s">{{ section.settings.title }}</div>
+    </div>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide">
+            <a href="{{ block.settings.product.url }}" class="image"> </a>
+            <a class="info" href="{{ block.settings.product.url }}">
+              <div class="title title-s">{{ block.settings.title }}</div>
+              {% if block.settings.msg != blank %}
+                <div class="msg body-small">
+                  {{ block.settings.msg }}
+                </div>
+              {% endif %}
+            </a>
+            <div class="operate">
+              <button class="btn btn-primary title-s">Add to Cart</button>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</accessories-scroll>
+
+<script>
+  window.customElements.get('accessories-scroll') ||
+    window.customElements.define(
+      'accessories-scroll',
+      class extends HTMLElement {
+        connectedCallback() {
+          const swiper = new Swiper(this.querySelector('.swiper'), {
+            slidesPerView: 'auto',
+            spaceBetween: 16,
+            pagination: {
+              el: '.swiper-pagination',
+              type: 'progressbar',
+            },
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Accessories Scroll",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading"
+    },
+    {
+      "type": "header",
+      "content": "Style Settings"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Block",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "msg",
+          "label": "Message"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Accessories Scroll"
+    }
+  ]
+}
+{% endschema %}

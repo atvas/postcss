@@ -1,0 +1,773 @@
+<style>
+  #shopify-section-{{ section.id }} user-endorsement{
+    padding:  var({{  section.settings.spacer }}) 16px var({{  section.settings.spacer_bottom }});
+    --bg-color: {{ section.settings.bg_color }};
+    --title-color: {{ section.settings.heading_t_color  }};
+    --heading-max-w: {{ section.settings.heading_max_width  }}px;
+    --block-mask: {{ section.settings.block_mask }};
+    --block-max-width:{{ section.settings.block_max_width }}px;
+    --block-title-color:{{ section.settings.block_title_color }};
+    --block-desc-color:{{ section.settings.block_desc_color }};
+  }
+</style>
+
+{% if template.suffix == 'christmas' %}
+  <style>
+    #shopify-section-{{ section.id }} .bottom-info{
+      max-height: 142px;
+      overflow: auto;
+      padding-right: 4px;
+    }
+    #shopify-section-{{ section.id }} .bottom-info::-webkit-scrollbar {
+      width: 6px;
+      height: 8px;
+    }
+    #shopify-section-{{ section.id }} .bottom-info::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 4px;
+    }
+
+    #shopify-section-{{ section.id }} .bottom-info::-webkit-scrollbar-thumb {
+      background: #c1c1c1;
+      border-radius: 4px;
+    }
+
+    #shopify-section-{{ section.id }} .bottom-info::-webkit-scrollbar-thumb:hover {
+      background: #999;
+    }
+    #shopify-section-{{ section.id }} .swiper-wrapper {
+      touch-action: none;
+    }
+  </style>
+{% endif %}
+<user-endorsement
+  id="{{ section.settings.section_id }}"
+  class="user-endorsement"
+  data-centered="{{ section.settings.block_centered }}"
+  data-infinite-scroll="{{ section.settings.infinite_scroll }}"
+  {% if section.settings.black_friday == true %}
+    black-friday
+  {% endif %}
+>
+  <div class="we-container">
+    {% if section.settings.title != blank %}
+      <div class="user-endorsement__heading">
+        <div class="{{ section.settings.heading_font_size }}">{{ section.settings.title }}</div>
+        {% if section.settings.desc != blank %}
+          <div class="desc {{ section.settings.content_font_size }}">{{ section.settings.desc }}</div>
+        {% endif %}
+        {% if section.settings.html != blank %}
+          {{ section.settings.html }}
+        {% endif %}
+      </div>
+    {% endif %}
+    <div class="user-endorsement__wrapper">
+      <div class="swiper user-endorsement__swiper">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            <div
+              class="swiper-slide"
+              {% unless template.suffix == 'diy'
+                or template.suffix == 'education'
+                or template.suffix == 'christmas'
+                or template.suffix == 'test-page'
+                or template.suffix == 'lumos-flex'
+                or template.suffix == 'lumos-flex-15w'
+                or template.suffix == 'lumos-flex-2'
+              %}
+                style="--block-mask:{{ block.settings.bg_color }}"
+              {% endunless %}
+              {{ block.shopify_attributes }}
+            >
+              <div class="media-wrapper">
+                {% if block.settings.media_type == 'video' %}
+                  {{- block.settings.video | video_tag: autoplay: false, muted: true, loop: true -}}
+                  {% if block.settings.video == blank %}
+                    {{ 'product-4' | placeholder_svg_tag }}
+                  {% endif %}
+                {% else %}
+                  {% render 'media', media: block.settings.image, width: 800 %}
+                  {% if block.settings.image == blank %}
+                    {{ 'product-4' | placeholder_svg_tag }}
+                  {% endif %}
+                {% endif %}
+              </div>
+              <div class="content-wrapper">
+                {% if block.settings.avatar != blank or block.settings.title != blank %}
+                  <div class="user-info">
+                    {% if block.settings.avatar != blank %}
+                      {% render 'media', media: block.settings.avatar %}
+                    {% endif %}
+                    {% unless section.settings.black_friday %}
+                      <div class="body-base name">{{ block.settings.title }}</div>
+                    {% endunless %}
+                  </div>
+                {% endif %}
+                {% if block.settings.html != blank %}
+                  {{ block.settings.html }}
+                {% endif %}
+                {% if section.settings.black_friday or block.settings.description != blank %}
+                  <div class="bottom-info">
+                    {% if section.settings.black_friday %}
+                      <div class="title-m name">{{ block.settings.title }}</div>
+                    {% endif %}
+                    {% if block.settings.description != blank %}
+                      <div class="body-base">
+                        {{ block.settings.description }}
+                      </div>
+                    {% endif %}
+                  </div>
+                {% endif %}
+              </div>
+            </div>
+          {% endfor %}
+
+          {% if section.settings.black_friday %}
+            {% for block in section.blocks %}
+              <div
+                class="swiper-slide"
+                style="--block-mask:{{ block.settings.bg_color }}"
+                {{ block.shopify_attributes }}
+              >
+                <div class="media-wrapper">
+                  {% if block.settings.media_type == 'video' %}
+                    {{- block.settings.video | video_tag: autoplay: false, muted: true, loop: true -}}
+                    {% if block.settings.video == blank %}
+                      {{ 'product-4' | placeholder_svg_tag }}
+                    {% endif %}
+                  {% else %}
+                    {% render 'media', media: block.settings.image, width: 400 %}
+                    {% if block.settings.image == blank %}
+                      {{ 'product-4' | placeholder_svg_tag }}
+                    {% endif %}
+                  {% endif %}
+                </div>
+                <div class="content-wrapper">
+                  <div class="user-info">
+                    {% if block.settings.avatar != blank %}
+                      {% render 'media', media: block.settings.avatar %}
+                    {% endif %}
+                    {% unless section.settings.black_friday %}
+                      <div class="body-base name">{{ block.settings.title }}</div>
+                    {% endunless %}
+                  </div>
+                  <div class="bottom-info">
+                    {% if section.settings.black_friday %}
+                      <div class="title-m name">{{ block.settings.title }}</div>
+                    {% endif %}
+                    {% if block.settings.description != blank %}
+                      <div class="body-base">
+                        {{ block.settings.description }}
+                      </div>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+            {% endfor %}
+          {% endif %}
+        </div>
+        <div class="swiper-button__wrapper">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </div>
+</user-endorsement>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    window.customElements.get('user-endorsement') ||
+      window.customElements.define(
+        'user-endorsement',
+        class extends HTMLElement {
+          constructor() {
+            super();
+            this.initSwiper = this.initSwiper.bind(this);
+          }
+          connectedCallback() {
+            if (document.readyState === 'loading') {
+              window.addEventListener('DOMContentLoaded', () => {
+                const infiniteScroll = this.getAttribute('data-infinite-scroll') == 'true';
+                if (infiniteScroll) {
+                  this.scrollHandle();
+                } else {
+                  this.initSwiper();
+                  this.handleVideoPlay();
+                }
+              });
+            } else {
+              const infiniteScroll = this.getAttribute('data-infinite-scroll') == 'true';
+              if (infiniteScroll) {
+                this.scrollHandle();
+              } else {
+                this.initSwiper();
+                this.handleVideoPlay();
+              }
+            }
+          }
+
+          scrollHandle() {
+            const scrollingContainer = this.querySelector('.swiper-wrapper');
+            const scrollingSlides = Array.from(scrollingContainer.children);
+
+            // 基础参数设置
+            const slideWidth = scrollingSlides[0].offsetWidth;
+            let totalWidth = slideWidth * scrollingSlides.length;
+            const speed = 0.6; // 滚动速度
+
+            // 状态变量
+            let start = 0;
+            let isPaused = false; // 悬停/拖拽/等待中 暂停标志
+            let isDragging = false; // 拖拽中标志
+            let startX = 0; // 拖拽起始X坐标
+            let currentTranslate = 0; // 拖拽时的临时位移记录
+            let resumeTimer = null; // 【新增】用于管理5秒恢复的定时器
+
+            // 克隆节点实现无缝连接
+            scrollingSlides.forEach((slide) => {
+              slide.style.marginRight = '16px';
+              const clone = slide.cloneNode(true);
+              scrollingContainer.appendChild(clone);
+            });
+
+            // 更新总宽度（克隆后）
+            totalWidth = scrollingContainer.scrollWidth;
+
+            // --- 核心动画函数 ---
+            const animate = () => {
+              // 只有在 非暂停 且 非拖拽 状态下才自动滚动
+              if (!isPaused && !isDragging) {
+                start -= speed;
+
+                // 无缝循环逻辑
+                if (Math.abs(start) >= totalWidth / 2) {
+                  start += totalWidth / 2;
+                }
+                // 向右边界处理
+                if (start > 0) {
+                  start -= totalWidth / 2;
+                }
+
+                scrollingContainer.style.transform = `translateX(${start}px)`;
+              }
+              requestAnimationFrame(animate);
+            };
+
+            // --- 拖拽事件处理 ---
+
+            // 1. 开始拖拽
+            const onDragStart = (e) => {
+              isDragging = true;
+              isPaused = true; // 拖拽时必须暂停
+
+              // 【新增】如果用户正在操作，清除之前的恢复定时器，确保不会在拖拽途中突然开始动
+              if (resumeTimer) {
+                clearTimeout(resumeTimer);
+                resumeTimer = null;
+              }
+
+              // 兼容鼠标和触摸
+              startX = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;
+              currentTranslate = start;
+              scrollingContainer.style.cursor = 'grabbing';
+              scrollingContainer.style.transition = 'none';
+              weUtil.disableScroll();
+            };
+
+            // 2. 拖拽移动
+            const onDragMove = (e) => {
+              if (!isDragging) return;
+              e.preventDefault();
+
+              const currentX = e.type.includes('mouse') ? e.pageX : e.touches[0].pageX;
+              const diff = currentX - startX;
+
+              // 实时更新 start
+              start = currentTranslate + diff;
+              scrollingContainer.style.transform = `translateX(${start}px)`;
+            };
+
+            // 3. 结束拖拽
+            const onDragEnd = () => {
+              if (!isDragging) return;
+              isDragging = false;
+              scrollingContainer.style.cursor = 'grab';
+
+              // 【核心修改】拖拽结束不立即 isPaused = false，而是设置5秒定时器
+              if (resumeTimer) clearTimeout(resumeTimer);
+
+              resumeTimer = setTimeout(() => {
+                isPaused = false; // 5秒后恢复滚动
+                resumeTimer = null; // 清理定时器引用
+              }, 5000); // 5000毫秒 = 5秒
+              weUtil.enableScroll();
+            };
+
+            // --- 绑定事件监听 ---
+
+            scrollingContainer.addEventListener('mousedown', onDragStart);
+            window.addEventListener('mousemove', onDragMove);
+            window.addEventListener('mouseup', onDragEnd);
+
+            // 【修改点】触摸事件必须添加 { passive: false } 选项
+            scrollingContainer.addEventListener('touchstart', onDragStart, { passive: false });
+
+            // 尤其是这一行，直接决定了拖拽时页面会不会跟着动
+            window.addEventListener('touchmove', onDragMove, { passive: false });
+
+            window.addEventListener('touchend', onDragEnd);
+
+            // --- 悬停暂停逻辑 (已修改以配合定时器) ---
+
+            scrollingContainer.addEventListener('mouseenter', () => {
+              if (!isDragging) {
+                isPaused = true;
+                // 【新增】如果用户移入鼠标，说明用户想交互，取消那个“5秒后自动恢复”的计划
+                // 这样用户一直悬停时，不会因为5秒到了就突然开始动
+                if (resumeTimer) {
+                  clearTimeout(resumeTimer);
+                  resumeTimer = null;
+                }
+              }
+            });
+
+            scrollingContainer.addEventListener('mouseleave', () => {
+              if (!isDragging) {
+                // 【新增】只有在“没有正在等待的定时器”时，移出才立即恢复
+                // 如果 resumeTimer 存在，说明刚拖拽完，正在等那5秒，这里就不应该打断它
+                if (!resumeTimer) {
+                  isPaused = false;
+                }
+              }
+            });
+
+            // 启动动画
+            animate();
+          }
+
+          handleVideoPlay() {
+            const slides = this.querySelectorAll('.swiper-slide');
+            slides.forEach((slide) => {
+              const video = slide.querySelector('video');
+              if (video) {
+                video.currentTime = 1;
+                slide.addEventListener('mouseover', () => {
+                  video.play();
+                });
+                slide.addEventListener('mouseout', () => {
+                  video.pause();
+                  video.currentTime = 1;
+                });
+              }
+            });
+          }
+
+          initSwiper() {
+            const el = this.querySelector('.user-endorsement__swiper');
+            const nextEl = this.querySelector('.swiper-button-next');
+            const prevEl = this.querySelector('.swiper-button-prev');
+            const paginationEl = this.querySelector('.swiper-pagination');
+            const centeredSlides = this.getAttribute('data-centered') == 'true';
+            const _this = this;
+            this.swiper = new Swiper(el, {
+              slidesPerView: 'auto',
+              spaceBetween: 16,
+              slidesPerGroup: 1,
+              navigation: {
+                nextEl: nextEl,
+                prevEl: prevEl,
+              },
+              speed: 750,
+              pagination: {
+                el: paginationEl,
+                clickable: true,
+              },
+              breakpoints: {
+                768: {
+                  loop: true,
+                  centeredSlides: centeredSlides,
+                },
+              },
+              on: {
+                init: function () {
+                  if (window.innerWidth < 768) {
+                    const activeSlide = this.slides[this.activeIndex];
+                    const activeVideo = activeSlide.querySelector('video');
+
+                    if (activeVideo) {
+                      activeVideo.play().catch((error) => {
+                        console.error('视频播放失败:', error);
+                      });
+                    }
+                  }
+                },
+              },
+            });
+            this.swiper.on('slideChangeTransitionEnd', function () {
+              if (window.innerWidth < 768) {
+                const slides = this.slides;
+                slides.forEach((slide) => {
+                  const video = slide.querySelector('video');
+                  if (video) {
+                    video.pause();
+                    video.currentTime = 0; // 视频回到开头
+                  }
+                });
+
+                const activeSlide = this.slides[this.activeIndex];
+                const activeVideo = activeSlide.querySelector('video');
+                if (activeVideo) {
+                  activeVideo.play().catch((error) => {
+                    console.error('视频播放失败:', error);
+                  });
+                }
+              }
+            });
+          }
+        }
+      );
+  });
+</script>
+
+{% schema %}
+{
+  "name": "User Endorsement",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "textarea",
+      "id": "desc",
+      "label": "Desc"
+    },
+    {
+      "type": "html",
+      "id": "html",
+      "label": "Html"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "heading_t_color",
+      "label": "Heading Title Color",
+      "default": "#272727"
+    },
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#fdfcff"
+    },
+    {
+      "type": "number",
+      "id": "heading_max_width",
+      "label": "Max Width",
+      "default": 705
+    },
+    {
+      "type": "select",
+      "id": "heading_font_size",
+      "label": "Heading Font Size",
+      "options": [
+        {
+          "value": "text-l",
+          "label": "Display L"
+        },
+        {
+          "value": "text-m",
+          "label": "Display M"
+        },
+        {
+          "value": "text-s",
+          "label": "Display S"
+        },
+        {
+          "value": "header-l",
+          "label": "Heading L"
+        },
+        {
+          "value": "header-m",
+          "label": "Heading M"
+        },
+        {
+          "value": "header-s",
+          "label": "Heading S"
+        }
+      ],
+      "default": "header-m"
+    },
+    {
+      "type": "select",
+      "id": "content_font_size",
+      "label": "Content Font Size",
+      "options": [
+        {
+          "value": "header-l",
+          "label": "Heading L"
+        },
+        {
+          "value": "header-m",
+          "label": "Heading M"
+        },
+        {
+          "value": "header-s",
+          "label": "Heading M"
+        },
+        {
+          "value": "title-l",
+          "label": "Title L"
+        },
+        {
+          "value": "title-m",
+          "label": "Title M"
+        },
+        {
+          "value": "title-s",
+          "label": "Title S"
+        },
+        {
+          "value": "body-lead",
+          "label": "Body Lead"
+        },
+        {
+          "value": "body-base",
+          "label": "Body Base"
+        },
+        {
+          "value": "body-subtitle",
+          "label": "Body Subtitle"
+        },
+        {
+          "value": "body-small",
+          "label": "Body Small"
+        }
+      ],
+      "default": "body-base"
+    },
+    {
+      "type": "select",
+      "id": "spacer",
+      "label": "Element top padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer0"
+    },
+    {
+      "type": "select",
+      "id": "spacer_bottom",
+      "label": "Element bottom padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer9"
+    },
+    {
+      "type": "header",
+      "content": "Block Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "black_friday",
+      "label": "Black Friday",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "infinite_scroll",
+      "label": "Infinite Scroll",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "block_centered",
+      "label": "CenteredSlides",
+      "default": true,
+      "info": "Only PC"
+    },
+    {
+      "type": "number",
+      "id": "block_max_width",
+      "label": "Max Width",
+      "default": 318
+    },
+    {
+      "type": "color",
+      "id": "block_title_color",
+      "label": "Title Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "block_desc_color",
+      "label": "Desc Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color_background",
+      "id": "block_mask",
+      "label": "Mask",
+      "default": "linear-gradient(180deg, rgba(0, 0, 0, 0) 50.1%, rgba(0, 0, 0, 1) 100%)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Block",
+      "settings": [
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background Color",
+          "default": "#fdeacc",
+          "visible_if": "{{ section.settings.black_friday == true }}"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video",
+          "info": "After the video is configured, it will be displayed as a video by default"
+        },
+        {
+          "type": "select",
+          "id": "media_type",
+          "options": [
+            {
+              "label": "Video",
+              "value": "video"
+            },
+            {
+              "label": "Image",
+              "value": "image"
+            }
+          ],
+          "label": "Meida Type",
+          "default": "image"
+        },
+        {
+          "type": "image_picker",
+          "id": "avatar",
+          "label": "Avatar Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "html",
+          "id": "html",
+          "label": "Html"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "User Endorsement",
+      "blocks": []
+    }
+  ]
+}
+{% endschema %}

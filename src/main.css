@@ -1,0 +1,23 @@
+/* @tailwind components;
+@tailwind utilities;
+@tailwind base; */
+
+@import "main/index.css";
+
+@import "./main/animation.css";
+@import "main/marketing-card.css";
+@import "main/vista.css";
+@import "main/select.css";
+@import "main/product-marketing.css";
+@import "main/product-marketing.css";
+@import "main/comparison.css";
+@import "main/linked-sliding.css";
+@import "main/s.css";
+@import "main/promotion-progress.css";
+@import "main/media-scroll-x.css";
+@import "main/product-shopping-guide.css";
+@import "main/scroll-hover-video.css";
+@import "main/brand-advantage.css";
+@import "main/accessories-scroll.css";
+@import "main/activity-flash-sale.css";
+@import "main/featured-products.css"

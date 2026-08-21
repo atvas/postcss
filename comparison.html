@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+    <we-comparison class="we-comparison">
+        <div class="we-container">
+            <div class="we-comparison__products" product-wrapper>
+
+            </div>
+            <div render-containers>
+            </div>
+        </div>
+    </we-comparison>
+    <script src="./dist/index.js"></script>
+    <script>
+        window.customElements.get("we-comparison") || window.customElements.define("we-comparison", class extends HTMLElement {
+            constructor() {
+                super();
+                this.transformToComparisonData = this.transformToComparisonData.bind(this);
+                this.tabsButtonChange = this.tabsButtonChange.bind(this);
+                this.renderMaterialsSection = this.renderMaterialsSection.bind(this);
+                this.renderSpecificationSection = this.renderSpecificationSection.bind(this);
+                this.renderDefaultSection = this.renderDefaultSection.bind(this);
+                this.fetchData = this.fetchData.bind(this);
+                this.setDefaultSelectedKeys = this.setDefaultSelectedKeys.bind(this);
+                this.render = this.render.bind(this);
+            }
+            async connectedCallback() {
+                await this.fetchData();
+                this._selectedKeys = []; // 初始化
+                this.setDefaultSelectedKeys();
+                window.addEventListener('resize', () => {
+                    this.setDefaultSelectedKeys();
+                });
+            }
+            /**
+             * 设置默认选中的产品
+             * 根据屏幕宽度设置不同的默认选中项
+             */
+            setDefaultSelectedKeys() {
+                if (window.innerWidth < 768) {
+                    this.selectedKeys = ['Vision', 'Lumos'];
+                } else {
+                    this.selectedKeys = ['Vision Pro', 'Vision', 'Vista'];
+                }
+            }
+
+            /**
+             * 渲染组件
+             */
+            render() {
+                const selectedData = this.data.filter(item => this.selectedKeys.includes(item.product));
+                const renderData = this.transformToComparisonData(selectedData);
+                if (!renderData || renderData.length === 0) {
+                    console.warn('No data to render');
+                    return;
+                }
+                let content = '<div class="we-comparison__wrapper">';
+                renderData.forEach(section => {
+                    let sectionHtml = `<div class="we-comparison__section">`;
+                    if (section.title == 'Supported Materials') {
+                        sectionHtml += this.renderMaterialsSection(section);
+                    } else if (section.title == "Specification") {
+                        sectionHtml += this.renderSpecificationSection(section);
+                    } else {
+                        sectionHtml += this.renderDefaultSection(section);
+                    }
+                    sectionHtml += `</div>`;
+                    content += sectionHtml;
+                })
+                content += '</div>';
+                this.querySelector('[render-containers]').innerHTML = content;
+            }
+
+            /**
+             * 渲染规格部分
+             * @param {Object} section - section 数据
+             * @returns {string} 渲染后的 HTML 字符串
+             */
+            renderSpecificationSection(section) {
+                return `
+                    <div class="section__title header-m">${section.title}</div>
+                    ${section.list.map(item => `
+                        <div class="section__subtitle title-l">${item.title}</div>
+                        ${item.list.map(subItem => `
+                            <div class="section__item">
+                                <div class="section__label title-s">${subItem.label}</div>
+                                <div class="section__content">
+                                    ${subItem.value.map(list => {
+                    return `
+                                            <div class="section__content-item specification ${list.value.find(item => item.icon) ? 'has-icon' : ''}">
+                                                ${list.value.map(value => {
+                        if (value.text) return `<div class="section__value body-base">${value.text}</div>`;
+                        if (value.icon) {
+                            return `
+                                                    <div class="section__value body-base" style="--mh:${value.mh}px; --mmh:${value.mmh ? value.mmh : value.mh}px;">
+                                                        <img src="${value.icon}" class="${value.micon ? 'pc-only' : ''}" />
+                                                        ${value.micon ? `<img src="${value.micon}" class="mob-only" />` : ''}
+                                                    </div>
+                                                `;
+                        }
+                        return '';
+                    }).join('')}
+                                            </div>
+                                        `;
+                }).join('')}
+                                </div>
+                            </div>
+                        `).join('')}
+                    `).join('')}
+                `;
+            }
+
+            /**
+             * 渲染材料部分
+             * @param {Object} section - section 数据
+             * @param {Array} comparisonData - 比较数据
+             * @returns {string} 渲染后的 HTML 字符串
+             */
+            renderMaterialsSection(section) {
+                return `
+                    <div class="section__title header-m">${section.title}</div>
+                    <div class="section__tabs">
+                        <div class="section__tabs-switch">
+                            <tabs-button>
+                                <div class="list">
+                                    ${section.list.map((item, index) => `
+                                        <div class="item ${index === 0 ? 'active' : ''}">${item.label}</div>
+                                    `).join('')}
+                                </div>
+                            </tabs-button>
+                        </div>
+                        <div class="section__materials-tabs">
+                            ${section.list.map((item, index) => `
+                                <div class="section__item ${index === 0 ? 'active' : ''}">
+                                    <div class="section__content">
+                                        ${item.value.map(list => {
+                    return `
+                                                <div class="section__content-item materials">
+                                                    ${list.value.map(value => {
+                        if (value.text) return `<div class="section__value body-base">${value.text}</div>`;
+                        return '';
+                    }).join('')}
+                                                </div>
+                                            `;
+                }).join('')}
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+
+            /**
+             * 渲染默认的 section
+             * @param {Object} section - section 数据
+             * @returns {string} 渲染后的 HTML 字符串
+             */
+            renderDefaultSection(section) {
+                return `
+                    <div class="section__title header-m">${section.title}</div>
+                    ${section.list.map(item => `
+                        <div class="section__item">
+                            <div class="section__label title-s">${item.label}</div>
+                            <div class="section__content">
+                                ${item.value.map(list => {
+                    return `
+                                        <div class="section__content-item">
+                                            ${list.value.map(value => {
+                        if (value.text) return `<div class="section__value body-base">${value.text}</div>`;
+                        return '';
+                    }).join('')}
+                                        </div>
+                                    `;
+                }).join('')}
+                            </div>
+                        </div>
+                    `).join('')}
+                `;
+            }
+
+            async fetchData() {
+                try {
+                    const response = await fetch('./data.json');
+                    this.data = await response.json();
+                } catch (error) {
+                    console.error('Error fetching data:', error);
+                }
+            }
+
+            renderProduct() {
+                const productWrapper = this.querySelector('[product-wrapper]')
+                console.log(productWrapper);
+                const productsData = this.data.filter(item => this.selectedKeys.includes(item.product)).map(item => item.productInfo);
+                console.log(productsData);
+                let html = ''
+                productsData.map(product => {
+                    html += `
+                    <div class="products__item">
+                    <div class="products__item-media">
+                        ${product.images.map((image, index) => `<img product-image src="${image}" alt="" class="${index == 0 ? 'active' : ''}">`).join('')}
+                        <div class="products__item-media-color">
+                        ${product.colors.map((color, index) => `<span class="${index == 0 ? 'active' : ''}" style="--color:${color}"></span>`).join('')}
+                        </div>
+                    </div>
+                    <div class="products__item-info">
+                        <div class="title">${product.message}</div>
+                        <div class="price">
+                        <span class="title-m">${product.price}</span>
+                        <span class="body-mini">${product.compare_at_price}</span>
+                        </div>
+                        <p
+                        class="affirm-as-low-as body-mini"
+                        data-page-type="product"
+                        data-amount="${product.amount}"
+                        ></p>
+                        <a class="btn" href="${product.url}">Buy Now</a>
+                    </div>
+                    </div> 
+                    `
+                })
+
+                productWrapper.innerHTML = html
+                console.log(html);
+
+
+                console.log('222');
+            }
+
+            set selectedKeys(keys) {
+                this._selectedKeys = keys;
+                this.render()
+                this.renderProduct()
+                this.tabsButtonChange();
+            }
+
+            get selectedKeys() {
+                return this._selectedKeys;
+            }
+
+            /**
+            * 将产品数据转换为比较数据
+            * @param {Array} products - 产品数据数组
+            * @returns {Array} 转换后的比较数据
+            */
+            transformToComparisonData(products) {
+                const result = [];
+                for (const product of products) {
+                    for (const section of product.sections) {
+                        let sectionEntry = result.find(s => s.title === section.title);
+                        if (!sectionEntry) {
+                            sectionEntry = { title: section.title, list: [] };
+                            result.push(sectionEntry);
+                        }
+                        // 如果该 section 的 list 是 [{ title, list }] 结构
+                        if (section.list?.[0]?.title && section.list?.[0]?.list) {
+                            for (const sub of section.list) {
+                                let subEntry = sectionEntry.list.find(l => l.title === sub.title);
+                                if (!subEntry) {
+                                    subEntry = { title: sub.title, list: [] };
+                                    sectionEntry.list.push(subEntry);
+                                }
+                                for (const item of sub.list) {
+                                    let labelEntry = subEntry.list.find(i => i.label === item.label);
+                                    if (!labelEntry) {
+                                        labelEntry = { label: item.label, value: [] };
+                                        subEntry.list.push(labelEntry);
+                                    }
+                                    labelEntry.value.push({
+                                        product: product.product,
+                                        value: item.value ?? []
+                                    });
+                                }
+                            }
+                        } else {
+                            // 普通 section
+                            for (const item of section.list) {
+                                let labelEntry = sectionEntry.list.find(i => i.label === item.label);
+                                if (!labelEntry) {
+                                    labelEntry = { label: item.label, value: [] };
+                                    sectionEntry.list.push(labelEntry);
+                                }
+                                labelEntry.value.push({
+                                    product: product.product,
+                                    value: item.value ?? []
+                                });
+                            }
+                        }
+                    }
+                }
+                return result;
+            }
+
+            /**
+            * 切换标签按钮事件
+            * */
+            tabsButtonChange() {
+                this.querySelector('tabs-button').addEventListener('tab:changed', ({ detail }) => {
+                    const tabsItems = this.querySelectorAll('.section__materials-tabs .section__item');
+                    tabsItems.forEach((item, index) => {
+                        item.classList.remove('active');
+                        if (index === detail.index) {
+                            item.classList.add('active');
+                        }
+                    });
+                });
+            }
+        })
+    </script>
+</body>
+
+</html>

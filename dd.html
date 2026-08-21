@@ -1,0 +1,315 @@
+<style>
+    .flex-contrast {
+        padding-top: var(--spacer7);
+        padding-bottom: var(--spacer7);
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    @media (min-width: 768px) {
+        .flex-contrast {
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+    }
+
+    .flex-contrast .heading {
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: var(--spacer6);
+        max-width: 1066px;
+        padding-left: 16px;
+        padding-right: 16px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+
+    }
+
+    .flex-contrast .operate {
+        display: flex;
+        justify-content: center;
+        gap: var(--spacer7);
+        padding: var(--spacer7) 0 0;
+    }
+
+    .flex-contrast .scroll-wrapper a[data-btn] {
+        position: absolute;
+        left: 50%;
+        z-index: 10;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        font-size: 18px;
+        transform: translateX(-50%);
+        color: #666666;
+    }
+
+    .flex-contrast .scroll-wrapper.expand a[data-btn] {
+        /* bottom: -100px; */
+        position: relative;
+        text-align: center;
+        display: inline-block;
+        margin-top: 24px;
+    }
+
+    .flex-contrast .operate a[data-btn] {
+        border-radius: 100px;
+        border: 1.5px solid #8100F5;
+        width: fit-content;
+        display: block;
+        padding: 11.5px 24px;
+        color: #8100F5;
+        text-decoration: none;
+        line-height: 140%;
+        transition: all 0.3s ease;
+        font-size: 16px;
+        text-align: center;
+        min-width: 184px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+    }
+
+    .flex-contrast .operate a[data-btn] svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .flex-contrast .operate a[data-btn]:hover {
+        background: #8100F5;
+        color: #ffffff;
+    }
+
+    .flex-contrast .operate a[data-link] {
+        border-radius: 100px;
+        width: fit-content;
+        display: block;
+        padding: 11.5px 24px;
+        color: #8100F5;
+        text-decoration: none;
+        line-height: 140%;
+        transition: all 0.3s ease;
+        font-size: 16px;
+        text-align: center;
+        background: #8100F5;
+        color: #ffffff;
+        min-width: 184px;
+    }
+
+    .flex-contrast .operate a[data-link]:hover {
+        opacity: 0.8;
+    }
+
+    .flex-contrast .scroll-wrapper {
+        position: relative;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        height: 520px;
+        scroll-snap-type: x var(--tw-scroll-snap-strictness);
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        max-height: 1100px;
+    }
+
+    .flex-contrast .scroll-wrapper.expand {
+        max-height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .flex-contrast .scroll-wrapper.expand .mask {
+        display: none;
+    }
+
+    .flex-contrast .scroll-wrapper .hide {
+        display: none;
+    }
+
+    .flex-contrast .scroll-wrapper.expand .see {
+        display: none;
+    }
+
+    .flex-contrast .scroll-wrapper.expand .hide {
+        display: inline-block;
+    }
+
+    .flex-contrast .scroll-wrapper .mask {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 66.44%, #FFF 92.31%);
+        z-index: 1;
+    }
+
+    @media (min-width: 768px) {
+
+        .flex-contrast .scroll-wrapper {
+            height: auto;
+        }
+
+
+        .flex-contrast .scrollbar_wrapper {
+            display: none;
+        }
+
+    }
+
+    .flex-contrast img.pc-only {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    .flex-contrast img.mob-only {
+        height: 100%;
+        width: auto;
+        max-width: fit-content;
+    }
+
+    .flex-contrast .float {
+        position: sticky;
+        left: -1px;
+        top: 0px;
+        z-index: 2;
+        margin-left: 0;
+        box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.20);
+    }
+
+    .flex-contrast .float .lumos-p-url {
+        display: none;
+    }
+
+    .flex-contrast .scrollbar_wrapper {
+        padding: 0 16px;
+    }
+
+    .flex-contrast .scrollbar {
+        width: 100%;
+        background: #E6E6E6;
+        height: 8px;
+        border-radius: 50px;
+        max-width: 180px;
+        margin: 20px auto 0;
+
+    }
+
+    .flex-contrast .scrollbar span {
+        display: block;
+        width: var(--progress);
+        height: 100%;
+        background: #8100F5;
+        border-radius: 50px;
+    }
+
+    .flex-contrast .heading .desc {
+        font-weight: 400;
+        color: #666666;
+    }
+
+    @media (max-width:768px) {
+        .flex-contrast .scroll-wrapper a[data-btn] {
+            display: none;
+        }
+
+        .flex-contrast .operate {
+            gap: 16px;
+        }
+
+        .flex-contrast .heading .desc {
+            font-size: 16px;
+        }
+
+        .flex-contrast .operate a {
+            padding: 12px 30px !important;
+            min-width: 154px !important;
+        }
+
+        .flex-contrast .scroll-wrapper .mask {
+            display: none;
+        }
+
+        .flex-contrast .scroll-wrapper {
+            border-radius: 16px;
+            border: 1px solid #DEDEDE;
+        }
+    }
+</style>
+<div class="flex-contrast" id="overview">
+    <div class="we-container">
+        <div class="heading">
+            <h2 class="title header-l">What Makes Lumos Flex Stand Out
+            </h2>
+            <p class="title-l desc">Get 20W-level deep engraving, without the 20W price tag.&nbsp;</p>
+
+        </div>
+        <div class="scroll-wrapper">
+            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_26847.png?v=1772528591" alt=""
+                class="pc-only">
+            <img class="float mob-only" c="" fetchpriority="high"
+                src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6812_20d77f2b-f2f7-4435-91f4-46f2aa1176e7.png?v=1772528455"
+                alt="">
+            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_42734.png?v=1772528456" alt=""
+                fetchpriority="high" class="mob-only">
+            <div class="mask"></div>
+            <a data-btn="">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none"
+                    class="see">
+                    <mask id="mask0_12387_2784" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+                        width="16" height="16">
+                        <rect width="16" height="16" fill="#D9D9D9"></rect>
+                    </mask>
+                    <g mask="url(#mask0_12387_2784)">
+                        <path d="M9 7H13V9H9V14H7V9H3V7H7V2H9V7Z" fill="#666666"></path>
+                    </g>
+                </svg>
+                <span class="see">See Full Comparison</span>
+                <span class="hide">Hide Full Comparison</span>
+            </a>
+        </div>
+        <div class="scrollbar_wrapper" style="--progress:5%">
+            <div class="scrollbar">
+                <span></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const flexScrollWrapper = document.querySelector('.flex-contrast .scroll-wrapper');
+    const flexProgressBar = document.querySelector('.flex-contrast .scrollbar_wrapper')
+    const flexExpandBtn = document.querySelector('.flex-contrast a[data-btn]');
+
+    flexExpandBtn.addEventListener('click', () => {
+        flexScrollWrapper.classList.toggle('expand');
+    })
+
+    flexScrollWrapper.addEventListener('scroll', () => {
+        const scrollLeft = flexScrollWrapper.scrollLeft;
+        const scrollWidth = flexScrollWrapper.scrollWidth;
+        const clientWidth = flexScrollWrapper.clientWidth;
+
+        const maxScrollLeft = scrollWidth - clientWidth;
+
+        let scrollPercentage = 0;
+        if (maxScrollLeft > 0) {
+            scrollPercentage = (scrollLeft / maxScrollLeft) * 100;
+        }
+
+        const minProgress = 5;
+        const finalPercentage = Math.max(minProgress, scrollPercentage);
+
+        flexProgressBar.style.setProperty('--progress', `${finalPercentage}%`);
+    });
+</script>

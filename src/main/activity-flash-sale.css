@@ -1,0 +1,114 @@
+activity-flash-sale {
+  @apply block bg-[--s-bg];
+
+  .we-container {
+    @apply max-w-[1352px];
+  }
+
+  .heading {
+    @apply mb-[--spacer6] px-[16px];
+
+    .title {
+      @apply text-[--ht-color,#000];
+    }
+
+    .desc {
+      @apply text-[--hc-color,#000] mt-[24px];
+    }
+
+    &.center {
+      @apply text-center;
+    }
+  }
+
+  .swiper {
+    @apply w-full px-[16px];
+    
+    .swiper-wrapper{
+        @media(max-width:430px){
+            @apply flex-col !transform-none gap-[24px]
+        }
+    }
+
+    .swiper-slide {
+      @apply max-w-[424px] bg-[--b-bg] rounded-[24px] flex flex-col h-auto overflow-hidden;
+
+      .image {
+        @apply aspect-[1/1];
+        img {
+          @apply w-full aspect-[1/1] object-cover;
+        }
+      }
+
+      .info {
+        @apply p-[12px] px-[16px] md:px-[20px] md:p-[20px];
+
+        .title {
+          @apply mb-[16px];
+        }
+
+        .tags {
+          @apply flex flex-wrap gap-[8px];
+
+          .tag {
+            @apply text-[10px] py-[6px] px-[8px] rounded-[4px] text-[--tag-color,#000] bg-[--tag-bg,#F2F2F2];
+          }
+        }
+      }
+
+      .operate {
+        @apply p-[12px] px-[16px] md:px-[20px] md:p-[20px] pb-[16px] md:pb-[20px];
+      }
+
+      .poerate-wrapper {
+        @apply flex rounded-[12px] overflow-hidden gap-[4px] flex-col w-full;
+
+        .operate-product {
+          @apply md:p-[12px] flex flex-col justify-between bg-[--operate,#F6F6F6] rounded-[12px] p-[10px] w-full items-center gap-[14px];
+
+          .inventory {
+            @apply w-full max-w-[200px];
+          }
+
+          .invventory-progress {
+            @apply h-[6px] bg-[#fff] rounded-[30px] mt-[8px] relative;
+
+            &::after {
+              @apply absolute content-[''] w-[--progress] h-full left-0 top-0 bg-[#D43F41] rounded-[30px];
+            }
+          }
+
+          .price-wrapper {
+            @apply flex gap-[10px] items-end  max-w-[200px] w-full;
+
+            .price {
+              @apply text-[--peice-color,#F94A4C] text-[24px] md:text-[30px] font-bold leading-[normal];
+            }
+
+            .compare-price {
+              @apply text-[--compare-price-color,#666666] text-[14px] md:text-[18px] line-through;
+            }
+          }
+        }
+
+        .operate-play {
+          @apply bg-[#F94A4C] py-[16px] md:py-[18px] px-[12px] flex flex-col text-white hover:opacity-80 rounded-[12px] cursor-pointer gap-[6px] text-center items-center justify-center;
+          span {
+            @apply leading-[115%];
+            &:first-child {
+              @apply text-[18px] md:text-[20px] font-normal;
+            }
+
+            &:last-child {
+              @apply text-[24px] font-bold;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .tips{
+    @apply mt-[--spacer6] text-[--tips-color,#fff] text-center opacity-80 px-[16px] md:text-[16px] text-[12px]
+  }
+}

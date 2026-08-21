@@ -1,0 +1,2403 @@
+[
+  {
+    "product": "Vision Pro",
+    "productInfo": {
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/2_51378d97-29aa-401b-aa1e-d2a123dd17b2.png?v=1752644458"
+      ],
+      "colors": ["#2c2f35"],
+      "price": "$2,099.99",
+      "amount": 209999,
+      "compare_at_price": "$2,899.99",
+      "url": "/products/wecreat-vision-pro",
+      "message": "Flagship diode laser for pros and business expansion"
+    },
+    "sections": [
+      {
+        "title": "Get to Know About Laser",
+        "list": [
+          {
+            "label": "Laser Type",
+            "value": [
+              {
+                "text": "45W Diode Laser"
+              }
+            ]
+          },
+          {
+            "label": "What It Can Do",
+            "value": [
+              {
+                "text": "The 45W diode laser delivers 60W-like cutting power and 20W precision in one compact machine. It slices 25mm basswood and 20mm acrylic in one pass—up to 43% faster and 39% deeper than standard diode lasers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Supported Materials",
+        "list": [
+          {
+            "label": "Cuttable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "Cardstock"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Foam"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          },
+          {
+            "label": "Engravable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Transparent Acrylic"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Stainless Steel"
+              },
+              {
+                "text": "Aluminum"
+              },
+              {
+                "text": "Plated metal"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "Rubber"
+              },
+              {
+                "text": "Glass"
+              },
+              {
+                "text": "Plastic"
+              },
+              {
+                "text": "Cork"
+              },
+              {
+                "text": "Ceramic"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Specification",
+        "list": [
+          {
+            "title": "Processing Capacity",
+            "list": [
+              {
+                "label": "Laser Type",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6142.png?v=1752487986",
+                    "mh": 48
+                  },
+                  {
+                    "text": "45W Diode Laser"
+                  }
+                ]
+              },
+              {
+                "label": "Processing Mode",
+                "value": [
+                  {
+                    "text": "Laser Cutting"
+                  },
+                  {
+                    "text": "Laser Engraving"
+                  }
+                ]
+              },
+              {
+                "label": "Max Cutting Depth of Wood",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6044_50e4cc1c-09e0-45ce-832a-cb43ee2e91ee.png?v=1752487986",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Black Acrylic)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6135.png?v=1752487985",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Stainless steel sheet)",
+                "value": [
+                  {
+                    "text": "0.1mm"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Processing Height without riser",
+                "value": [
+                  {
+                    "text": "With tray: 100mm"
+                  },
+                  {
+                    "text": "Without tray: 140mm"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Rotary Engraving Diameter",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                    "mh": 50
+                  },
+                  {
+                    "text": "40 Oz"
+                  },
+                  {
+                    "text": "One Pass Full Wrap"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Working Speed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                    "mh": 40
+                  },
+                  {
+                    "text": "600"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Larger Operation",
+            "list": [
+              {
+                "label": "Bed Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6123_ff099e09-7a40-4151-886a-36172caf2081.png?v=1752487986",
+                    "mh": 70,
+                    "mmh": 52
+                  }
+                ]
+              },
+              {
+                "label": "Working area",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6257.png?v=1752487985",
+                    "mh": 56,
+                    "mmh": 42
+                  }
+                ]
+              },
+              {
+                "label": "Working Area with Auto Passthrough",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6121_9f243605-1f5d-4a27-b0bb-9f590ffc2143.png?v=1752487985",
+                    "mh": 50,
+                    "mmh": 37
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Easy Operation",
+            "list": [
+              {
+                "label": "World's 1st",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_8c15fe15-2c81-4743-bae7-9e4a8087a22f.png?v=1752487985",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Auto Lifting"
+                  }
+                ]
+              },
+              {
+                "label": "HD Camera",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5366_703a9b68-4f5d-4608-ac3d-e2ad1bd7e6a2.png?v=1752487986",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Top-mounted"
+                  }
+                ]
+              },
+              {
+                "label": "Auto Focus",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Pre-assembled",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "World's 1st QuickView",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                    "mh": 56
+                  }
+                ]
+              },
+              {
+                "label": "3D Preview",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "No Riser Base Needed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Metal Enclosure",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Method",
+                "value": [
+                  {
+                    "text": "Camera Positioning"
+                  }
+                ]
+              },
+              {
+                "label": "Preview Method",
+                "value": [
+                  {
+                    "text": "Smart Camera Preview"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Accuracy & Precision",
+            "list": [
+              {
+                "label": "Laser Spot Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6183_bf6d88c6-2521-47dd-83fd-0804ca8962b5.png?v=1752562668",
+                    "mh": 68
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Precision",
+                "value": [
+                  {
+                    "text": "<1 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Ranging Precision",
+                "value": [
+                  {
+                    "text": "0.01 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Image Resolution",
+                "value": [
+                  {
+                    "text": "500 DPI"
+                  }
+                ]
+              },
+              {
+                "label": "Motion Accuracy",
+                "value": [
+                  {
+                    "text": "≤ 1mm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Smart Software",
+            "list": [
+              {
+                "label": "WeCreat MakeIt Compatibility",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Fully compatitable with LightBurn (With Camera function)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Operating System",
+                "value": [
+                  {
+                    "text": "Windows / mac OS / iOS / Andriod"
+                  }
+                ]
+              },
+              {
+                "label": "Connection Method",
+                "value": [
+                  {
+                    "text": "USB / Wi-Fi"
+                  }
+                ]
+              },
+              {
+                "label": "Supported Files",
+                "value": [
+                  {
+                    "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "General Information",
+            "list": [
+              {
+                "label": "Safety Certification",
+                "value": [
+                  {
+                    "text": "Class 1 Laser Safety"
+                  }
+                ]
+              },
+              {
+                "label": "Product Dimensions",
+                "value": [
+                  {
+                    "text": "26.8'' x 20.9'' x 10''"
+                  }
+                ]
+              },
+              {
+                "label": "Product Weight",
+                "value": [
+                  {
+                    "text": "35kg"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Machine Input Power",
+                "value": [
+                  {
+                    "text": "240W"
+                  }
+                ]
+              },
+              {
+                "label": "Power Adapter Input Voltage",
+                "value": [
+                  {
+                    "text": "AC 100~240V,50/60HZ"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Size & Safety",
+        "list": [
+          {
+            "label": "Worried About Laser Safety?",
+            "value": [
+              {
+                "text": "Certified FDA Class 1 Safety"
+              },
+              {
+                "text": "Fire-Retardant Metal Enclosure"
+              },
+              {
+                "text": "Eye-protecting Cover"
+              },
+              {
+                "text": "Lid-open Stop Design"
+              },
+              {
+                "text": "Tilt Detection"
+              },
+              {
+                "text": "Flame Detection"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Innovative Accessories",
+        "list": [
+          {
+            "label": "2W IR Switchable",
+            "value": [
+              {
+                "text": "2W Infrared Laser Module"
+              }
+            ]
+          },
+          {
+            "label": "For Higher & Thicker Objects",
+            "value": [
+              {
+                "text": "Auto-lifting"
+              }
+            ]
+          },
+          {
+            "label": "For 99% Cylinder Engraving",
+            "value": [
+              {
+                "text": "Rotary Pro Set"
+              }
+            ]
+          },
+          {
+            "label": "For Longer Objects",
+            "value": [
+              {
+                "text": "Auto Passthrough"
+              }
+            ]
+          },
+          {
+            "label": "For Better Support and Cleaner Cut",
+            "value": [
+              {
+                "text": "Honeycomb Panel"
+              }
+            ]
+          },
+          {
+            "label": "Clean Result with No Burn Marks",
+            "value": [
+              {
+                "text": "Built-in Air Asist"
+              }
+            ]
+          },
+          {
+            "label": "Quickly Discharge The Dust",
+            "value": [
+              {
+                "text": "Booster Fan"
+              }
+            ]
+          },
+          {
+            "label": "Work Safer, Breathe Cleaner",
+            "value": [
+              {
+                "text": "Fume Extractor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "product": "Vision",
+    "productInfo": {
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___17570000_10fd5be1-6c25-4d6f-8e1b-bb7105bb1e6c.png?v=1752644458",
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___16550000_3.png?v=1752644458"
+      ],
+      "colors": ["#fafafa", "#484c4e"],
+      "price": "$1,299.99",
+      "amount": 129999,
+      "compare_at_price": " $1,799.99",
+      "url": "/products/wecreat-vision",
+      "message": "The sweet spot for cutting & engraving"
+    },
+    "sections": [
+      {
+        "title": "Get to Know About Laser",
+        "list": [
+          {
+            "label": "Laser Type",
+            "value": [
+              {
+                "text": "40W/20W Diode Laser"
+              },
+              {
+                "text": "2W Infrared Laser (optional)"
+              }
+            ]
+          },
+          {
+            "label": "What It Can Do",
+            "value": [
+              {
+                "text": "Vision brings pro-tier cutting and engraving to your desktop workshop. Choose between 20W (crisp detail) or 40W (cuts through thick wood and acrylic in one pass) diode laser—both delivering up to 600 mm/s speed."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Supported Materials",
+        "list": [
+          {
+            "label": "Cuttable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "Cardstock"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Foam"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          },
+          {
+            "label": "Engravable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Transparent Acrylic"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Stainless Steel"
+              },
+              {
+                "text": "Aluminum"
+              },
+              {
+                "text": "Plated metal"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "Rubber"
+              },
+              {
+                "text": "Glass"
+              },
+              {
+                "text": "Plastic"
+              },
+              {
+                "text": "Cork"
+              },
+              {
+                "text": "Ceramic"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Specification",
+        "list": [
+          {
+            "title": "Processing Capacity",
+            "list": [
+              {
+                "label": "Laser Type",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260.png?v=1752488683",
+                    "mh": 48
+                  },
+                  {
+                    "text": "40W/20W Diode Laser "
+                  }
+                ]
+              },
+              {
+                "label": "Processing Mode",
+                "value": [
+                  {
+                    "text": "Laser Cutting"
+                  },
+                  {
+                    "text": "Laser Engraving"
+                  }
+                ]
+              },
+              {
+                "label": "Max Cutting Depth of Wood",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6261.png?v=1752488683",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Black Acrylic)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6262.png?v=1752488683",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Stainless steel sheet)",
+                "value": [
+                  {
+                    "text": "N/A"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Processing Height without riser",
+                "value": [
+                  {
+                    "text": "With tray: 100mm"
+                  },
+                  {
+                    "text": "Without tray: 140mm"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Rotary Engraving Diameter",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                    "mh": 50
+                  },
+                  {
+                    "text": "40 Oz"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Working Speed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                    "mh": 40
+                  },
+                  {
+                    "text": "600"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Larger Operation",
+            "list": [
+              {
+                "label": "Bed Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6261_56ad9c78-059f-413d-9a2a-e417be1e54b4.png?v=1752488943",
+                    "mh": 70,
+                    "mmh": 52
+                  }
+                ]
+              },
+              {
+                "label": "Working area",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List.png?v=1752488943",
+                    "micon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List_631f438d-5c22-4c7e-9f05-3d1a0b7b6e2b.png?v=1752565236",
+                    "mh": 77,
+                    "mmh": 154
+                  }
+                ]
+              },
+              {
+                "label": "Working Area with Auto Passthrough",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6263_f25712db-8993-4ed0-b80b-6cdf81850f52.png?v=1752488943",
+                    "mh": 57,
+                    "mmh": 47
+                  },
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6264_d698bf49-0e87-449b-8f28-a391f4ab9585.png?v=1752488943",
+                    "mh": 57,
+                    "mmh": 47
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Easy Operation",
+            "list": [
+              {
+                "label": "World's 1st",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_8c15fe15-2c81-4743-bae7-9e4a8087a22f.png?v=1752487985",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Auto Lifting"
+                  }
+                ]
+              },
+              {
+                "label": "HD Camera",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5366_703a9b68-4f5d-4608-ac3d-e2ad1bd7e6a2.png?v=1752487986",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Top-mounted"
+                  }
+                ]
+              },
+              {
+                "label": "Auto Focus",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Pre-assembled",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "World's 1st QuickView",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                    "mh": 56
+                  }
+                ]
+              },
+              {
+                "label": "3D Preview",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "No Riser Base Needed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Metal Enclosure",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Method",
+                "value": [
+                  {
+                    "text": "Camera Positioning"
+                  }
+                ]
+              },
+              {
+                "label": "Preview Method",
+                "value": [
+                  {
+                    "text": "Smart Camera Preview"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Accuracy & Precision",
+            "list": [
+              {
+                "label": "Laser Spot Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List_695aa9f7-005e-4b90-836e-fe3bd73a6e22.png?v=1752562668",
+                    "micon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List_81ab6a03-31c2-4a59-8c55-1454d7527f02.png?v=1752566771",
+                    "mmh": 152,
+                    "mh": 68
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Precision",
+                "value": [
+                  {
+                    "text": "<1 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Ranging Precision",
+                "value": [
+                  {
+                    "text": "0.01 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Image Resolution",
+                "value": [
+                  {
+                    "text": "500 DPI"
+                  }
+                ]
+              },
+              {
+                "label": "Motion Accuracy",
+                "value": [
+                  {
+                    "text": "≤ 1mm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Smart Software",
+            "list": [
+              {
+                "label": "WeCreat MakeIt Compatibility",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Fully compatitable with LightBurn (With Camera function)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Operating System",
+                "value": [
+                  {
+                    "text": "Windows / mac OS / iOS / Andriod"
+                  }
+                ]
+              },
+              {
+                "label": "Connection Method",
+                "value": [
+                  {
+                    "text": "USB / Wi-Fi"
+                  }
+                ]
+              },
+              {
+                "label": "Supported Files",
+                "value": [
+                  {
+                    "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "General Information",
+            "list": [
+              {
+                "label": "Safety Certification",
+                "value": [
+                  {
+                    "text": "Class 1 Laser Safety"
+                  }
+                ]
+              },
+              {
+                "label": "Product Dimensions",
+                "value": [
+                  {
+                    "text": "21.6'' x 17.7'' x 8.7''"
+                  }
+                ]
+              },
+              {
+                "label": "Product Weight",
+                "value": [
+                  {
+                    "text": "30kg"
+                  },
+                  {
+                    "text": "with rotary"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Machine Input Power",
+                "value": [
+                  {
+                    "text": "40W: 240W"
+                  },
+                  {
+                    "text": "20W: 168W"
+                  }
+                ]
+              },
+              {
+                "label": "Power Adapter Input Voltage",
+                "value": [
+                  {
+                    "text": "AC 100~240V,50/60HZ"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Size & Safety",
+        "list": [
+          {
+            "label": "Worried About Laser Safety?",
+            "value": [
+              {
+                "text": "Certified FDA Class 1 Safety"
+              },
+              {
+                "text": "Fire-Retardant Metal Enclosure"
+              },
+              {
+                "text": "Eye-protecting Cover"
+              },
+              {
+                "text": "Lid-open Stop Design"
+              },
+              {
+                "text": "Tilt Detection"
+              },
+              {
+                "text": "Flame Detection"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Innovative Accessories",
+        "list": [
+          {
+            "label": "2W IR Switchable",
+            "value": [
+              {
+                "text": "2W Infrared Laser Module"
+              }
+            ]
+          },
+          {
+            "label": "For Higher & Thicker Objects",
+            "value": [
+              {
+                "text": "Auto-lifting"
+              }
+            ]
+          },
+          {
+            "label": "For 99% Cylinder Engraving",
+            "value": [
+              {
+                "text": "Rotary Pro Set"
+              }
+            ]
+          },
+          {
+            "label": "For Longer Objects",
+            "value": [
+              {
+                "text": "Auto Passthrough"
+              }
+            ]
+          },
+          {
+            "label": "For Better Support and Cleaner Cut",
+            "value": [
+              {
+                "text": "Honeycomb Panel"
+              }
+            ]
+          },
+          {
+            "label": "Clean Result with No Burn Marks",
+            "value": [
+              {
+                "text": "Built-in Air Asist"
+              }
+            ]
+          },
+          {
+            "label": "Quickly Discharge The Dust",
+            "value": [
+              {
+                "text": "Booster Fan"
+              }
+            ]
+          },
+          {
+            "label": "Work Safer, Breathe Cleaner",
+            "value": [
+              {
+                "text": "Fume Extractor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "product": "Vista",
+    "productInfo": {
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___11420000_4.png?v=1752644458",
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___11420000_5.png?v=1752644458",
+        "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___11420000_6.png?v=1752644458"
+      ],
+      "colors": ["#f3b1db", "#a7eaec", "#fafafa"],
+      "price": "$699.99",
+      "amount": 69999,
+      "compare_at_price": "$1,399.99",
+      "url": "/products/wecreat-vista-the-better-crafter-laser",
+      "message": "Best craft & DIY machine"
+    },
+    "sections": [
+      {
+        "title": "Get to Know About Laser",
+        "list": [
+          {
+            "label": "Laser Type",
+            "value": [
+              {
+                "text": "10W Diode Laser"
+              },
+              {
+                "text": "2W Infrared Laser (optional)"
+              }
+            ]
+          },
+          {
+            "label": "What It Can Do",
+            "value": [
+              {
+                "text": "Vista features a 10 W diode laser (with optional 2 W IR module), working with 300+ materials with pixel-precise detail (0.06 × 0.04 mm). Its innovative FlipLaser rotary easily engraves 40 oz tumblers without risers, while the TopView HD camera ensures flawless alignment and minimal waste."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Supported Materials",
+        "list": [
+          {
+            "label": "Cuttable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "Cardstock"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Foam"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          },
+          {
+            "label": "Engravable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Transparent Acrylic"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Stainless Steel"
+              },
+              {
+                "text": "Aluminum"
+              },
+              {
+                "text": "Plated metal"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "Rubber"
+              },
+              {
+                "text": "Glass"
+              },
+              {
+                "text": "Plastic"
+              },
+              {
+                "text": "Cork"
+              },
+              {
+                "text": "Ceramic"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Specification",
+        "list": [
+          {
+            "title": "Processing Capacity",
+            "list": [
+              {
+                "label": "Laser Type",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6142_20c63354-99fd-407d-a70a-29a341dd793c.png?v=1752543981",
+                    "mh": 48
+                  },
+                  {
+                    "text": "10W Diode Laser"
+                  }
+                ]
+              },
+              {
+                "label": "Processing Mode",
+                "value": [
+                  {
+                    "text": "Laser Cutting"
+                  },
+                  {
+                    "text": "Laser Engraving"
+                  }
+                ]
+              },
+              {
+                "label": "Max Cutting Depth of Wood",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Black Acrylic)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Stainless steel sheet)",
+                "value": [
+                  {
+                    "text": "N/A"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Processing Height without riser",
+                "value": [
+                  {
+                    "text": "With tray: 20 mm"
+                  },
+                  {
+                    "text": "Without tray: 40mm"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Rotary Engraving Diameter",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                    "mh": 50
+                  },
+                  {
+                    "text": "40 Oz"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Working Speed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1.png?v=1752487985",
+                    "mh": 40
+                  },
+                  {
+                    "text": "600"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Larger Operation",
+            "list": [
+              {
+                "label": "Bed Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_60218690-cd96-4ed2-b612-85dc544f56f0.png?v=1752544019",
+                    "mh": 65,
+                    "mmh": 48
+                  }
+                ]
+              },
+              {
+                "label": "Working area",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_60218690-cd96-4ed2-b612-85dc544f56f0.png?v=1752544019",
+                    "mh": 51,
+                    "mmh": 38
+                  }
+                ]
+              },
+              {
+                "label": "Working Area with Auto Passthrough",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6122_cffd3aa9-50a6-4751-8a48-70b35697abfb.png?v=1752544019",
+                    "mh": 36,
+                    "mmh": 27
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Easy Operation",
+            "list": [
+              {
+                "label": "World's 1st",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5399_e554baf0-3df0-4e61-b981-1a00bac7600f.png?v=1752544019",
+                    "mh": 48
+                  },
+                  {
+                    "text": "FlipLaser"
+                  }
+                ]
+              },
+              {
+                "label": "HD Camera",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5380_b26c90ea-6f30-4e2d-b4bb-50497489a19f.png?v=1752544247",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Top View"
+                  }
+                ]
+              },
+              {
+                "label": "Auto Focus",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Pre-assembled",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "World's 1st QuickView",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                    "mh": 56
+                  }
+                ]
+              },
+              {
+                "label": "3D Preview",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "No Riser Base Needed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Metal Enclosure",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Method",
+                "value": [
+                  {
+                    "text": "Camera Positioning"
+                  }
+                ]
+              },
+              {
+                "label": "Preview Method",
+                "value": [
+                  {
+                    "text": "Smart Camera Preview"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Accuracy & Precision",
+            "list": [
+              {
+                "label": "Laser Spot Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_61822.png?v=1752562668",
+                    "mh": 68
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Precision",
+                "value": [
+                  {
+                    "text": "<1 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Ranging Precision",
+                "value": [
+                  {
+                    "text": "0.01 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Image Resolution",
+                "value": [
+                  {
+                    "text": "500 DPI"
+                  }
+                ]
+              },
+              {
+                "label": "Motion Accuracy",
+                "value": [
+                  {
+                    "text": "≤ 1mm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Smart Software",
+            "list": [
+              {
+                "label": "WeCreat MakeIt Compatibility",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Fully compatitable with LightBurn (With Camera function)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Operating System",
+                "value": [
+                  {
+                    "text": "Windows / mac OS / iOS / Andriod"
+                  }
+                ]
+              },
+              {
+                "label": "Connection Method",
+                "value": [
+                  {
+                    "text": "USB / Wi-Fi"
+                  }
+                ]
+              },
+              {
+                "label": "Supported Files",
+                "value": [
+                  {
+                    "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "General Information",
+            "list": [
+              {
+                "label": "Safety Certification",
+                "value": [
+                  {
+                    "text": "Class 1 Laser Safety"
+                  }
+                ]
+              },
+              {
+                "label": "Product Dimensions",
+                "value": [
+                  {
+                    "text": "25.2'' x 18.5'' x 6.5''"
+                  }
+                ]
+              },
+              {
+                "label": "Product Weight",
+                "value": [
+                  {
+                    "text": "26kg"
+                  },
+                  {
+                    "text": "with rotary"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Machine Input Power",
+                "value": [
+                  {
+                    "text": "108W"
+                  }
+                ]
+              },
+              {
+                "label": "Power Adapter Input Voltage",
+                "value": [
+                  {
+                    "text": "AC 100~240V,50/60HZ"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Size & Safety",
+        "list": [
+          {
+            "label": "Worried About Laser Safety?",
+            "value": [
+              {
+                "text": "Certified FDA Class 1 Safety"
+              },
+              {
+                "text": "Fire-Retardant Metal Enclosure"
+              },
+              {
+                "text": "Eye-protecting Cover"
+              },
+              {
+                "text": "Lid-open Stop Design"
+              },
+              {
+                "text": "Tilt Detection"
+              },
+              {
+                "text": "Flame Detection"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Innovative Accessories",
+        "list": [
+          {
+            "label": "2W IR Switchable",
+            "value": [
+              {
+                "text": "2W Infrared Laser Module"
+              }
+            ]
+          },
+          {
+            "label": "For Higher & Thicker Objects",
+            "value": [
+              {
+                "text": "Auto-lifting"
+              }
+            ]
+          },
+          {
+            "label": "For 99% Cylinder Engraving",
+            "value": [
+              {
+                "text": "Rotary Pro Set"
+              }
+            ]
+          },
+          {
+            "label": "For Longer Objects",
+            "value": [
+              {
+                "text": "Auto Passthrough"
+              }
+            ]
+          },
+          {
+            "label": "For Better Support and Cleaner Cut",
+            "value": [
+              {
+                "text": "Slate Panel"
+              }
+            ]
+          },
+          {
+            "label": "Clean Result with No Burn Marks",
+            "value": [
+              {
+                "text": "Built-in Air Asist"
+              }
+            ]
+          },
+          {
+            "label": "Quickly Discharge The Dust",
+            "value": [
+              {
+                "text": "Booster Fan"
+              }
+            ]
+          },
+          {
+            "label": "Work Safer, Breathe Cleaner",
+            "value": [
+              {
+                "text": "Fume Extractor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "product": "Lumos",
+    "sections": [
+      {
+        "title": "Get to Know About Laser",
+        "list": [
+          {
+            "label": "Laser Type",
+            "value": [
+              {
+                "text": "10W Diode Laser"
+              },
+              {
+                "text": "3W Infrared Laser"
+              }
+            ]
+          },
+          {
+            "label": "What It Can Do",
+            "value": [
+              {
+                "text": "Lumos is a portable dual-laser powerhouse—the world's 1st 3W IR and 10W diode laser with BeamFocus™ 2.0 and galvo tech. Engrave 3× faster and 2× deeper, in vivid MOPA-style color than 2W IR lasers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Supported Materials",
+        "list": [
+          {
+            "label": "Cuttable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "Cardstock"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Foam"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          },
+          {
+            "label": "Engravable",
+            "value": [
+              {
+                "text": "Wood"
+              },
+              {
+                "text": "Opaque Acrylic"
+              },
+              {
+                "text": "Transparent Acrylic"
+              },
+              {
+                "text": "Leather"
+              },
+              {
+                "text": "Stainless Steel"
+              },
+              {
+                "text": "Aluminum"
+              },
+              {
+                "text": "Plated metal"
+              },
+              {
+                "text": "Paper"
+              },
+              {
+                "text": "MDF"
+              },
+              {
+                "text": "Cardboard"
+              },
+              {
+                "text": "Felt"
+              },
+              {
+                "text": "Rubber"
+              },
+              {
+                "text": "Glass"
+              },
+              {
+                "text": "Plastic"
+              },
+              {
+                "text": "Cork"
+              },
+              {
+                "text": "Ceramic"
+              },
+              {
+                "text": "300+ Compatible Materials"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Specification",
+        "list": [
+          {
+            "title": "Processing Capacity",
+            "list": [
+              {
+                "label": "Laser Type",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_911d0040-45f3-4774-bdcc-2e164823e2ab.png?v=1752564048",
+                    "mh": 48
+                  },
+                  {
+                    "text": "10W Diode Laser + 3W Infrared Laser"
+                  }
+                ]
+              },
+              {
+                "label": "Processing Mode",
+                "value": [
+                  {
+                    "text": "Laser Cutting"
+                  },
+                  {
+                    "text": "Laser Engraving"
+                  }
+                ]
+              },
+              {
+                "label": "Max Cutting Depth of Wood",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Black Acrylic)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6133.png?v=1752544019",
+                    "mh": 60
+                  }
+                ]
+              },
+              {
+                "label": "Max. Laser Cutting Capacity (Stainless steel sheet)",
+                "value": [
+                  {
+                    "text": "N/A"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Processing Height without riser",
+                "value": [
+                  {
+                    "text": "100mm"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Rotary Engraving Diameter",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_990a0139-e4cb-47e1-a2cc-2f029b251c41.png?v=1752487986",
+                    "mh": 50
+                  },
+                  {
+                    "text": "40 Oz"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Working Speed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vehicle-speedometer_17968_1_bf0ee29f-9023-4ce1-8868-ad7585208a46.png?v=1752567841",
+                    "mh": 40
+                  },
+                  {
+                    "text": "4000"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Larger Operation",
+            "list": [
+              {
+                "label": "Bed Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6260_48bdda62-53c6-43c2-952e-91ba94dff5c1.png?v=1752570994",
+                    "mh": 30
+                  }
+                ]
+              },
+              {
+                "label": "Working area",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6261_d3fe8eaa-84f6-4778-9467-0ef4831992b7.png?v=1752570995",
+                    "mh": 22
+                  }
+                ]
+              },
+              {
+                "label": "Working Area with Auto Passthrough",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6123_8855216f-8971-4790-8f47-d201d2ffd3b9.png?v=1752570995",
+                    "mh": 21
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Easy Operation",
+            "list": [
+              {
+                "label": "World's 1st",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_62823.png?v=1752567909",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Auto Lifting"
+                  }
+                ]
+              },
+              {
+                "label": "HD Camera",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6283_19b881d7-e8e4-4859-8e4d-7cc6cbc3a2dd.png?v=1752567908",
+                    "mh": 48
+                  },
+                  {
+                    "text": "Top-mounted"
+                  }
+                ]
+              },
+              {
+                "label": "Auto Focus",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Pre-assembled",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "World's 1st QuickView",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6093.png?v=1752487985",
+                    "mh": 56
+                  }
+                ]
+              },
+              {
+                "label": "3D Preview",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "No Riser Base Needed",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Metal Enclosure",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Method",
+                "value": [
+                  {
+                    "text": "Camera Positioning"
+                  }
+                ]
+              },
+              {
+                "label": "Preview Method",
+                "value": [
+                  {
+                    "text": "Smart Camera Preview"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Accuracy & Precision",
+            "list": [
+              {
+                "label": "Laser Spot Size",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List_3ac8d184-9a62-4f4d-96fe-a87a3a94f5b9.png?v=1752567057",
+                    "micon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/List_5705f148-0d82-4473-be8e-3814652d3b8c.png?v=1752571179",
+                    "mmh": 152,
+                    "mh": 68
+                  }
+                ]
+              },
+              {
+                "label": "Positioning Precision",
+                "value": [
+                  {
+                    "text": "<1 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Ranging Precision",
+                "value": [
+                  {
+                    "text": "0.01 mm, Camera"
+                  }
+                ]
+              },
+              {
+                "label": "Image Resolution",
+                "value": [
+                  {
+                    "text": "8K"
+                  }
+                ]
+              },
+              {
+                "label": "Motion Accuracy",
+                "value": [
+                  {
+                    "text": "≤ 1mm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Smart Software",
+            "list": [
+              {
+                "label": "WeCreat MakeIt Compatibility",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Fully compatitable with LightBurn (With Camera function)",
+                "value": [
+                  {
+                    "icon": "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Check-Circle--Streamline-Iconoir_60ec52c5-2d5a-4e3d-a6a6-36f78ea69774.png?v=1752487986",
+                    "mh": 24
+                  }
+                ]
+              },
+              {
+                "label": "Operating System",
+                "value": [
+                  {
+                    "text": "Windows / mac OS / iOS / Andriod"
+                  }
+                ]
+              },
+              {
+                "label": "Connection Method",
+                "value": [
+                  {
+                    "text": "USB / Wi-Fi"
+                  }
+                ]
+              },
+              {
+                "label": "Supported Files",
+                "value": [
+                  {
+                    "text": "svg / dxf / wws / jpg / jpeg / gif / png / bmp / webp "
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "General Information",
+            "list": [
+              {
+                "label": "Safety Certification",
+                "value": [
+                  {
+                    "text": "Class 4 Laser Safety"
+                  }
+                ]
+              },
+              {
+                "label": "Product Dimensions",
+                "value": [
+                  {
+                    "text": "9.5'' x 10.6'' x 12.3''"
+                  }
+                ]
+              },
+              {
+                "label": "Product Weight",
+                "value": [
+                  {
+                    "text": "11.2kg"
+                  }
+                ]
+              },
+              {
+                "label": "Max. Machine Input Power",
+                "value": [
+                  {
+                    "text": "168w"
+                  }
+                ]
+              },
+              {
+                "label": "Power Adapter Input Voltage",
+                "value": [
+                  {
+                    "text": "AC 100~240V,50/60HZ"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Size & Safety",
+        "list": [
+          {
+            "label": "Worried About Laser Safety?",
+            "value": [
+              {
+                "text": "Class 4 Laser Safety"
+              },
+              {
+                "text": "Fire-Retardant Metal Enclosure"
+              },
+              {
+                "text": "Eye-protecting Cover"
+              },
+              {
+                "text": "Lid-open Stop Design"
+              },
+              {
+                "text": "Tilt Detection"
+              },
+              {
+                "text": "Flame Detection"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Innovative Accessories",
+        "list": [
+          {
+            "label": "2W IR Switchable",
+            "value": [
+              {
+                "text": "3W Infrared Laser Module"
+              }
+            ]
+          },
+          {
+            "label": "For Higher & Thicker Objects",
+            "value": [
+              {
+                "text": "N/A"
+              }
+            ]
+          },
+          {
+            "label": "For 99% Cylinder Engraving",
+            "value": [
+              {
+                "text": "Rotary Pro Set"
+              }
+            ]
+          },
+          {
+            "label": "For Longer Objects",
+            "value": [
+              {
+                "text": "Auto Slider"
+              }
+            ]
+          },
+          {
+            "label": "For Better Support and Cleaner Cut",
+            "value": [
+              {
+                "text": "Slate Panel"
+              }
+            ]
+          },
+          {
+            "label": "Clean Result with No Burn Marks",
+            "value": [
+              {
+                "text": "Built-in Air Asist"
+              }
+            ]
+          },
+          {
+            "label": "Quickly Discharge The Dust",
+            "value": [
+              {
+                "text": "Booster Fan"
+              }
+            ]
+          },
+          {
+            "label": "Work Safer, Breathe Cleaner",
+            "value": [
+              {
+                "text": "Fume Extractor"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

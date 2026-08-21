@@ -1,0 +1,55 @@
+accessories-scroll {
+    @apply block bg-[--s-bg] ;
+
+    .we-container{
+        @apply max-w-[1352px] ;
+    }
+
+    .heading{
+        @apply mb-[--spacer5] px-[16px];
+
+        &.center{
+            @apply text-center
+        }
+    }
+
+    .swiper{
+        @apply w-full px-[16px];
+    }
+
+    .swiper-wrapper{
+        .swiper-slide {
+            @apply max-w-[251px] bg-[--b-bg] rounded-[20px] p-[12px] flex flex-col gap-[16px] h-auto;
+
+            .image {
+                @apply aspect-[1/1];
+                img{
+                    @apply w-full aspect-[1/1] object-cover
+                }
+            }
+
+            .info{
+                .title{
+                    @apply mb-[10px]
+                }   
+                .msg{
+                    @apply text-[--m-color,#656367]
+                }
+                   
+            }
+
+             .operate{
+                @apply w-full mt-[4px];
+
+                button{
+                    @apply w-full transition-all duration-[0.3s] bg-[--btn-bg,#8100F5] hover:bg-[--btn-hover-bg,#9a32f7] text-[--btn-color,#fff] rounded-[50px] py-[--b-py,12px] px-[--b-px,32px] border-none cursor-pointer
+                }
+            }
+        }
+    }
+    .swiper-pagination{
+        --swiper-pagination-color:#000;
+        @apply  !static mt-[32px] rounded-[12px] overflow-hidden;
+    }
+    
+}

@@ -1,0 +1,764 @@
+<style>
+  #shopify-section-{{ section.id }} .com-image-free {
+    background: {{ section.settings.bg_color}};
+    --block-bg-color: {{section.settings.block_bg_color}};
+    padding: var({{section.settings.spacer}}) 0 var({{section.settings.spacer_bottom}});
+    --header-t-color: {{ section.settings.heading_t_color }};
+    overflow: hidden;
+  }
+
+  .com-image-free .swiper {
+    overflow: visible;
+  }
+
+  .com-image-free .heading-wrapper{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding:  0 16px;
+    margin-bottom: var(--spacer10);
+  }
+
+  .com-image-free.autoplay .swiper-wrapper,
+  .com-image-free.k_card .swiper-wrapper{
+    transition-timing-function:linear !important;
+    -webkit-transition-timing-function: linear !important;
+   -moz-transition-timing-function: linear !important;
+   -ms-transition-timing-function: linear !important;
+   -o-transition-timing-function: linear !important;
+  }
+
+  .com-image-free.k_card:hover .swiper-wrapper{
+    transition-timing-function:inherit !important;
+    -webkit-transition-timing-function: inherit !important;
+    -moz-transition-timing-function: inherit !important;
+    -ms-transition-timing-function: inherit !important;
+    -o-transition-timing-function: inherit !important;
+  }
+
+
+  .com-image-free .swiper-slide {
+    background: var(--block-bg-color);
+    width: 312px;
+    min-height: 376px;
+    border-radius: 24px;
+    height: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .com-image-free .swiper-slide .image img,
+  .com-image-free .swiper-slide .image svg {
+    width: 100%;
+    border-radius: 12px;
+    height: 280px;
+  }
+
+  .com-image-free .swiper-slide .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 16px;
+    gap: 16px;
+    flex: 1;
+    justify-content: space-between;
+  }
+
+
+  .com-image-free .swiper-slide .info .user-info{
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .com-image-free .swiper-slide .info .desc{
+    font-weight: 700;
+    width: 100%;
+  }
+
+  .com-image-free .swiper-slide .info img,
+  .com-image-free .swiper-slide .info svg {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+  }
+</style>
+{% capture free_slider %}
+  {% for block in section.blocks %}
+    <div class="swiper-slide  {% if block.settings.video != blank  %} video{% endif %}" {{ block.shopify_attributes }} {% if block.settings.bg_color != blank %}style="background: {{ block.settings.bg_color }}"{% endif %}>
+      {% if section.settings.section_style != 'e_card' %}
+        <div class="image">
+          {% if block.settings.video != blank  %}
+            {{- block.settings.video | video_tag: autoplay: false, muted: true, loop: true -}}
+            {% else %}
+            {% if block.settings.m_image != blank and block.settings.image != blank %}
+              {% render 'media', media: block.settings.image , class : 'pc-only' %}
+              {% render 'media', media: block.settings.m_image , class : 'mob-only' %}
+            {% else %}
+              {% if block.settings.image %}
+                {% render 'media', media: block.settings.image %}
+              {% else %}
+                {{
+                'lifestyle-1'
+                | placeholder_svg_tag: 'placeholder'
+                | replace: '<svg', '<svg preserveAspectRatio="xMinYMin slice"'
+                }}
+              {% endif %}
+            {% endif %}
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.section_style == 'k_card' %}
+        <div class="video-mask">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <path d="M15 23.9999V11.8755L25.5 17.9377L36 23.9999L25.5 30.0621L15 36.1243V23.9999Z" fill="white" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          {% render 'media', media: block.settings.image  %}
+        </div>
+      {% endif %}
+    
+      {% if section.settings.section_style == 'link_card' and block.settings.url != blank %}
+        <a href="{{ block.settings.url }}" class="info">
+          {% if block.settings.description != blank %}
+            <div class="desc body-subtitle">
+              {{ block.settings.description }}
+            </div>
+          {% endif %}
+          <div class="user-info">
+            {% if block.settings.avatar != blank %}
+              <div class="avatar">
+                {{- block.settings.avatar | image_url: width: 100 | image_tag: loading: 'lazy' -}}
+              </div>
+            {% endif %}
+            <div class="name body-base">
+              {{ block.settings.title }}
+            </div>
+            {% if block.settings.sub_title != blank %} 
+              <div class="sub_title">
+                {{ block.settings.sub_title }}
+              </div>
+            {% endif %}
+          </div>
+          <div class="link_wrapper" >
+              <span>{{ block.settings.url_text }}</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+              <path d="M21 12.5H3" stroke="#8100F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 6.5L21 12.5L15 18.5" stroke="#8100F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            </div> 
+        </a>
+      {% else %}
+      <div class="info">
+        {% if block.settings.description != blank %}
+          <div>
+            {% if block.settings.sub_title != blank and section.settings.section_style == 'user_stories' %} 
+              <div class="sub_title">
+                {{ block.settings.sub_title }}
+              </div>
+            {% endif %}
+            <div class="desc body-subtitle">
+            {{ block.settings.description }}
+            </div>
+          </div>
+        {% endif %}
+        {% if section.settings.section_style == "evaluate" %}
+          <div class="evaluate_icon">
+            {% for i in (1..5) %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L14.2451 8.90983H21.5106L15.6327 13.1803L17.8779 20.0902L12 15.8197L6.12215 20.0902L8.36729 13.1803L2.48944 8.90983H9.75486L12 2Z" fill="#FBC138"/>
+            </svg>
+          {% endfor %}
+          </div>
+        {% endif %}
+        <div class="user-info">
+          {% if block.settings.avatar != blank %}
+            <div class="avatar">
+              {{- block.settings.avatar | image_url: width: 100 | image_tag: loading: 'lazy' -}}
+            </div>
+          {% endif %}
+          <div class="name body-base">
+            {{ block.settings.title }}
+          </div>
+          {% if block.settings.sub_title != blank and section.settings.section_style != 'user_stories' %} 
+            <div class="sub_title">
+              {{ block.settings.sub_title }}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+  {% if section.settings.section_style == 'f_card' %}
+    <div class="swiper-slide"></div>
+  {% endif %}
+{% endcapture %}
+
+<div class="com-image-free {{ section.settings.section_style }}" is="section-id">
+  <div
+    {% if section.settings.section_style != 'autoplay' %}
+      class="we-container"
+    {% endif %}
+  >
+    {% if section.settings.title != blank
+      or section.settings.subtitle != blank
+      or section.settings.section_style != 'autoplay'
+    %}
+      <div class="heading-wrapper">
+        {% if section.settings.title != blank or section.settings.subtitle != blank %}
+          <div class="heading-content">
+            <h2 class="{{  section.settings.heading_font_size }} {% if section.settings.animate__text %}we-animate__text{% endif %}">
+              {{ section.settings.title }}
+            </h2>
+            {% if section.settings.subtitle != blank %}
+              <div class="msg {{ section.settings.content_font_size }} {% if section.settings.animate__text %}we-animate__text{% endif %}">
+                {{ section.settings.subtitle }}
+              </div>
+            {% endif %}
+          </div>
+        {% endif %}
+
+        {% comment %} 功能卡片样式 {% endcomment %}
+        {% if section.settings.section_style == 'f_card' %}
+          <tabs-button style="--background:#ededed;--after-background: #181818">
+            <div class="list">
+              {% for block in section.blocks %}
+                <div class="item {% if forloop.first %}active{% endif %}">
+                  {{ block.settings.title }}
+                </div>
+              {% endfor %}
+            </div>
+          </tabs-button>
+        {% endif %}
+
+        {% if section.settings.section_style == 'manual'
+          or section.settings.section_style == 'p_card'
+          or section.settings.section_style == 'e_card'
+        %}
+          <div class="swiper_button">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="swiper free-swiper {% if section.settings.animate__text %}we-animate__text{% endif %}">
+      <div class="swiper-wrapper">
+        {{ free_slider }}
+        {% if section.settings.section_style == 'autoplay' or section.settings.section_style == 'evaluate' %}
+          {{ free_slider }}
+          {{ free_slider }}
+        {% endif %}
+      </div>
+      {% if section.settings.section_style == 'r_card'
+        or section.settings.section_style == 'k_card'
+        or section.settings.section_style == 'evaluate'
+        or section.settings.section_style == 'user_stories'
+        or section.settings.section_style == 'user_stories_center'
+        or section.settings.section_style == 'master_card'
+      %}
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      {% endif %}
+
+      {% if section.settings.section_style == 'k_card' or section.settings.section_style == 'user_stories_center' %}
+        <div class="swiper-pagination"></div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% if section.settings.css != blank %}
+  <style>
+    {{ section.settings.css }}
+  </style>
+{% endif %}
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    {% if section.settings.section_style == 'autoplay' %}
+      const swiperAutoplayFree = new Swiper('#shopify-section-{{ section.id }} .free-swiper', {
+        loop: true,
+        loopPreventsSlide: true,
+        observer: true,
+        observeParents: true,
+        followFinger: true,
+        slidesPerView: 'auto',
+        spaceBetween: 16,
+        speed: 5000,
+        autoplay: {
+          reverseDirection: false,
+          delay: 0,
+        },
+      });
+
+      const swiperWrapper = document.querySelector('#shopify-section-{{ section.id }} .free-swiper')
+      swiperWrapper.onmouseover = function(){
+        swiperAutoplayFree.autoplay.stop();
+      }
+      swiperWrapper.onmouseout = function(){
+        swiperAutoplayFree.autoplay.start();
+      }
+    {% elsif section.settings.section_style != 'expert_card' %}
+     window['{{section.id}}'] = new Swiper('#shopify-section-{{ section.id }} .free-swiper', {
+        slidesPerView: 'auto',
+        navigation: {
+          nextEl: '#shopify-section-{{ section.id }} .swiper-button-next',
+          prevEl: '#shopify-section-{{ section.id }} .swiper-button-prev'
+        },
+       pagination: {
+         el: "#shopify-section-{{ section.id }} .swiper-pagination",
+         clickable: true,
+       },
+        on:{
+          slideChange : function () {
+            {% if section.settings.section_style == 'f_card' %}
+              const tabsBtn = document.querySelector('#shopify-section-{{ section.id }} tabs-button');
+              if (tabsBtn && tabsBtn.activeIndex !== this.activeIndex) {
+                const items = tabsBtn.querySelectorAll('.item');
+                if (items[this.activeIndex]) items[this.activeIndex].click();
+              }
+            {% endif %}
+
+            {% if section.settings.section_style == 'k_card' %}
+              if (window.innerWidth < 768){
+                const swiperKCardSlide = document.querySelectorAll('#shopify-section-{{ section.id }} .swiper-slide');
+                swiperKCardSlide.forEach((item,index) =>{
+                  const video = item.querySelector('video')
+                   if (video){
+                     if (index === this.activeIndex){
+                       video.play()
+                     }else{
+                       video.pause()
+                       video.currentTime = 0.1
+                     }
+                   }
+                })
+              }
+            {% endif %}
+          }
+        },
+        spaceBetween: 16,
+       {% if section.settings.section_style != 'k_card' %}
+       // 移动端速度
+         breakpoints: {
+           200: {
+             speed: 300,
+              {% if section.settings.section_style == 'evaluate' %}
+                loop:true
+              {% endif %}
+           },
+           768: {
+             speed: 1000,
+             {% if section.settings.section_style == 'evaluate' %}
+              centeredSlides: true,
+              loop:true
+              {% endif %}
+           }
+         }
+      {% endif %}
+
+      });
+      {% if section.settings.section_style == 'f_card' %}
+        const tabsBtn = document.querySelector('#shopify-section-{{ section.id }} tabs-button');
+        if (tabsBtn) {
+          tabsBtn.addEventListener('tab:changed', (e) => {
+            window['{{section.id}}'].slideTo(e.detail.index);
+          });
+        }
+      {% endif %}
+    {% endif %}
+
+    {% if section.settings.section_style == 'k_card' %}
+      const swiperKCardSlide = document.querySelectorAll('#shopify-section-{{ section.id }} .swiper-slide');
+      swiperKCardSlide.forEach(item=> {
+        const video = item.querySelector('video')
+        if (video) {
+          if (window.innerWidth > 768){
+            item.addEventListener('mouseenter', () => {
+              if (video) {
+                video.play()
+              }
+            })
+            item.addEventListener('mouseleave', () => {
+              if (video) {
+                video.pause()
+                video.currentTime = 0.1
+              }
+            })
+          }else if (item.classList.contains('swiper-slide-active')){
+            if (video) {
+              video.play()
+            }
+          }
+        }
+      })
+      {% endif %}
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Image Free",
+  "class": "shopify-image-free",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "richtext",
+      "id": "subtitle",
+      "label": "Subtitle"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "select",
+      "options": [
+        {
+          "label": "Horizontal Autoplay",
+          "value": "autoplay"
+        },
+        {
+          "label": "Manual View",
+          "value": "manual"
+        },
+        {
+          "label": "Product Card",
+          "value": "p_card"
+        },
+        {
+          "label": "Function Card",
+          "value": "f_card"
+        },
+        {
+          "label": "Equity Card",
+          "value": "e_card"
+        },
+        {
+          "label": "Reds Card",
+          "value": "r_card"
+        },
+        {
+          "label": "Expert Card",
+          "value": "expert_card"
+        },
+        {
+          "label": "Kol Card",
+          "value": "k_card"
+        },
+        {
+          "label": "Evaluate",
+          "value": "evaluate"
+        },
+        {
+          "value": "link_card",
+          "label": "Link Card"
+        },
+        {
+          "value": "user_stories",
+          "label": "User Stories"
+        },
+        {
+          "value": "user_stories_center",
+          "label": "User Stories Center"
+        },
+        {
+          "value": "master_card",
+          "label": "Master Card"
+        }
+      ],
+      "default": "autoplay",
+      "id": "section_style",
+      "label": "Section Style"
+    },
+    {
+      "type": "color",
+      "id": "heading_t_color",
+      "label": "Heading Title Color",
+      "default": "#272727"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#fdfcff"
+    },
+    {
+      "type": "color",
+      "id": "block_bg_color",
+      "label": "Block Color",
+      "default": "#F2EDFF"
+    },
+    {
+      "type": "select",
+      "id": "heading_font_size",
+      "label": "Heading Font Size",
+      "options": [
+        {
+          "value": "text-l",
+          "label": "Display L"
+        },
+        {
+          "value": "text-m",
+          "label": "Display M"
+        },
+        {
+          "value": "text-s",
+          "label": "Display S"
+        },
+        {
+          "value": "header-l",
+          "label": "Heading L"
+        },
+        {
+          "value": "header-m",
+          "label": "Heading M"
+        },
+        {
+          "value": "header-s",
+          "label": "Heading S"
+        }
+      ],
+      "default": "header-m"
+    },
+    {
+      "type": "select",
+      "id": "content_font_size",
+      "label": "Desc Font Size",
+      "options": [
+        {
+          "value": "header-l",
+          "label": "Heading L"
+        },
+        {
+          "value": "header-m",
+          "label": "Heading M"
+        },
+        {
+          "value": "header-s",
+          "label": "Heading S"
+        },
+        {
+          "value": "title-l",
+          "label": "Title L"
+        },
+        {
+          "value": "title-m",
+          "label": "Title M"
+        },
+        {
+          "value": "title-s",
+          "label": "Title S"
+        },
+        {
+          "value": "body-lead",
+          "label": "Body Lead"
+        },
+        {
+          "value": "body-base",
+          "label": "Body Base"
+        },
+        {
+          "value": "body-subtitle",
+          "label": "Body Subtitle"
+        },
+        {
+          "value": "body-small",
+          "label": "Body Small"
+        }
+      ],
+      "default": "body-base"
+    },
+    {
+      "type": "select",
+      "id": "spacer",
+      "label": "Element top padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer0"
+    },
+    {
+      "type": "select",
+      "id": "spacer_bottom",
+      "label": "Element bottom padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer9"
+    },
+    {
+      "type": "checkbox",
+      "id": "animate__text",
+      "label": "Animate Text",
+      "default": false
+    },
+    {
+      "type": "liquid",
+      "id": "css",
+      "label": "css"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "background Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "m_image",
+          "label": "Mobile Image",
+          "info": "The default value is empty, and the setting weight will be higher than the module configuration"
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video",
+          "info": "After the video is configured, it will be displayed as a video by default"
+        },
+        {
+          "type": "image_picker",
+          "id": "avatar",
+          "label": "Avatar Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "sub_title",
+          "label": "Subtitle"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "Url",
+          "visible_if": "{{ section.settings.section_style == 'link_card' }}"
+        },
+        {
+          "type": "text",
+          "id": "url_text",
+          "label": "Url Text",
+          "visible_if": "{{ section.settings.section_style == 'link_card' }}",
+          "default": "Learn More"
+        },
+        {
+          "type": "header",
+          "content": "Style"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background Color",
+          "info": "The default value is empty, and the setting weight will be higher than the module configuration"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image Free",
+      "blocks": []
+    }
+  ]
+}
+{% endschema %}

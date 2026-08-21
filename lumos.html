@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js" defer></script>
+    <script src="./dist/index.js" defer></script>
+    <style>
+        .block_power {
+            display: flex;
+            gap: 8px;
+        }
+
+        .block_power .item {
+            padding: 4px 16px;
+            background: var(--bg-color);
+            border-radius: 50px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .block_power {
+                padding-bottom: var(--spacer12);
+            }
+
+        }
+
+        .specification {
+            padding: var(--spacer9) 16px;
+            --title-color: #43336C;
+            --subtitle-color: #827C95;
+            --heading-max-width: 625px;
+            --label-color: #111111;
+            --value-color: #727272;
+        }
+
+        .scroll-container {
+            padding: var(--spacer9) 0;
+            --title-color: #43336C;
+            --subtitle-color: #827C95;
+            --heading-max-width: 625px;
+            --content-color: #43336C
+        }
+
+        .media-switch {
+            padding: var(--spacer9) 16px;
+            --title-color: #43336C;
+            --subtitle-color: #827C95;
+            --heading-max-width: 1320px;
+            --content-color: #43336C
+        }
+
+        .animation-container {
+            /* padding: var(--spacer9) 0; */
+            --title-color: #43336C;
+            --subtitle-color: #827C95;
+            --heading-max-width: 1320px;
+            --content-color: #43336C
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+    <we-table class="specification" style="--pc-max-height: 300px;--mob-max-height:230px">
+        <div class="we-container">
+            <div class="specification__heading">
+                <h1 class="title header-l">Specification</h1>
+            </div>
+            <div class="specification__wrapper">
+                <div class="specification__item">
+                    <span class="specification__label title-s">Machine Size</span>
+                    <span class="specification__value">25.3" x 18.5" x 6.5"</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Machine Weight</span>
+                    <span class="specification__value">31.9 lbs / 14.5 kg</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Color Option</span>
+                    <span class="specification__value">White / Sapphire blue</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Laser Type</span>
+                    <span class="specification__value">Diode</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Laser Output</span>
+                    <span class="specification__value">10W</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Laser Output</span>
+                    <span class="specification__value">10W</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Laser Output</span>
+                    <span class="specification__value">10W</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Fine Engraving Level</span>
+                    <span class="specification__value"> Super fine engraving</span>
+                </div>
+                <div class="specification__item">
+                    <span class="specification__label title-s">Laser Output</span>
+                    <span class="specification__value">10W</span>
+                </div>
+            </div>
+            <div class="specification__fold">
+                <div class="flod__wrapepr">
+                    <span class="body-base">View More</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 9L12 15L6 9" stroke="#8100F5" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </we-table>
+
+    <we-animation-container class="animation-container linear-text" style="--bg:#ffffff;--wrapper-max-width: 874px;">
+        <div class="we-container">
+            <div class="animation__floating-text">
+                <video
+                    src="https://wecreat.com/cdn/shop/videos/c/vp/63d12d1a88344d1e8ab47359e2d40cda/63d12d1a88344d1e8ab47359e2d40cda.HD-1080p-7.2Mbps-43240411.mp4"
+                    autoplay loop muted></video>
+                <div class="floating-text__container">
+                    <div class="wrapper">
+                        <div class="content">
+                            <h3 class="text-s">World’s First 3W IR Laser, Enhanced by BeamFocus 2.0</h3>
+                            <p class="header-s desc">Lumos combines a high-speed Galvo system and upgraded BeamFocus 2.0
+                                to
+                                deliver sharper details, richer color, and deeper engraving. </p>
+                        </div>
+
+                    </div>
+                    <div class="blur-dark" mask></div>
+                </div>
+            </div>
+        </div>
+    </we-animation-container>
+
+    <we-scroll-container class="scroll-container">
+        <div class="we-container">
+            <div class="scroll-container__heading">
+                <h1 class="title header-l">More Speed. More Profit</h1>
+            </div>
+            <div class="scroll-container__wrapper">
+                <div class="swiper scroll-container__swiper benefit-value">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                            <div class="swiper-slide__info">
+                                <div class="item body-base">
+                                    <div class="label">Engraving Time Per Unit: </div>
+                                    <div class="value">30 Secs</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Unit per Day: </div>
+                                    <div class="value">120</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Retail Sale Price: </div>
+                                    <div class="value">$15</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Cost: </div>
+                                    <div class="value">$0.5</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Profit per Day:</div>
+                                    <div class="value">$10.5</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                            <div class="swiper-slide__info">
+                                <div class="item body-base">
+                                    <div class="label">Engraving Time Per Unit: </div>
+                                    <div class="value">30 Secs</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Unit per Day: </div>
+                                    <div class="value">120</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Retail Sale Price: </div>
+                                    <div class="value">$15</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Cost: </div>
+                                    <div class="value">$0.5</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Profit per Day:</div>
+                                    <div class="value">$10.5</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                            <div class="swiper-slide__info">
+                                <div class="item body-base">
+                                    <div class="label">Engraving Time Per Unit: </div>
+                                    <div class="value">30 Secs</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Unit per Day: </div>
+                                    <div class="value">120</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Retail Sale Price: </div>
+                                    <div class="value">$15</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Cost: </div>
+                                    <div class="value">$0.5</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Profit per Day:</div>
+                                    <div class="value">$10.5</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                            <div class="swiper-slide__info">
+                                <div class="item body-base">
+                                    <div class="label">Engraving Time Per Unit: </div>
+                                    <div class="value">30 Secs</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Unit per Day: </div>
+                                    <div class="value">120</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Retail Sale Price: </div>
+                                    <div class="value">$15</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Cost: </div>
+                                    <div class="value">$0.5</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Profit per Day:</div>
+                                    <div class="value">$10.5</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                            <div class="swiper-slide__info">
+                                <div class="item body-base">
+                                    <div class="label">Engraving Time Per Unit: </div>
+                                    <div class="value">30 Secs</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Unit per Day: </div>
+                                    <div class="value">120</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Retail Sale Price: </div>
+                                    <div class="value">$15</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Cost: </div>
+                                    <div class="value">$0.5</div>
+                                </div>
+                                <div class="item body-base">
+                                    <div class="label">Profit per Day:</div>
+                                    <div class="value">$10.5</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+        </div>
+    </we-scroll-container>
+
+
+    <we-scroll-container class="scroll-container" data-style-type="highlight-media" data-slides-per-view="auto"
+        style="--heading-max-width: 730px;">
+        <div class="we-container">
+            <div class="scroll-container__heading">
+                <div class="heading_wrapper">
+                    <h1 class="title header-l">MOPA-Style Color Marking</h1>
+                    <div class="subtitle title-m">Achieve stable, high-precision color engraving on metals—without
+                        needing a
+                        MOPA laser.</div>
+                </div>
+                <div class="swiper-button">
+                    <div class="swiper-button-prev">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M22.1719 12L3.17187 12" stroke="#392769" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M12 22L2 12L12 2" stroke="#392769" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="swiper-button-next">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M2 12H21" stroke="#392769" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M12.1719 2L22.1719 12L12.1719 22" stroke="#392769" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-container__wrapper">
+                <div class="swiper scroll-container__swiper highlight-media">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </we-scroll-container>
+
+    <we-scroll-container class="scroll-container" style="--heading-max-width: 730px;" data-slides-per-view="1"
+        switch-button-type="graphics">
+        <div class="we-container">
+            <div class="scroll-container__heading">
+                <h1 class="title header-l">3× Faster Than 2W IR</h1>
+                <div class="subtitle title-m">4000mm/s Engraving</div>
+            </div>
+            <div class="scroll-container__tabs-button">
+                <tabs-button>
+                    <div class="list ">
+                        <div class="item body-lead active">Shoot in Engrave</div>
+                        <div class="item body-lead">Quick & Easy Focus</div>
+                        <div class="item body-lead">Smart Outline Preview</div>
+                        <div class="item body-lead">Multi-Device Multi-Tasking</div>
+                    </div>
+                </tabs-button>
+            </div>
+            <div class="scroll-container__wrapper">
+                <div class="swiper scroll-container__swiper graphics">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide swiper-no-swiping">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide swiper-no-swiping">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide swiper-no-swiping">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide swiper-no-swiping">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                        <div class="swiper-slide swiper-no-swiping">
+                            <div class="swiper-slide__image">
+                                <img src="https://wecreat.com/cdn/shop/files/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png?v=1740550986&width=800"
+                                    alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </we-scroll-container>
+
+
+
+
+    <we-media-switch class="media-switch" switch-button-type="tabs">
+        <div class="we-container">
+            <div class="media-switch__heading">
+                <h1 class="title header-l">Beginner-Friendly, Pro-Ready</h1>
+            </div>
+            <div class="media-switch__wrapper">
+                <div class="media-switch__graphics-button">
+                    <div class="list">
+                        <div class="item body-small active">
+                            <img src="https://wecreat.com/cdn/shop/files/beige-wooden-textured-flooring-background.png?v=1732851319&width=80"
+                                alt="">
+                            <span>wood</span>
+                        </div>
+                        <div class="item body-small">
+                            <img src="https://wecreat.com/cdn/shop/files/1_44ce740e-faae-4b01-85d0-29113d1078ea.png?v=1732850615&width=80"
+                                alt="">
+                            <span>Acrylic</span>
+                        </div>
+                        <div class="item body-small">
+                            <img src="https://wecreat.com/cdn/shop/files/2009.png?v=1732850615&width=80" alt="">
+                            <span>Stainless</span>
+                        </div>
+                        <div class="item body-small">
+                            <img src="https://wecreat.com/cdn/shop/files/natural-slate-flooring-textured-background.png?v=1732850615&width=80"
+                                alt="">
+                            <span>Rock</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper media-switch__swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="https://wecreat.com/cdn/shop/files/Wood_5f2de3dc-af64-4733-9627-8f7ef16ab7ae.png?v=1742261614&width=2400"
+                                alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://wecreat.com/cdn/shop/files/Leather_249dcf98-0f84-4397-8f02-cdbaef8460de.png?v=1742261614&width=2400"
+                                alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://wecreat.com/cdn/shop/files/Stone.png?v=1742261614&width=2400" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://wecreat.com/cdn/shop/files/Acrylic_4f677127-2d40-47fa-9b93-a92d93ed21ce.png?v=1742261613&width=2400"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="media-switch__tabs-button">
+                    <tabs-button>
+                        <div class="list">
+                            <div class="item body-lead active">Shoot in Engrave</div>
+                            <div class="item body-lead">Quick & Easy Focus</div>
+                            <div class="item body-lead">Smart Outline Preview</div>
+                            <div class="item body-lead">Multi-Device Multi-Tasking</div>
+                        </div>
+                    </tabs-button>
+                </div>
+            </div>
+        </div>
+    </we-media-switch>
+
+    <we-contrast data-animate-type="contrast" class="contrast">
+        <div class="we-container">
+            <div class="contrast__heading">
+                <h1 class="title header-l">2x Deeper Engraving Than 2W IR</h1>
+                <p class="title-m subtitle">Achieve engraving depth comparable to a 6W IR—permanently etch into metals
+                    and jewelry with industrial-grade precision, anywhere you go.</p>
+            </div>
+            <div class="contrast__wrapper" style="--percent:0%;">
+                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6239.png?v=1750140233"
+                    class="image before pc-only">
+                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6241.png?v=1750140986"
+                    class="image before mob-only">
+                <div class="image-overlay">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6238.png?v=1750140233"
+                        class="image after pc-only">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6240.png?v=1750140986"
+                        class="image after mob-only">
+                </div>
+                <div class="slider-handle"></div>
+            </div>
+        </div>
+    </we-contrast>
+
+
+    <we-animation-container class="animation-container"
+        style="--bg:#d6d5ef;--wrapper-max-width:720px;--subtitle-color:#000000">
+        <div class="we-container">
+            <div class="animation__floating-text">
+                <img src="./sc.png" alt="">
+                <div class="floating-text__container">
+                    <div class="wrapper">
+                        <div class="content">
+                            <h3 class="text-s">World’s First Extension + Rotary Combo</h3>
+                            <p class="header-s desc">Engrave up to 34" cylindrical items—like bats, dowels, or
+                                rods—anywhere,
+                                with
+                                ease.</p>
+                        </div>
+
+                    </div>
+                    <div class="blur-box" mask></div>
+
+                </div>
+            </div>
+        </div>
+    </we-animation-container>
+
+    <div style="height: 100vh;"></div>
+
+
+
+    <div style="height: 100vh;"></div>
+    <script defer>
+        window.addEventListener('DOMContentLoaded', function () {
+            gsap.registerPlugin(ScrollTrigger);
+        })
+    </script>
+
+    <script>
+        window.customElements.get("we-contrast") || window.customElements.define(
+            "we-contrast",
+            class extends HTMLElement {
+                constructor() {
+                    super(); 
+                }
+                connectedCallback() {
+                    document.addEventListener("DOMContentLoaded", () => {
+                        this.wrapper = this.querySelector(".contrast__wrapper");
+                        this.overlay = this.querySelector(".image-overlay");
+                        this.handle = this.querySelector(".slider-handle");
+                        ScrollTrigger.create({
+                            trigger: this,
+                            start: "top top",
+                            end: "+=" + window.innerHeight,
+                            onUpdate: (self) => {
+                                const percent = self.progress.toFixed(2);
+                                this.wrapper.style.setProperty("--percent", `${percent * 100}%`);
+                            }
+                        });
+                    });
+                }
+
+                
+            }
+        );
+    </script>
+
+
+    <script>
+
+
+
+        /**
+         * 
+         * window.customElements.get("we-contrast") || window.customElements.define(
+                "we-contrast",
+                class extends HTMLElement {
+                    isDragging = false;
+                    boundMouseMove;
+                    boundMouseUp;
+                    boundTouchMove;
+                    boundTouchEnd;
+    
+                    constructor() {
+                        super();
+                        this.boundMouseMove = this.onMouseMove.bind(this);
+                        this.boundMouseUp = this.onMouseUp.bind(this);
+                        this.boundTouchMove = this.onTouchMove.bind(this);
+                        this.boundTouchEnd = this.onTouchEnd.bind(this);
+                    }
+    
+                    connectedCallback() {
+                        this.wrapper = this.querySelector(".contrast__wrapper");
+                        this.overlay = this.querySelector(".image-overlay");
+                        this.handle = this.querySelector(".slider-handle");
+                        if (!this.wrapper || !this.overlay || !this.handle) {
+                            console.warn("<we-contrast> missing required elements");
+                            return;
+                        }
+                        this.handle.addEventListener("mousedown", this.onMouseDown.bind(this));
+                        this.handle.addEventListener("touchstart", this.onTouchStart.bind(this), { passive: false });
+                    }
+    
+                    disconnectedCallback() {
+                        window.removeEventListener("mousemove", this.boundMouseMove);
+                        window.removeEventListener("mouseup", this.boundMouseUp);
+                        window.removeEventListener("touchmove", this.boundTouchMove);
+                        window.removeEventListener("touchend", this.boundTouchEnd);
+                    }
+    
+                    // Mouse Events
+                    onMouseDown(e) {
+                        e.preventDefault();
+                        this.isDragging = true;
+                        window.addEventListener("mousemove", this.boundMouseMove);
+                        window.addEventListener("mouseup", this.boundMouseUp);
+                    }
+    
+                    onMouseMove(e) {
+                        if (!this.isDragging) return;
+                        this.updateSlider(e.clientX);
+                    }
+    
+                    onMouseUp() {
+                        this.isDragging = false;
+                        window.removeEventListener("mousemove", this.boundMouseMove);
+                        window.removeEventListener("mouseup", this.boundMouseUp);
+                    }
+    
+    
+                    onTouchStart(e) {
+                        if (!this.handle.contains(e.target)) return;
+                        e.preventDefault();
+                        this.isDragging = true;
+                        window.addEventListener("touchmove", this.boundTouchMove, { passive: false });
+                        window.addEventListener("touchend", this.boundTouchEnd);
+                        window.addEventListener("touchcancel", this.boundTouchCancel);
+                    }
+    
+                    onTouchMove(e) {
+                        if (!this.isDragging || !e.touches.length) return;
+                        this.updateSlider(e.touches[0].clientX);
+                    }
+    
+                    onTouchEnd() {
+                        this.isDragging = false;
+                        window.removeEventListener("touchmove", this.boundTouchMove);
+                        window.removeEventListener("touchend", this.boundTouchEnd);
+                    }
+    
+                    // Shared logic
+                    updateSlider(clientX) {
+                        const rect = this.wrapper.getBoundingClientRect();
+                        const x = clientX - rect.left;
+                        const min = rect.width * 0.05;
+                        const max = rect.width * 0.95;
+                        const clampedX = Math.max(min, Math.min(max, x));
+                        const percent = clampedX / rect.width;
+                        this.overlay.style.width = `${percent * 100}%`;
+                        this.handle.style.left = `${percent * 100}%`;
+                    }
+                }
+            );
+         * */
+
+        window.customElements.get("we-table") || window.customElements.define(
+            "we-table",
+            class extends HTMLElement {
+                constructor() {
+                    super();
+                    this.isFolded = true;
+                    this.boundToggle = this.toggle.bind(this);
+                }
+                connectedCallback() {
+                    this.wrapper = this.querySelector(".specification__wrapper");
+                    if (!this.wrapper) {
+                        console.warn("<we-table> missing required elements");
+                        return;
+                    }
+                    this.foldButton = this.querySelector(".specification__fold .flod__wrapepr");
+                    if (this.foldButton) {
+                        this.foldButton.addEventListener("click", this.boundToggle);
+                    }
+                }
+                toggle() {
+                    this.isFolded = !this.isFolded;
+                    this.style.setProperty("--wrapper-height", this.wrapper.scrollHeight + "px");
+                    this.classList.toggle("is-folded", !this.isFolded);
+                    this.foldButton.querySelector("span").textContent = !this.isFolded ? "View Less" : "View More";
+                }
+            }
+        );
+
+        window.customElements.get("we-scroll-container") || window.customElements.define(
+            "we-scroll-container",
+            class extends HTMLElement {
+                constructor() {
+                    super();
+                    this._tabsButtonChanged = this._tabsButtonChanged.bind(this);
+                    this.loop = this.getAttribute("data-loop") === "true" || false;
+                    this.centeredSlides = this.getAttribute("data-centered-slides") === "true" || false;
+                    this.switchButtonType = this.getAttribute("switch-button-type") || null;
+                    this.speed = parseInt(this.getAttribute("data-speed")) || 1000;
+                    this.spaceBetween = parseInt(this.getAttribute("data-space-between")) || 16;
+                    this.slidesPerView = parseInt(this.getAttribute("data-slides-per-view")) || 'auto';
+                }
+                connectedCallback() {
+                    const _this = this;
+                    this.swiperElement = this.querySelector(".scroll-container__swiper");
+                    this.prev = this.querySelector(".swiper-button-prev");
+                    this.next = this.querySelector(".swiper-button-next");
+                    if (!this.swiperElement) {
+                        console.warn("<we-scroll-container> missing required elements");
+                        return;
+                    }
+                    this.swiper = new Swiper(this.swiperElement, {
+                        slidesPerView: this.slidesPerView,
+                        spaceBetween: this.spaceBetween,
+                        centeredSlides: this.centeredSlides,
+                        loop: this.loop,
+                        speed: this.speed,
+                        navigation: (this.prev && this.next) ? {
+                            nextEl: this.next,
+                            prevEl: this.prev
+                        } : false,
+                        effect: this.switchButtonType == "graphics" ? 'fade' : 'slide'
+                    });
+
+                    if (this.switchButtonType === "graphics") {
+                        this._tabsButtonChanged();
+                    }
+                }
+
+                _tabsButtonChanged() {
+                    this.tabsButton = this.querySelector("tabs-button");
+                    if (!this.tabsButton) return;
+                    this.tabsButton.addEventListener("tab:changed", (e) => {
+                        const activeIndex = e.detail.index;
+                        this.swiper.slideTo(activeIndex);
+                    });
+                }
+            }
+        );
+
+        window.customElements.get("we-media-switch") || window.customElements.define(
+            "we-media-switch",
+            class extends HTMLElement {
+                constructor() {
+                    super();
+                    this._tabsButtonChanged = this._tabsButtonChanged.bind(this);
+                    this.switchButtonType = this.getAttribute("switch-button-type") || "tabs";
+                }
+                connectedCallback() {
+                    this.swiperElement = this.querySelector(".media-switch__swiper");
+                    if (!this.swiperElement) {
+                        console.warn("<we-media-switch> missing required elements");
+                        return;
+                    }
+                    this.swiper = new Swiper(this.swiperElement, {
+                        slidesPerView: 1,
+                        spaceBetween: 16,
+                        effect: 'fade'
+                    });
+
+                    if (this.switchButtonType === "tabs") {
+                        this._tabsButtonChanged();
+                    } else if (this.switchButtonType === "graphics") {
+                        this._graphicsButtonChanged();
+                    } else {
+                        console.warn("Unsupported switch-button-type: " + this.switchButtonType);
+                    }
+
+                }
+
+                /**
+                 * tabs-button element is used to control the active tab in the swiper.
+                 * */
+                _tabsButtonChanged() {
+                    this.tabsButton = this.querySelector("tabs-button");
+                    if (!this.tabsButton) return;
+                    this.tabsButton.addEventListener("tab:changed", (e) => {
+                        const activeIndex = e.detail.index;
+                        this.swiper.slideTo(activeIndex);
+                    });
+                }
+
+                /**
+                 * graphics-button element is used to control the active slide in the swiper.
+                 * */
+                _graphicsButtonChanged() {
+                    this.graphicsButton = this.querySelector(".media-switch__graphics-button");
+                    if (!this.graphicsButton) return;
+                    this.graphicsButton.addEventListener("click", (e) => {
+                        const target = e.target.closest(".item");
+                        if (!target) return;
+                        const index = Array.from(this.graphicsButton.querySelectorAll(".item")).indexOf(target);
+                        this.graphicsButton.querySelectorAll(".item").forEach((item, i) => {
+                            item.classList.toggle("active", i === index);
+                        });
+                        this.swiper.slideTo(index);
+                    });
+                }
+            }
+        );
+
+        window.customElements.get("we-animation-container") ||
+            window.customElements.define(
+                "we-animation-container",
+                class extends HTMLElement {
+                    constructor() {
+                        super();
+                        this._floatingTextAnimation = this._floatingTextAnimation.bind(this);
+                        this._observeScrollHeightChange = this._observeScrollHeightChange.bind(this);
+                        this._contrastAnimation = this._contrastAnimation.bind(this);
+                        this.animateStype = this.getAttribute("data-animate-type") || "floating-text";
+
+
+                        
+                    }
+
+                    connectedCallback() {
+                        console.log(this.getAttribute("data-animate-type"),"=========");
+
+                        window.addEventListener("DOMContentLoaded", () => {
+                            if (this.animateStype == "floating-text") {
+                                this._floatingTextAnimation();
+                            }  
+                            if (this.animateStype == "contrast") {
+                                this._contrastAnimation();
+                            }
+                            this._observeScrollHeightChange();
+                        });
+                    }
+
+                    _contrastAnimation() {
+                        this.wrapper = this.querySelector(".contrast__wrapper");
+                        this.overlay = this.querySelector(".image-overlay");
+                        this.handle = this.querySelector(".slider-handle");
+
+                        if (!this.wrapper || !this.overlay || !this.handle) {
+                            console.warn("<we-animation-container> missing required elements");
+                            return;
+                        }
+
+                        ScrollTrigger.create({
+                            trigger: this,
+                            start: "top top",
+                            pin: true,
+                            end: "+=" + window.innerHeight,
+                            scrub: true,
+                            onUpdate: (self) => {
+                                const percent = self.progress.toFixed(2);
+                                this.wrapper.style.setProperty("--percent", `${percent * 100}%`);
+                            }
+                        });
+                    }
+
+                    _floatingTextAnimation() {
+                        const elContainer = this.querySelector(".we-container");
+                        const floatingWrapper = this.querySelector(
+                            ".animation__floating-text .wrapper"
+                        );
+                        const blurBox = this.querySelector(
+                            ".animation__floating-text div[mask]"
+                        );
+
+                        if (!floatingWrapper || !blurBox) {
+                            console.warn("<we-animation-container> missing required elements");
+                            return;
+                        }
+
+                        ScrollTrigger.create({
+                            trigger: this,
+                            start: "top bottom",
+                            end: "+=" + window.innerHeight,
+                            scrub: true,
+                            animation: gsap.timeline().fromTo(elContainer, {
+                                scale: 0.3,
+                            }, {
+                                scale: 1
+                            })
+                        });
+
+                        ScrollTrigger.create({
+                            trigger: this,
+                            start: "top top",
+                            pin: true,
+                            end: "+=" + window.innerHeight,
+                            scrub: true,
+                            animation: gsap
+                                .timeline()
+                                .fromTo(blurBox, { y: 0, opacity: 0 }, { y: 0, opacity: 1 })
+                                .fromTo(floatingWrapper, { y: 100, opacity: 0 }, { y: 0, opacity: 1 }),
+                        });
+                    }
+
+                    /**
+                     * Observes changes in the document's scrollHeight and refreshes ScrollTrigger
+                     * when a change is detected. This is useful for dynamic content that may change
+                     * */
+                    _observeScrollHeightChange() {
+                        let lastScrollHeight = document.documentElement.scrollHeight;
+                        const onScroll = () => {
+                            const currentScrollHeight = document.documentElement.scrollHeight;
+                            if (currentScrollHeight !== lastScrollHeight) {
+                                lastScrollHeight = currentScrollHeight;
+                                console.log("[ScrollTrigger] scroll event detected scrollHeight change → refresh");
+                                ScrollTrigger.refresh();
+                            }
+                        };
+                        window.addEventListener("scroll", onScroll, { passive: true });
+                    }
+
+                }
+            );
+
+
+    </script>
+</body>
+
+</html>

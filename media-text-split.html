@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+    <link rel="stylesheet" href="./dist/styles.min.css" />
+</head>
+
+<body>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            window.customElements.get('section-heading') || window.customElements.define('section-heading', class extends HTMLElement {
+                constructor() {
+                    super();
+                }
+                connectedCallback() {
+
+                }
+            });
+        });
+    </script>
+
+
+    <style>
+        media-text-split {
+            display: block;
+            padding: var(--spacer9) 16px;
+
+        }
+
+    </style>
+
+    <media-text-split>
+        <div class="we-container">
+            <section-heading center>
+                <div class="title header-l">
+                    HD Topview Camera.Preview. Position. Start
+                </div>
+            </section-heading>
+
+            <div class="mts-body reverse" >
+                <div class="mts-list-mb">
+                    <div class="mts-content-scroll">
+                        <div class="mts-content-tab">
+                            <div class="mts-heading active">What You See Is What You Engrave</div>
+                            <div class="mts-heading ">Extract Image What You See Is What Yo</div>
+                        </div>
+                    </div>
+
+                    <div class="mts-content-list">
+                        <div class="mts-desc active">With Live Camera Preview, just drag and drop your design exactly
+                            where you
+                            want it—no guesswork, just perfect placement.</div>
+                        <p class="mts-desc">12With Live Camera Preview, just drag and drop your design exactly where you
+                            want it—no guesswork, just perfect placement.</p>
+                    </div>
+                </div>
+
+                <div class="mts-media">
+                    <div class="mts-media-wrapper active">
+                        <video
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/06e5276101d84ea79ec4eeea5b963b57/06e5276101d84ea79ec4eeea5b963b57.HD-1080p-7.2Mbps-77106829.mp4?v=0"></video>
+                    </div>
+                    <div class="mts-media-wrapper">
+                        <video
+                            src="https://wecreat.com/cdn/shop/videos/c/vp/06e5276101d84ea79ec4eeea5b963b57/06e5276101d84ea79ec4eeea5b963b57.HD-1080p-7.2Mbps-77106829.mp4?v=0"></video>
+                    </div>
+                </div>
+
+                <div class="mts-list">
+                    <div class="mts-content active">
+                        <div class="mts-heading ">What You See Is What You Engrave</div>
+                        <p class="mts-desc">With Live Camera Preview, just drag and drop your design exactly where you
+                            want it—no guesswork, just perfect placement.</p>
+                    </div>
+                    <div class="mts-content">
+                        <div class="mts-heading ">Extract Image</div>
+                        <p class="mts-desc">With Live Camera Preview, just drag and drop your design exactly where you
+                            want it—no guesswork, just perfect placement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </media-text-split>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            window.customElements.get('media-text-split') || window.customElements.define('media-text-split', class extends HTMLElement {
+                constructor() {
+                    super();
+                }
+
+                connectedCallback() {
+                    this._index = 0;
+                    this._bindDesktop();
+                    this._bindMobile();
+                }
+
+                // 统一切换到第 index 项
+                _switchTo(index) {
+                    if (index === this._index) return;
+                    this._index = index;
+
+                    // 媒体区域
+                    this.querySelectorAll('.mts-media-wrapper').forEach((el, i) => {
+                        const video = el.querySelector('video');
+                        if (i === index) {
+                            el.classList.add('active');
+                            if (video) { video.currentTime = 0; video.play(); }
+                        } else {
+                            el.classList.remove('active');
+                            if (video) video.pause();
+                        }
+                    });
+
+                    // 桌面列表
+                    this.querySelectorAll('.mts-list .mts-content').forEach((el, i) => {
+                        el.classList.toggle('active', i === index);
+                    });
+
+                    // 移动端 tab
+                    const tabs = this.querySelectorAll('.mts-content-tab .mts-heading');
+                    tabs.forEach((el, i) => el.classList.toggle('active', i === index));
+                    this._centerTab(tabs[index]);
+
+                    // 移动端描述
+                    this.querySelectorAll('.mts-content-list .mts-desc').forEach((el, i) => {
+                        el.classList.toggle('active', i === index);
+                    });
+                }
+
+                // 移动端 tab 自动居中
+                _centerTab(tab) {
+                    if (!tab) return;
+                    const scroll = this.querySelector('.mts-content-scroll');
+                    if (!scroll) return;
+                    const tabCenter = tab.offsetLeft + tab.offsetWidth / 2;
+                    scroll.scrollTo({ left: tabCenter - scroll.offsetWidth / 2, behavior: 'smooth' });
+                }
+
+                _bindDesktop() {
+                    this.querySelectorAll('.mts-list .mts-content').forEach((el, i) => {
+                        el.addEventListener('click', () => this._switchTo(i));
+                    });
+                }
+
+                _bindMobile() {
+                    this.querySelectorAll('.mts-content-tab .mts-heading').forEach((el, i) => {
+                        el.addEventListener('click', () => this._switchTo(i));
+                    });
+                }
+            })
+        });
+    </script>
+</body>
+
+</html>

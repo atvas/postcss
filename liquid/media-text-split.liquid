@@ -1,0 +1,454 @@
+<style>
+  media-text-split {
+    display: block;
+  }
+
+  media-text-split .mts-body {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    media-text-split .mts-body {
+      flex-direction: row;
+      gap: 40px;
+    }
+
+    media-text-split .mts-body.reverse {
+      flex-direction: row-reverse;
+    }
+  }
+
+  media-text-split .mts-media {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+
+  @media (min-width: 768px) {
+    media-text-split .mts-media {
+      max-width: 59.1%;
+    }
+  }
+
+  media-text-split .mts-media .mts-media-wrapper {
+    display: none;
+    width: 100%;
+  }
+
+  media-text-split .mts-media .mts-media-wrapper.active {
+    display: block;
+  }
+
+  media-text-split .mts-media img,
+  media-text-split .mts-media video {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  media-text-split .mts-list-mb {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    media-text-split .mts-list-mb {
+      display: none;
+    }
+  }
+
+  media-text-split .mts-list-mb .mts-content-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border-bottom: 1px solid #999;
+  }
+
+  media-text-split .mts-list-mb .mts-content-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  media-text-split .mts-list-mb .mts-content-tab {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    gap: 16px;
+  }
+
+  media-text-split .mts-list-mb .mts-content-tab .mts-heading {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+    white-space: nowrap;
+  }
+
+  media-text-split .mts-list-mb .mts-content-tab .mts-heading.active {
+    position: relative;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  media-text-split .mts-list-mb .mts-content-tab .mts-heading.active::after {
+    position: absolute;
+    bottom: -1px;
+    left: 0px;
+    height: 2px;
+    width: 100%;
+    --tw-bg-opacity: 1;
+    background-color: rgba(24, 24, 24, 1);
+    background-color: rgba(24, 24, 24, var(--tw-bg-opacity, 1));
+    --tw-content: '';
+    content: '';
+    content: var(--tw-content);
+  }
+
+  media-text-split .mts-list-mb .mts-desc {
+    display: none;
+    font-size: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  media-text-split .mts-list-mb .mts-desc.active {
+    display: block;
+  }
+
+  media-text-split .mts-list {
+    display: none;
+    flex: 1 1 0%;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  @media (min-width: 768px) {
+    media-text-split .mts-list {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+
+  media-text-split .mts-list {
+    border-left: 1px solid #999;
+    border-left: 1px solid var(--mts-left, #999);
+  }
+
+  media-text-split .mts-list .mts-content {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex: 1 1 0%;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 15px;
+  }
+
+  media-text-split .mts-list .mts-content .mts-heading {
+    cursor: pointer;
+    font-size: calc(var(--font-title-l) + 4px);
+    font-weight: 400;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  media-text-split .mts-list .mts-content .mts-desc {
+    display: none;
+    font-size: 18px;
+    color: #666;
+    color: var(--desc-color, #666);
+  }
+
+  media-text-split .mts-list .mts-content.active {
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+  media-text-split .mts-list .mts-content.active::after {
+    position: absolute;
+    left: -1px;
+    top: 0px;
+    height: 100%;
+    width: 3px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(24, 24, 24, 1);
+    background-color: rgba(24, 24, 24, var(--tw-bg-opacity, 1));
+    --tw-content: '';
+    content: '';
+    content: var(--tw-content);
+  }
+
+  media-text-split .mts-list .mts-content.active .mts-heading {
+    cursor: auto;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  media-text-split .mts-list .mts-content.active .mts-desc {
+    display: block;
+  }
+</style>
+
+<style>
+  media-text-split {
+    display: block;
+    padding: var(--spacer9) 16px;
+    --mts-left: {{ section.settings.border_color }};
+    --desc-color: {{ section.settings.desc_color }};
+  }
+</style>
+
+<media-text-split>
+  <div class="we-container">
+    {%- if section.settings.title != blank -%}
+      <section-heading center>
+        <div class="title header-l">{{ section.settings.title }}</div>
+      </section-heading>
+    {%- endif -%}
+
+    <div class="mts-body{% if section.settings.reverse %} reverse{% endif %}">
+
+      {%- comment -%} 移动端 tab + 描述 {%- endcomment -%}
+      <div class="mts-list-mb">
+        <div class="mts-content-scroll">
+          <div class="mts-content-tab">
+            {%- for block in section.blocks -%}
+              <div class="mts-heading{% if forloop.first %} active{% endif %}" {{ block.shopify_attributes }}>
+                {{- block.settings.heading -}}
+              </div>
+            {%- endfor -%}
+          </div>
+        </div>
+
+        <div class="mts-content-list">
+          {%- for block in section.blocks -%}
+            <div class="mts-desc{% if forloop.first %} active{% endif %}">
+              {{- block.settings.desc -}}
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+
+      {%- comment -%} 媒体区域 {%- endcomment -%}
+      <div class="mts-media">
+        {%- for block in section.blocks -%}
+          <div class="mts-media-wrapper{% if forloop.first %} active{% endif %}">
+            {%- if block.settings.video_url != blank -%}
+              <video src="{{ block.settings.video_url }}" autoplay muted loop playsinline></video>
+            {%- elsif block.settings.image != blank -%}
+              <img
+                src="{{ block.settings.image | image_url: width: 1200 }}"
+                alt="{{ block.settings.image.alt | escape }}"
+                width="{{ block.settings.image.width }}"
+                height="{{ block.settings.image.height }}"
+                loading="lazy"
+              >
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
+
+      {%- comment -%} 桌面侧边列表 {%- endcomment -%}
+      <div class="mts-list">
+        {%- for block in section.blocks -%}
+          <div class="mts-content{% if forloop.first %} active{% endif %}" {{ block.shopify_attributes }}>
+            <div class="mts-heading">{{ block.settings.heading }}</div>
+            <p class="mts-desc">{{ block.settings.desc }}</p>
+          </div>
+        {%- endfor -%}
+      </div>
+
+    </div>
+  </div>
+</media-text-split>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    window.customElements.get('media-text-split') ||
+      window.customElements.define(
+        'media-text-split',
+        class extends HTMLElement {
+          constructor() {
+            super();
+          }
+
+          connectedCallback() {
+            this._index = 0;
+            this._bindDesktop();
+            this._bindMobile();
+          }
+
+          // 统一切换到第 index 项
+          _switchTo(index) {
+            if (index === this._index) return;
+            this._index = index;
+
+            // 媒体区域
+            this.querySelectorAll('.mts-media-wrapper').forEach((el, i) => {
+              const video = el.querySelector('video');
+              if (i === index) {
+                el.classList.add('active');
+                if (video) {
+                  video.currentTime = 0;
+                  video.play();
+                }
+              } else {
+                el.classList.remove('active');
+                if (video) video.pause();
+              }
+            });
+
+            // 桌面列表
+            this.querySelectorAll('.mts-list .mts-content').forEach((el, i) => {
+              el.classList.toggle('active', i === index);
+            });
+
+            // 移动端 tab
+            const tabs = this.querySelectorAll('.mts-content-tab .mts-heading');
+            tabs.forEach((el, i) => el.classList.toggle('active', i === index));
+            this._centerTab(tabs[index]);
+
+            // 移动端描述
+            this.querySelectorAll('.mts-content-list .mts-desc').forEach((el, i) => {
+              el.classList.toggle('active', i === index);
+            });
+          }
+
+          // 移动端 tab 自动居中
+          _centerTab(tab) {
+            if (!tab) return;
+            const scroll = this.querySelector('.mts-content-scroll');
+            if (!scroll) return;
+            const tabCenter = tab.offsetLeft + tab.offsetWidth / 2;
+            scroll.scrollTo({ left: tabCenter - scroll.offsetWidth / 2, behavior: 'smooth' });
+          }
+
+          _bindDesktop() {
+            this.querySelectorAll('.mts-list .mts-content').forEach((el, i) => {
+              el.addEventListener('click', () => this._switchTo(i));
+            });
+          }
+
+          _bindMobile() {
+            this.querySelectorAll('.mts-content-tab .mts-heading').forEach((el, i) => {
+              el.addEventListener('click', () => this._switchTo(i));
+            });
+          }
+        }
+      );
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Media Text Split",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "HD Topview Camera. Preview. Position. Start"
+    },
+    {
+      "type": "checkbox",
+      "id": "reverse",
+      "label": "Reverse layout (text left, media right)",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Left border color",
+      "default": "#999999"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Description text color",
+      "default": "#666666"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "What You See Is What You Engrave"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description",
+          "default": "With Live Camera Preview, just drag and drop your design exactly where you want it—no guesswork, just perfect placement."
+        },
+        {
+          "type": "header",
+          "content": "Media"
+        },
+        {
+          "type": "text",
+          "id": "video_url",
+          "label": "Video URL",
+          "info": "Direct video file URL (mp4). Takes priority over image."
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "info": "Used when no video URL is set."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Media Text Split",
+      "blocks": [
+        {
+          "type": "item",
+          "settings": {
+            "heading": "What You See Is What You Engrave",
+            "desc": "With Live Camera Preview, just drag and drop your design exactly where you want it—no guesswork, just perfect placement."
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "heading": "Extract Image",
+            "desc": "With Live Camera Preview, just drag and drop your design exactly where you want it—no guesswork, just perfect placement."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Component</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+    <we-comparison class="we-comparison">
+    </we-comparison>
+
+    <script src="./dist/index.js"></script>
+
+    <script>
+        class WeComparison extends HTMLElement {
+            constructor() {
+                super();
+                this.data = null;
+                this.selectedKeys = ['Vision Pro', 'Vision', 'Vista']; // 默认值
+            }
+
+            async connectedCallback() {
+                await this.fetchData();
+                this.render();
+                this.setupEventListeners();
+            }
+
+            async fetchData() {
+                try {
+                    const response = await fetch('./comparison.json');
+                    this.data = await response.json();
+                } catch (error) {
+                    console.error('Error fetching data:', error);
+                }
+            }
+
+            filterComparisonData() {
+                if (!this.data) return [];
+                return this.selectedKeys
+                    .map(name => this.data.COMPARISON.find(item => item.name === name))
+                    .filter(Boolean);
+            }
+
+            setupEventListeners() {
+                const tabsButton = this.querySelector('tabs-button');
+                if (tabsButton) {
+                    tabsButton.addEventListener('tab:changed', ({ detail }) => {
+                        const tabsItems = this.querySelectorAll('.section__materials-tabs .section__item');
+                        tabsItems.forEach((item, index) => {
+                            item.classList.toggle('active', index === detail.index);
+                        });
+                    });
+                }
+            }
+
+            render() {
+                const comparisonData = this.filterComparisonData();
+                if (!comparisonData.length || !this.data) {
+                    this.innerHTML = '<p>Loading or no data available...</p>';
+                    return;
+                }
+
+                const { sections } = this.data.displayMap;
+                let content = '<div class="we-container"><div class="we-comparison__wrapper" render-containers>';
+
+                Object.keys(sections).forEach(key => {
+                    const section = sections[key];
+                    let sectionHtml = `<div class="we-comparison__section">`;
+                    if (key === 'materials') {
+                        sectionHtml += this.renderMaterialsSection(section, comparisonData);
+                    } else if (key === 'specification') {
+                        sectionHtml += this.renderSpecificationSection(section, comparisonData, key);
+                    } else {
+                        sectionHtml += this.renderDefaultSection(section, comparisonData, key);
+                    }
+                    sectionHtml += `</div>`;
+                    content += sectionHtml;
+                });
+
+                content += '</div></div>';
+                this.innerHTML = content;
+            }
+
+            /**
+             * 渲染材料
+             * */
+            renderMaterialsSection(section, comparisonData) {
+                return `
+                    <div class="section__title header-s">${section.name}</div>
+                    <div class="section__tabs">
+                        <div class="section__tabs-switch">
+                            <tabs-button>
+                                <div class="list">
+                                    ${Object.keys(section.labels).map((label, index) => `
+                                        <div class="item ${index === 0 ? 'active' : ''}">${section.labels[label]}</div>
+                                    `).join('')}
+                                </div>
+                            </tabs-button>
+                        </div>
+                        <div class="section__materials-tabs">
+                            ${Object.keys(section.labels).map((label, index) => `
+                                <div class="section__item ${index === 0 ? 'active' : ''}">
+                                    <div class="section__content">
+                                        ${comparisonData.map(product => {
+                    const sectionContent = product.sections.materials.find(item => item.label === label);
+                    return `
+                                                <div class="section__content-item">
+                                                    ${sectionContent.value.map(value => `<div class="section__value body-base">${value.text}</div>`).join('')}
+                                                </div>
+                                            `;
+                }).join('')}
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            renderSpecificationSection(section, comparisonData, skey) {
+                return `
+                    <div class="section__title header-s">${section.name}</div>
+                    ${section.lists.map(list => `
+                        <div class="section__subtitle title-l">${list.name}</div>
+                        ${Object.keys(list.labels).map(label => `
+                            <div class="section__item">
+                                <div class="section__label title-s">${list.labels[label]}</div>
+                                <div class="section__content">
+                                    ${comparisonData.map(product => {
+                    const sectionContent = product.sections[skey][list.key].find(item => item.label === label);
+                    return `
+                                            <div class="section__content-item specifications">
+                                                ${sectionContent.value.map(value => {
+                        if (value.text) return `<div class="section__value body-base">${value.text}</div>`;
+                        if (value.icon) {
+                            // 核心改动在这里：使用 <use> 标签引用 SVG
+                            return `
+                            <div class="section__value section__value-icon" style="--mh:${value.mh}px">
+                                <img src="${value.icon}" class="icon" />
+                            </div>
+                        `;
+                        }
+                        return '';
+                    }).join('')}
+                                            </div>
+                                        `;
+                }).join('')}
+                                </div>
+                            </div>
+                        `).join('')}
+                    `).join('')}
+                `;
+            }
+
+            renderDefaultSection(section, comparisonData, skey) {
+                return `
+                    <div class="section__title header-s">${section.name}</div>
+                    ${Object.keys(section.labels).map(label => `
+                        <div class="section__item">
+                            <div class="section__label title-s">${section.labels[label]}</div>
+                            <div class="section__content">
+                                ${comparisonData.map(product => {
+                    const sectionContent = product.sections[skey].find(item => item.label === label);
+                    return `
+                                        <div class="section__content-item">
+                                            ${sectionContent.value.map(value => {
+                        if (value.text) return `<div class="section__value body-base">${value.text}</div>`;
+                        if (value.icon) {
+                            // 核心改动在这里：使用 <use> 标签引用 SVG
+                            return `
+                            <div class="section__value body-base" style="--mh:${value.mh}px">
+                                <svg class="icon">
+                                    <use xlink:href="#${value.icon}"></use>
+                                </svg>
+                            </div>
+                        `;
+                        }
+                        return '';
+                    }).join('')}
+                                        </div>
+                                    `;
+                }).join('')}
+                            </div>
+                        </div>
+                    `).join('')}
+                `;
+            }
+        }
+
+        customElements.define('we-comparison', WeComparison);
+
+    </script>
+</body>
+
+</html>

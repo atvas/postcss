@@ -1,0 +1,733 @@
+{% style %}
+  /* media-showcase */
+
+  /* media-showcase */
+  media-showcase {
+    display: block;
+    max-width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    padding-top: var(--mob-padding-top);
+    padding-bottom: var(--mob-padding-bottom);
+  }
+
+  @media (min-width: 768px) {
+    media-showcase {
+      padding-top: var(--pc-padding-top);
+      padding-bottom: var(--pc-padding-bottom);
+    }
+  }
+
+  media-showcase .media-showcase__heading {
+    margin-bottom: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__heading {
+      margin-bottom: 24px;
+    }
+  }
+
+  media-showcase .media-showcase__heading .title {
+    margin-bottom: 0px !important;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--section-title);
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__heading .title {
+      font-size: 40px;
+    }
+  }
+
+  media-showcase .media-showcase__heading .desc {
+    font-size: 16px;
+    color: var(--section-desc);
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__heading .desc {
+      font-size: 18px;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper {
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* 媒体层：图片 / 视频 */
+
+  media-showcase .media-showcase__wrapper .media-showcase__media {
+    height: 100%;
+    width: 100%;
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__media img,
+  media-showcase .media-showcase__wrapper .media-showcase__media video,
+  media-showcase .media-showcase__wrapper .media-showcase__media svg {
+    display: block;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__media img.pc,
+  media-showcase .media-showcase__wrapper .media-showcase__media video.pc,
+  media-showcase .media-showcase__wrapper .media-showcase__media svg.pc {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper .media-showcase__media img.pc,
+    media-showcase .media-showcase__wrapper .media-showcase__media video.pc,
+    media-showcase .media-showcase__wrapper .media-showcase__media svg.pc {
+      display: block;
+    }
+
+    media-showcase .media-showcase__wrapper .media-showcase__media img.mob,
+    media-showcase .media-showcase__wrapper .media-showcase__media video.mob,
+    media-showcase .media-showcase__wrapper .media-showcase__media svg.mob {
+      display: none;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__media svg {
+    aspect-ratio: 16 / 9;
+  }
+
+  media-showcase .media-showcase__wrapper:hover .media-showcase__media img,
+  media-showcase .media-showcase__wrapper:hover .media-showcase__media video {
+    transform: scale(1.05);
+  }
+
+  /* 阴影遮罩 */
+
+  media-showcase .media-showcase__wrapper .media-showcase__overlay {
+    pointer-events: none;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    background: rgba(0, 0, 0, 0);
+    background: rgba(0, 0, 0, var(--overlay-opacity, 0));
+  }
+
+  /* 文案内容 */
+
+  /* content 铺满 banner，用 justify/align 控制文案位置，默认：左下 */
+
+  media-showcase .media-showcase__wrapper .media-showcase__content {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    z-index: 10;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper .media-showcase__content {
+      gap: 16px;
+      padding: 48px;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content {
+    align-items: flex-start;
+    justify-content: flex-end;
+    text-align: left;
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content .title {
+    margin-bottom: 0px !important;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--content-title);
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper .media-showcase__content .title {
+      font-size: 32px;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content .desc {
+    font-size: 16px;
+    color: var(--content-desc);
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper .media-showcase__content .desc {
+      font-size: 18px;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content .btn {
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: fit-content;
+    margin-top: 8px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    cursor: pointer;
+    align-items: center;
+    border-width: 2px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper .media-showcase__content .btn {
+      margin-top: 16px;
+      padding-left: 28px;
+      padding-right: 28px;
+      padding-top: 14px;
+      padding-bottom: 14px;
+    }
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content .btn {
+    background: #fff;
+    background: var(--btn-bg, #fff);
+    color: #000;
+    color: var(--btn-color, #000);
+    border-color: #fff;
+    border-color: var(--btn-border, #fff);
+    -webkit-text-decoration: none;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  }
+
+  media-showcase .media-showcase__wrapper .media-showcase__content .btn:hover {
+    background: transparent;
+    background: var(--btn-hover-bg, transparent);
+    color: #fff;
+    color: var(--btn-hover-color, #fff);
+    border-color: #fff;
+    border-color: var(--btn-hover-border, #fff);
+  }
+
+  /* PC 端位置 —— data-pos (≥768px) */
+
+  @media (min-width: 768px) {
+    media-showcase .media-showcase__wrapper[data-pos='top-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: flex-start;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='top-center'] .media-showcase__content {
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='top-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: flex-start;
+      text-align: right;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='center-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: center;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='center-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: center;
+      text-align: right;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='bottom-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: flex-end;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='bottom-center'].media-showcase__content {
+      align-items: center;
+      justify-content: flex-end;
+      text-align: center;
+    }
+    media-showcase .media-showcase__wrapper[data-pos='bottom-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: flex-end;
+      text-align: right;
+    }
+  }
+
+  /* 移动端自定义位置 —— data-mob-pos (<768px) */
+
+  @media (max-width: 767px) {
+    media-showcase .media-showcase__wrapper[data-mob-pos='top-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: flex-start;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='top-center'] .media-showcase__content {
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='top-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: flex-start;
+      text-align: right;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='center-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: center;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='center-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: center;
+      text-align: right;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='bottom-left'] .media-showcase__content {
+      align-items: flex-start;
+      justify-content: flex-end;
+      text-align: left;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='bottom-center'].media-showcase__content {
+      align-items: center;
+      justify-content: flex-end;
+      text-align: center;
+    }
+    media-showcase .media-showcase__wrapper[data-mob-pos='bottom-right'] .media-showcase__content {
+      align-items: flex-end;
+      justify-content: flex-end;
+      text-align: right;
+    }
+  }
+{% endstyle %}
+
+<media-showcase
+  class="media-showcase{% if section.settings.box_class != blank %} {{ section.settings.box_class }}{% endif %}"
+  style="
+    --bg-color: {{ section.settings.bg_color }};
+    --pc-padding-top: {{ section.settings.padding_top }}px;
+    --pc-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --mob-padding-top: {{ section.settings.padding_top_M }}px;
+    --mob-padding-bottom: {{ section.settings.padding_bottom_M }}px;
+    --section-title: {{ section.settings.section_title }};
+    --section-desc: {{ section.settings.section_desc }};
+    --overlay-opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
+  "
+  {% if section.settings.box_id != blank %}
+    id="{{ section.settings.box_id }}"
+  {% endif %}
+>
+  <div class="{{ section.settings.section_width }}">
+    {% if section.settings.heading_title != blank or section.settings.heading_desc != blank %}
+      <div class="media-showcase__heading">
+        {% if section.settings.heading_title != blank %}
+          <h2 class="title">{{ section.settings.heading_title }}</h2>
+        {% endif %}
+        {% if section.settings.heading_desc != blank %}
+          <div class="desc">{{ section.settings.heading_desc }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div
+      class="media-showcase__wrapper"
+      data-pos="{{ section.settings.pc_pos }}"
+      data-mob-pos="{{ section.settings.mob_pos }}"
+    >
+      <div class="media-showcase__media">
+        {% if section.settings.media_type == 'video' %}
+          {% if section.settings.pc_video != blank %}
+            {{
+              section.settings.pc_video
+              | video_tag: autoplay: true, muted: true, loop: true, playsinline: true, class: 'pc'
+            }}
+          {% endif %}
+          {%- assign mob_video = section.settings.mob_video | default: section.settings.pc_video -%}
+          {% if mob_video != blank %}
+            {{ mob_video | video_tag: autoplay: true, muted: true, loop: true, playsinline: true, class: 'mob' }}
+          {% endif %}
+        {% else %}
+          {% if section.settings.pc_image != blank %}
+            {{ section.settings.pc_image | image_url: width: 1920 | image_tag: class: 'pc', loading: 'lazy' }}
+          {% else %}
+            {{ 'image' | placeholder_svg_tag: 'pc placeholder-svg' }}
+          {% endif %}
+          {%- assign mob_img = section.settings.mob_image | default: section.settings.pc_image -%}
+          {% if mob_img != blank %}
+            {{ mob_img | image_url: width: 800 | image_tag: class: 'mob', loading: 'lazy' }}
+          {% else %}
+            {{ 'image' | placeholder_svg_tag: 'mob placeholder-svg' }}
+          {% endif %}
+        {% endif %}
+        <div class="media-showcase__overlay"></div>
+      </div>
+
+      <div class="media-showcase__content">
+        {% for block in section.blocks %}
+          {% case block.type %}
+            {% when 'title' %}
+              {% if block.settings.title != blank %}
+                <h2
+                  class="title"
+                  style="color: {{ block.settings.title_color }};"
+                  {{ block.shopify_attributes }}
+                >
+                  {{ block.settings.title }}
+                </h2>
+              {% endif %}
+            {% when 'desc' %}
+              {% if block.settings.desc != blank %}
+                <div
+                  class="desc"
+                  style="color: {{ block.settings.desc_color }};"
+                  {{ block.shopify_attributes }}
+                >
+                  {{ block.settings.desc }}
+                </div>
+              {% endif %}
+            {% when 'button' %}
+              {% if block.settings.btn_text != blank %}
+                <a
+                  class="btn"
+                  href="{{ block.settings.btn_link | default: '#' }}"
+                  style="
+                    --btn-bg: {{ block.settings.btn_bg }};
+                    --btn-color: {{ block.settings.btn_color }};
+                    --btn-border: {{ block.settings.btn_border }};
+                    --btn-hover-bg: {{ block.settings.btn_hover_bg }};
+                    --btn-hover-color: {{ block.settings.btn_hover_color }};
+                    --btn-hover-border: {{ block.settings.btn_hover_border }};
+                  "
+                  {{ block.shopify_attributes }}
+                >
+                  {{- block.settings.btn_text -}}
+                </a>
+              {% endif %}
+          {% endcase %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</media-showcase>
+
+{% schema %}
+{
+  "name": "媒体展示",
+  "disabled_on": {
+    "groups": ["footer", "header"]
+  },
+  "tag": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "容器宽度",
+      "default": "page-width",
+      "options": [
+        { "value": "full-width", "label": "全宽" },
+        { "value": "page-width", "label": "容器宽度" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "box_id",
+      "label": "盒子 ID 名"
+    },
+    {
+      "type": "text",
+      "id": "box_class",
+      "label": "盒子类名"
+    },
+    {
+      "type": "header",
+      "content": "外部标题区（Banner 上方，可选）"
+    },
+    {
+      "type": "text",
+      "id": "heading_title",
+      "label": "标题"
+    },
+    {
+      "type": "textarea",
+      "id": "heading_desc",
+      "label": "描述"
+    },
+    {
+      "type": "header",
+      "content": "媒体类型"
+    },
+    {
+      "type": "select",
+      "id": "media_type",
+      "label": "媒体类型",
+      "default": "image",
+      "options": [
+        { "value": "image", "label": "图片" },
+        { "value": "video", "label": "视频" }
+      ]
+    },
+    {
+      "type": "image_picker",
+      "id": "pc_image",
+      "label": "PC 端图片",
+      "visible_if": "{{ section.settings.media_type == 'image' }}"
+    },
+    {
+      "type": "video",
+      "id": "pc_video",
+      "label": "PC 端视频",
+      "visible_if": "{{ section.settings.media_type == 'video' }}"
+    },
+    {
+      "type": "image_picker",
+      "id": "mob_image",
+      "label": "移动端图片",
+      "info": "留空则使用 PC 端图片",
+      "visible_if": "{{ section.settings.media_type == 'image' }}"
+    },
+    {
+      "type": "video",
+      "id": "mob_video",
+      "label": "移动端视频",
+      "info": "留空则使用 PC 端视频",
+      "visible_if": "{{ section.settings.media_type == 'video' }}"
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC 端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC 端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top_M",
+      "label": "移动端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_M",
+      "label": "移动端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "文案位置"
+    },
+    {
+      "type": "select",
+      "id": "pc_pos",
+      "label": "PC 端位置",
+      "default": "center-left",
+      "options": [
+        { "value": "top-left", "label": "上左" },
+        { "value": "top-center", "label": "上中" },
+        { "value": "top-right", "label": "上右" },
+        { "value": "center-left", "label": "中左" },
+        { "value": "center-right", "label": "中右" },
+        { "value": "bottom-left", "label": "下左" },
+        { "value": "bottom-center", "label": "下中" },
+        { "value": "bottom-right", "label": "下右" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "mob_pos",
+      "label": "移动端位置",
+      "default": "bottom-left",
+      "options": [
+        { "value": "top-left", "label": "上左" },
+        { "value": "top-center", "label": "上中" },
+        { "value": "top-right", "label": "上右" },
+        { "value": "center-left", "label": "中左" },
+        { "value": "center-right", "label": "中右" },
+        { "value": "bottom-left", "label": "下左" },
+        { "value": "bottom-center", "label": "下中" },
+        { "value": "bottom-right", "label": "下右" }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "色值配置"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "遮罩深度",
+      "info": "0% 为无遮罩，100% 为全黑",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 55
+    },
+    {
+      "type": "color",
+      "id": "section_title",
+      "label": "外部标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "section_desc",
+      "label": "外部描述颜色",
+      "default": "#666666"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "标题",
+      "type": "title",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "标题文字",
+          "default": "The Outdoors Are Calling"
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "标题颜色",
+          "default": "#ffffff"
+        }
+      ]
+    },
+    {
+      "name": "描述",
+      "type": "desc",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "desc",
+          "label": "描述文字"
+        },
+        {
+          "type": "color",
+          "id": "desc_color",
+          "label": "描述颜色",
+          "default": "#ffffff"
+        }
+      ]
+    },
+    {
+      "name": "按钮",
+      "type": "button",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "按钮文字",
+          "default": "Shop Now"
+        },
+        {
+          "type": "url",
+          "id": "btn_link",
+          "label": "按钮链接"
+        },
+        {
+          "type": "header",
+          "content": "按钮样式"
+        },
+        {
+          "type": "color",
+          "id": "btn_bg",
+          "label": "背景",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "btn_color",
+          "label": "文字颜色",
+          "default": "#000000"
+        },
+        {
+          "type": "color",
+          "id": "btn_border",
+          "label": "边框颜色",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "btn_hover_bg",
+          "label": "悬浮背景",
+          "default": "#000000"
+        },
+        {
+          "type": "color",
+          "id": "btn_hover_color",
+          "label": "悬浮文字颜色",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "btn_hover_border",
+          "label": "悬浮边框颜色",
+          "default": "#000000"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "媒体展示",
+      "category": "新增功能版块"
+    }
+  ]
+}
+{% endschema %}

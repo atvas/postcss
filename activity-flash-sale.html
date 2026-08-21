@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+    <style>
+        activity-flash-sale {
+            padding: var(--spacer9) 0;
+            --ht-color: #F8D995;
+            --hc-color: #fff;
+            --s-bg: #a52b2e;
+            --b-bg: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <activity-flash-sale>
+        <div class="we-container">
+            <div class="heading center">
+                <div class="title header-m">Christmas Flash Sale</div>
+                <div class="desc title-m">Limited Stock. First Come, First Served</div>
+            </div>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982" alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+                            <div class="tags">
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                            </div>
+                        </div>
+                        <div class="operate">
+                            <div class="poerate-wrapper">
+                                <div class="operate-product">
+                                    <div class="price-wrapper">
+                                        <span class="price">$499.00</span>
+                                        <span class="compare-price">$599.00</span>
+                                    </div>
+                                    <div class="inventory">
+                                        <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                                        <div class="invventory-progress" style="--progress:40%">
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <a class="operate-play">
+                                    <span>SAVE EXTRA $1,300</span>
+                                    <span>BUY NOW</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982" alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+                            <div class="tags">
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                            </div>
+                        </div>
+                        <div class="operate">
+                            <div class="poerate-wrapper">
+                                <div class="operate-product">
+                                    <div class="price-wrapper">
+                                        <span class="price">$499.00</span>
+                                        <span class="compare-price">$599.00</span>
+                                    </div>
+                                    <div class="inventory">
+                                        <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                                        <div class="invventory-progress" style="--progress:40%">
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <a class="operate-play">
+                                    <span>SAVE EXTRA $1,300</span>
+                                    <span>BUY NOW</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="image">
+                            <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982" alt="">
+                        </div>
+                        <div class="info">
+                            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+                            <div class="tags">
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                                <div class="tag">Best Entry Leve Laser</div>
+                            </div>
+                        </div>
+                        <div class="operate">
+                            <div class="poerate-wrapper">
+                                <div class="operate-product">
+                                    <div class="price-wrapper">
+                                        <span class="price">$499.00</span>
+                                        <span class="compare-price">$599.00</span>
+                                    </div>
+                                    <div class="inventory">
+                                        <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                                        <div class="invventory-progress" style="--progress:40%">
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <a class="operate-play">
+                                    <span>SAVE EXTRA $1,300</span>
+                                    <span>BUY NOW</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tips title-base">*Flash Sale pricing is exclusive to this Christmas page and applies only to direct purchases here. Limited stock available. While supplies last.</div>
+        </div>
+    </activity-flash-sale>
+
+
+    <script>
+        window.customElements.get('activity-flash-sale') || window.customElements.define('activity-flash-sale', class extends HTMLElement {
+            connectedCallback() {
+                const swiper = new Swiper(this.querySelector('.swiper'), {
+                    slidesPerView: "auto",
+                    spaceBetween: 16
+                });
+            }
+        });
+    </script>
+
+</body>
+
+</html>

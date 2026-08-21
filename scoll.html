@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+    <style>
+        .scroll-switch {
+            height: calc(100vh - 10px);
+            --tw-bg-opacity: 1;
+            background-color: rgba(246, 246, 247, 1);
+            background-color: rgba(246, 246, 247, var(--tw-bg-opacity, 1));
+            padding-top: var(--spacer8);
+            padding-bottom: var(--spacer8);
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        @media (min-width: 768px) {
+            .scroll-switch {
+                height: 100vh;
+                padding-left: var(--spacer9);
+                padding-right: var(--spacer9);
+            }
+        }
+
+        .scroll-switch .we-container {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: 100%;
+            width: auto;
+            max-width: 1660px;
+            flex-direction: column;
+        }
+
+        .scroll-switch__heading {
+            width: 100%;
+            text-align: center;
+        }
+
+        .scroll-switch__heading .desc {
+            margin-top: 16px;
+        }
+
+        .scroll-switch__wrapper {
+            position: relative;
+            flex: 1 1 0%;
+        }
+
+        .scroll-switch__main {
+            position: relative;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: 100%;
+            justify-content: center;
+        }
+
+        .scroll-switch__main .media_wrapper {
+            position: relative;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: 100%;
+            flex: 1 1 0%;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .scroll-switch__main .media_wrapper_item {
+            position: absolute;
+            top: 0px;
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: 100%;
+            width: 100%;
+            flex: 1 1 0%;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding-top: 0;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_item {
+                padding-top: 40px;
+            }
+        }
+
+        @media (min-width: 1536px) {
+            .scroll-switch__main .media_wrapper_item {
+                padding-top: var(--spacer9);
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_item .image {
+            margin-bottom: 24px;
+            display: block;
+            aspect-ratio: 1 / 1;
+            height: auto;
+            width: 290px;
+            opacity: 0;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+            transition-duration: 400ms;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @media (min-width: 640px) {
+            .scroll-switch__main .media_wrapper_item .image {
+                width: auto;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .scroll-switch__main .media_wrapper_item .image {
+                height: auto;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_item .image {
+                margin-bottom: 0px;
+                max-height: 100%;
+                max-width: 650px;
+            }
+        }
+
+        @media (min-width: 1536px) {
+            @media (min-width: 1024px) {
+                .scroll-switch__main .media_wrapper_item .image {
+                    max-width: 800px;
+                }
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_item .image.active {
+            opacity: 1;
+        }
+
+        /* 文本 */
+        .scroll-switch__main .media_wrapper_text {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            min-height: 180px;
+            flex-direction: column;
+            gap: 16px;
+            opacity: 0;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+            transition-duration: 550ms;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @media (min-width: 768px) {
+            .scroll-switch__main .media_wrapper_text {
+                min-height: -moz-max-content;
+                min-height: -webkit-max-content;
+                min-height: max-content;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text {
+                position: absolute;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text_placeholder {
+            min-height: 180px;
+        }
+
+        @media (min-width: 768px) {
+            .scroll-switch__main .media_wrapper_text_placeholder {
+                min-height: -moz-max-content;
+                min-height: -webkit-max-content;
+                min-height: max-content;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text.active {
+            opacity: 1;
+        }
+
+        .scroll-switch__main .media_wrapper_text .msg {
+            line-height: 22px;
+            --tw-text-opacity: 1;
+            color: rgba(30, 30, 30, 1);
+            color: rgba(30, 30, 30, var(--tw-text-opacity, 1));
+        }
+
+        .scroll-switch__main .media_wrapper_text .guide {
+            position: relative;
+            display: none;
+            height: 2px;
+            width: 100%;
+            --tw-bg-opacity: 1;
+            background-color: rgba(129, 0, 245, 1);
+            background-color: rgba(129, 0, 245, var(--tw-bg-opacity, 1));
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text .guide {
+                display: block;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text .guide:after {
+            position: absolute;
+            top: -3px;
+            left: 0px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            --tw-bg-opacity: 1;
+            background-color: rgba(129, 0, 245, 1);
+            background-color: rgba(129, 0, 245, var(--tw-bg-opacity, 1));
+            --tw-content: '';
+            content: '';
+            content: var(--tw-content);
+        }
+
+        .scroll-switch__main .media_wrapper_text_01 {
+            top: 15%;
+            right: 0px;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text_01 {
+                align-items: flex-end;
+                text-align: right;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text_01 .guide {
+            width: 20vw;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text_01 .title {
+                max-width: 274px;
+            }
+
+            .scroll-switch__main .media_wrapper_text_01 .msg {
+                max-width: 342px;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text_02 {
+            right: 0px;
+            bottom: 100px;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text_02 {
+                align-items: flex-end;
+                text-align: right;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text_02 .guide {
+            width: 160%;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text_02 .title {
+                max-width: 477px;
+            }
+
+            .scroll-switch__main .media_wrapper_text_02 .msg {
+                max-width: 383px;
+            }
+        }
+
+        .scroll-switch__main .media_wrapper_text_03 {
+            top: 34%;
+            left: 0px;
+        }
+
+        .scroll-switch__main .media_wrapper_text_03 .guide {
+            width: 160%;
+        }
+
+        .scroll-switch__main .media_wrapper_text_03 .guide:after {
+            left: auto;
+            right: 0px;
+        }
+
+        @media (min-width: 1024px) {
+            .scroll-switch__main .media_wrapper_text_03 .title {
+                max-width: 284px;
+            }
+
+            .scroll-switch__main .media_wrapper_text_03 .msg {
+                max-width: 321px;
+            }
+        }
+    </style>
+    <div class="gsap-scroll-GJKL scroll-switch">
+        <div class="we-container">
+            <div class="scroll-switch__heading">
+                <div class="header-m">4-Stage 3D Filtration</div>
+                <div class="desc title-s">Delivers truly comprehensive air purification</div>
+            </div>
+            <div class="scroll-switch__wrapper">
+                <div class="scroll-switch__main">
+                    <div class="media_wrapper">
+                        <div class="media_wrapper_item">
+                            <img class="image active"
+                                src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/00_6113f858-6997-4a75-b902-78ec36d3fadb.png?v=1736905898"
+                                alt="">
+                            <div class="media_wrapper_text_placeholder"></div>
+                        </div>
+                        <div class="media_wrapper_item">
+                            <img class="image"
+                                src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/01_e6be4e7d-08ed-4d79-87c9-f4077271cb24.png?v=1736905898"
+                                alt="">
+                            <div class="media_wrapper_text media_wrapper_text_01">
+                                <div class="title-l title">Accordion Pre-Filter (1.6m² of Pure Capture)</div>
+                                <div class="guide"></div>
+                                <div class="msg">This massive surface area acts like a super-powered dust magnet,
+                                    capturing
+                                    large particles, acting as the first line of defense for your workspace. It also
+                                    helps
+                                    extend the life of the other filters, making maintenance a breeze.</div>
+                            </div>
+                        </div>
+                        <div class="media_wrapper_item">
+                            <img class="image"
+                                src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/02_a4c89e88-67fe-476d-86a8-b3b3cde98e12.png?v=1736905897"
+                                alt="">
+                            <div class="media_wrapper_text media_wrapper_text_02">
+                                <div class="title-l title">Medium Efficiency & True HEPA Filter (99.97% @ 0.3µm)</div>
+                                <div class="guide"></div>
+                                <div class="msg">This powerful combination targets microscopic dust, allergens, and
+                                    harmful
+                                    particles with surgical precision, removing 99.97% of those nasty 0.3µm culprits.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="media_wrapper_item">
+                            <img class="image"
+                                src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/03_e5aa6120-e55b-48dd-9a5a-e400602983a6.png?v=1736905898"
+                                alt="">
+                            <div class="media_wrapper_text media_wrapper_text_03">
+                                <div class="title-l title">Ultra-Dense Carbon Filter (Odor & VOC Eliminator)</div>
+                                <div class="guide"></div>
+                                <div class="msg">This filter neutralizes unpleasant odors and harmful fumes, creating a
+                                    more
+                                    enjoyable and healthy environment for your creativity.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js" defer></script>
+    <script>
+
+        function imageParentDistance() {
+            try {
+                const targetElement = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .image')
+                const text_01 = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_01')
+                const text_02 = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_02')
+                const text_03 = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_03')
+                const text_01_guide = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_01 .guide')
+                const text_02_guide = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_02 .guide')
+                const text_03_guide = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_text_03 .guide')
+                const parentElement = document.querySelector('.gsap-scroll-GJKL .scroll-switch__main .media_wrapper_item')
+                const targetRect = targetElement.getBoundingClientRect();
+                const parentRect = parentElement.getBoundingClientRect();
+
+                const relativeTop = targetRect.top - parentRect.top;
+                const relativeBottom = Math.abs(targetRect.bottom - parentRect.bottom);
+                const relativeLeft = targetRect.left - parentRect.left;
+                const relativeRight = Math.abs(targetRect.right - parentRect.right);
+
+                text_01.style.top = `${relativeTop + targetRect.height * 0.04}px`; // 箭头位置（相对于图像的高度比例）
+                text_03.style.top = `${relativeTop + targetRect.height * 0.22}px`; // 箭头位置（相对于图像的高度比例）
+                text_02.style.bottom = `${relativeBottom + targetRect.height * 0.15}px`; // 箭头位置（相对于图像的高度比例）
+                text_01_guide.style.width = `${relativeRight + targetRect.width * 0.36}px`; // 箭头位置（相对于图像的高度比例）
+                text_02_guide.style.width = `${relativeRight + targetRect.width * 0.4}px`; // 箭头位置（相对于图像的高度比例）
+                text_03_guide.style.width = `${relativeLeft + targetRect.width * 0.21}px`; // 箭头位置（相对于图像的高度比例）
+            } catch (error) {
+
+            }
+        }
+
+        window.addEventListener("DOMContentLoaded", function () {
+            const image = document.querySelectorAll('.gsap-scroll-GJKL .scroll-switch__main .image')
+            const msg = document.querySelectorAll('.gsap-scroll-GJKL .scroll-switch__wrapper .media_wrapper_text')
+            let speet = 0
+            gsap.registerPlugin(ScrollTrigger);
+            // 创建动画的时间轴
+            ScrollTrigger.create({
+                trigger: ".gsap-scroll-GJKL",
+                start: window.innerWidth <= 768 ? 'top top-=150px' : 'top top',
+                end: window.innerWidth <= 768 ? "+=" + window.innerHeight : "+=" + window.innerHeight * 2,
+                pin: true,
+                scrub: true,
+                // pinSpacing: false,
+                // scrub: .3,
+                onUpdate: self => {
+                    imageParentDistance()
+                    // 滚动时触发的回调函数计算当前进度
+                    const progress = Math.round((3) * self.progress); // 获取当前滚动的进度，范围为0到1
+
+                    if (progress == speet || progress == 4) return
+                    image[progress].classList.add('active')
+                    image[speet].classList.remove('active')
+
+                    msg.forEach(item => {
+                        if (progress != 0) {
+                            item.classList.remove('active')
+                            msg[progress - 1].classList.add('active')
+                        } else {
+                            item.classList.remove('active')
+                        }
+                    })
+                    speet = progress
+                }
+            });
+        })
+    </script>
+</body>
+
+</html>

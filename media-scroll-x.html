@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Document</title>
+  <link rel="stylesheet" href="./dist/idnex.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+  <link rel="stylesheet" href="./dist/styles.min.css" />
+</head>
+
+<body>
+
+  <meida-scroll-x>
+    <div class="we-container">
+      <div class="heading">
+        <div class="header-l">
+          How Laser Technology Upgrades Your Jewelry Crafts
+        </div>
+        <div class="body-lead desc">
+          Unlock endless possibilities in color, depth and creativity. WeCreat enables you to design with confidence,
+          and craft with speed & precision.
+        </div>
+      </div>
+      <div class="scroll-main scroll-swiper">
+        <div class="scroll-main__wrapper swiper-wrapper">
+          <div class="scroll-item swiper-slide">
+            <div class="scroll-item__media">
+              <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" preload="metadata">
+                <source
+                  src="https://wecreat.com/cdn/shop/videos/c/vp/f41e42f94b2f477c9ab4477585178c67/f41e42f94b2f477c9ab4477585178c67.SD-480p-1.5Mbps-54715171.mp4?v=0"
+                  type="video/mp4">
+              </video>
+            </div>
+            <div class="scroll-item__info">
+              <div class="title-l">
+                Ultra-Fast Engraving: Accelerate Your Workflow
+              </div>
+              <div class="body-base desc">
+                Whether you're crafting custom engravings on-site or designing intricate patterns in the studio, WeCreat
+                Lumos lets you go from design to masterpiece in 4000mm/s speed—without sacrificing quality.
+              </div>
+            </div>
+          </div>
+          <div class="scroll-item swiper-slide">
+            <div class="scroll-item__media">
+              <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" preload="metadata">
+                <source
+                  src="https://wecreat.com/cdn/shop/videos/c/vp/f41e42f94b2f477c9ab4477585178c67/f41e42f94b2f477c9ab4477585178c67.SD-480p-1.5Mbps-54715171.mp4?v=0"
+                  type="video/mp4">
+              </video>
+            </div>
+            <div class="scroll-item__info">
+              <div class="title-l">
+                Ultra-Fast Engraving: Accelerate Your Workflow
+              </div>
+              <div class="body-base desc">
+                Whether you're crafting custom engravings on-site or designing intricate patterns in the studio, WeCreat
+                Lumos lets you go from design to masterpiece in 4000mm/s speed—without sacrificing quality.
+              </div>
+            </div>
+          </div>
+          <div class="scroll-item swiper-slide">
+            <div class="scroll-item__media">
+              <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" preload="metadata">
+                <source
+                  src="https://wecreat.com/cdn/shop/videos/c/vp/f41e42f94b2f477c9ab4477585178c67/f41e42f94b2f477c9ab4477585178c67.SD-480p-1.5Mbps-54715171.mp4?v=0"
+                  type="video/mp4">
+              </video>
+            </div>
+            <div class="scroll-item__info">
+              <div class="title-l">
+                Ultra-Fast Engraving: Accelerate Your Workflow
+              </div>
+              <div class="body-base desc">
+                Whether you're crafting custom engravings on-site or designing intricate patterns in the studio, WeCreat
+                Lumos lets you go from design to masterpiece in 4000mm/s speed—without sacrificing quality.
+              </div>
+            </div>
+          </div>
+          <div class="scroll-item swiper-slide">
+            <div class="scroll-item__media">
+              <video playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" preload="metadata">
+                <source
+                  src="https://wecreat.com/cdn/shop/videos/c/vp/f41e42f94b2f477c9ab4477585178c67/f41e42f94b2f477c9ab4477585178c67.SD-480p-1.5Mbps-54715171.mp4?v=0"
+                  type="video/mp4">
+              </video>
+            </div>
+            <div class="scroll-item__info">
+              <div class="title-l">
+                Ultra-Fast Engraving: Accelerate Your Workflow
+              </div>
+              <div class="body-base desc">
+                Whether you're crafting custom engravings on-site or designing intricate patterns in the studio, WeCreat
+                Lumos lets you go from design to masterpiece in 4000mm/s speed—without sacrificing quality.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </meida-scroll-x>
+
+  <script>
+    window.customElements.get('meida-scroll-x') || window.customElements.define('meida-scroll-x', class extends HTMLElement {
+      constructor() {
+        super()
+      }
+
+      connectedCallback() {
+        window.addEventListener('DOMContentLoaded', () => {
+          this._initSwiper()
+        })
+      }
+
+      _initSwiper() {
+        const el = this.querySelector('.scroll-swiper')
+        this.swiper = new Swiper(el, {
+          slidesPerView: 'auto',
+          spaceBetween: 16,
+          loop:true
+        })
+      }
+
+
+    })
+  </script>
+</body>
+
+</html>

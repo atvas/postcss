@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <style>
+        .visionpro_exhibit {
+            min-height: 100vh;
+            --tw-bg-opacity: 1;
+            background-color: #0D0D0D;
+            padding-top: var(--spacer9);
+            padding-bottom: var(--spacer9);
+            padding-left: 16px;
+            padding-right: 16px
+        }
+
+        .visionpro_exhibit .we-container {
+            display: -webkit-box;
+            display: -ms-flexbox;
+            display: flex;
+            height: 100%;
+            max-width: 1440px;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .visionpro_exhibit__content {
+            max-width: 728px;
+            padding-top: var(--spacer9)
+        }
+
+        @media (min-width: 768px) {
+            .visionpro_exhibit__content {
+                text-align: center
+            }
+        }
+
+        .visionpro_exhibit__content h2 {
+            --tw-text-opacity: 1;
+            color: rgba(255, 255, 255, 1);
+            color: rgba(255, 255, 255, var(--tw-text-opacity, 1))
+        }
+
+        .visionpro_exhibit__content p {
+            margin-top: 16px;
+            font-weight: 400;
+            --tw-text-opacity: 1;
+            color: rgba(180, 178, 182, 1);
+            color: rgba(180, 178, 182, var(--tw-text-opacity, 1))
+        }
+
+        .visionpro_exhibit__canvas canvas {
+            aspect-ratio: 1920 / 1080;
+            height: auto;
+            width: 100%;
+            -o-object-fit: cover;
+            object-fit: cover
+        }
+    </style>
+    <div class="visionpro_exhibit">
+        <div class="we-container">
+            <div class="visionpro_exhibit__canvas">
+                <canvas width="1334" height="750" id="vision_pro_canvas"></canvas>
+            </div>
+            <div class="visionpro_exhibit__content">
+                <h2 class="header-l">World 1st Auto-Lifting</h2>
+                <p class="title-m">Our trusted and proven Auto-lifting system (1-140mm range) eliminates the hassle and
+                    cost of traditional riser bases. It intelligently adjusts the laser head to the perfect height for
+                    smooth workflows. It is loved and raved about by hundreds of thousands of customers.</p>
+            </div>
+        </div>
+    </div>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js" defer></script>
+    <script>
+         window.addEventListener('DOMContentLoaded',function(){
+            gsap.registerPlugin(ScrollTrigger);
+        })
+    </script>
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            const visionproCanvas = document.getElementById('vision_pro_canvas')
+            const visionproCtx = visionproCanvas.getContext('2d')
+            const totalFrames = 51;
+            const baseURL = "https://cdn.shopify.com/s/files/1/0734/9773/9561/files/";
+            const frameImages = [];
+            
+            let loadedCount = 0;
+            // 预加载所有图片
+            for (let i = 0; i < totalFrames; i++) {
+                const img = new Image();
+                img.onload = () => {
+                    loadedCount++;
+                    if (loadedCount === totalFrames) {
+                        visionproCtx.imageSmoothingEnabled = true;  // 启用平滑插值
+                        visionproCtx.drawImage(frameImages[frameImages.length - 1], 0, 0, visionproCanvas.width, visionproCanvas.height);  // 确保缩放保持清晰                
+                        ScrollTrigger.create({
+                            trigger: ".visionpro_exhibit",
+                            start: "top top",
+                            end: "+=" + (window.innerWidth < 768 ? window.innerHeight * 0.6 : window.innerHeight * 1.5),
+                            pin: true,
+                            scrub: 1,
+                            onUpdate: self => {
+                                // const progress = Math.min(totalFrames - 1, Math.round((totalFrames - 1) * self.progress));
+                                const progress = Math.min(totalFrames - 1, Math.round((totalFrames - 1) * (1 - self.progress)));
+                                visionproCtx.clearRect(0, 0, visionproCanvas.width, visionproCanvas.height);
+                                visionproCtx.imageSmoothingEnabled = true;  // 启用平滑插值
+                                visionproCtx.drawImage(frameImages[progress], 0, 0, visionproCanvas.width, visionproCanvas.height);  // 确保缩放保持清晰
+                            },
+                        });
+                    }
+                };
+                img.src = `${baseURL}vision_pro_${i + 1}.png`;
+                frameImages.push(img);
+            }
+        })
+    </script>
+</body>
+
+</html>

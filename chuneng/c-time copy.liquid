@@ -1,0 +1,2249 @@
+{% style %}
+  /* capacity-time */
+  capacity-time {
+    display: block;
+    max-width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    padding-top: var(--mob-padding-top);
+    padding-bottom: var(--mob-padding-bottom);
+  }
+  @media (min-width: 768px) {
+    capacity-time {
+      padding-top: var(--pc-padding-top);
+      padding-bottom: var(--pc-padding-bottom);
+    }
+  }
+  capacity-time .hidden {
+    display: none;
+  }
+  capacity-time .capacity-time__heading {
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__heading {
+      margin-bottom: 40px;
+    }
+  }
+  capacity-time .capacity-time__heading .title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--section-title);
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__heading .title {
+      font-size: 40px;
+    }
+  }
+  capacity-time .capacity-time__heading .desc {
+    margin-top: 8px;
+    font-size: 16px;
+    color: var(--section-desc);
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__heading .desc {
+      font-size: 18px;
+    }
+  }
+  capacity-time .capacity-time__tabs {
+    margin-bottom: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__tabs {
+      margin-bottom: 20px;
+      justify-content: space-between;
+    }
+  }
+  capacity-time .capacity-time__tabs .wrapper {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    padding: 4px;
+  }
+  capacity-time .capacity-time__tabs .wrapper .item {
+    position: relative;
+    cursor: pointer;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 14px;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__tabs .wrapper .item {
+      padding-left: 24px;
+      padding-right: 24px;
+      font-size: 16px;
+    }
+  }
+  capacity-time .capacity-time__tabs .wrapper .item {
+    border-bottom: 1px solid #cccccc;
+  }
+  capacity-time .capacity-time__tabs .wrapper .item.active {
+    font-weight: 700;
+  }
+  capacity-time .capacity-time__tabs .wrapper .item.active::after {
+    position: absolute;
+    left: 0px;
+    bottom: -1px;
+    height: 2px;
+    width: 100%;
+    --tw-bg-opacity: 1;
+    background-color: rgba(0, 0, 0, 1);
+    background-color: rgba(0, 0, 0, var(--tw-bg-opacity, 1));
+    --tw-content: '';
+    content: '';
+    content: var(--tw-content);
+  }
+  capacity-time .capacity-time__tabs .operate {
+    margin-left: auto;
+    display: none;
+    align-items: center;
+    gap: 8px;
+  }
+  capacity-time capacity-time .capacity-time__tabs .operate {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__tabs .operate {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+  capacity-time .capacity-time__tabs .operate .nav-btn {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 36px;
+    width: 36px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    border-style: none;
+    background-color: rgba(0, 0, 0, 0.1);
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+  }
+  capacity-time .capacity-time__tabs .operate .nav-btn:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__tabs .operate .nav-btn {
+      height: 40px;
+      width: 40px;
+    }
+  }
+  capacity-time .capacity-time__tabs .operate .nav-btn svg {
+    height: 14px;
+    width: 14px;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__tabs .operate .nav-btn svg {
+      height: 16px;
+      width: 16px;
+    }
+  }
+  capacity-time .capacity-time__tabs .operate .nav-btn.swiper-button-disabled {
+    cursor: not-allowed;
+    opacity: 0.3;
+  }
+  capacity-time .capacity-time__tabs .operate .nav-btn.hidden {
+    display: none;
+  }
+  capacity-time .capacity-time__main {
+    width: 100%;
+    overflow: visible;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+  capacity-time .capacity-time__main .swiper-wrapper {
+    overflow: visible;
+  }
+  capacity-time .capacity-time__main .capacity-time__desc {
+    margin-top: 24px;
+    font-size: 12px;
+    line-height: 1.1;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  capacity-time .capacity-time__main .swiper-slide {
+    overflow: visible;
+  }
+  capacity-time .capacity-time__main .power-item {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background-color: var(--power-item-bg);
+    padding: 8px;
+    min-height: 103px;
+    text-align: center;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__main .power-item {
+      padding: 12px;
+    }
+  }
+  capacity-time .capacity-time__main .power-item {
+    border: 1px solid var(--power-item-border);
+    transition: border-color 0.2s ease, background 0.2s ease;
+    height: 100%;
+    box-sizing: border-box;
+  }
+  capacity-time .capacity-time__main .power-item img {
+    height: 32px;
+    width: 32px;
+  }
+  capacity-time .capacity-time__main .power-item .title {
+    font-size: 12px;
+    line-height: normal;
+  }
+  capacity-time .capacity-time__main .power-item .power {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  capacity-time .capacity-time__main .power-item .power-value {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 12px;
+    height: 12px;
+  }
+  capacity-time .capacity-time__main .power-item .power-value svg {
+    width: 100%;
+    height: 100%;
+  }
+  capacity-time .capacity-time__main .power-item .power-value .floating {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    margin-bottom: 6px;
+    display: none;
+    transform: translateX(-50%);
+    min-width: 160px;
+    white-space: nowrap;
+    border-radius: 4px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 14px;
+    line-height: 1.2;
+    --tw-text-opacity: 1;
+    color: rgba(0, 0, 0, 1);
+    color: rgba(0, 0, 0, var(--tw-text-opacity, 1));
+    pointer-events: none;
+    z-index: 10;
+  }
+  capacity-time .capacity-time__main .power-item .power-value .floating::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: white;
+  }
+  capacity-time .capacity-time__main .power-item .power-value:hover .floating {
+    display: block;
+  }
+  capacity-time .capacity-time__main .swiper-slide:has(.power-value:hover) {
+    z-index: 10;
+  }
+  capacity-time .capacity-time__main .power-item.selected {
+    border-color: var(--power-item-active-border);
+    background-color: var(--power-item-active-bg);
+  }
+  capacity-time .capacity-time__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 16px;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__wrapper {
+      flex-direction: row;
+      gap: 24px;
+    }
+  }
+  capacity-time .capacity-time__wrapper .capacity-time__left {
+    min-width: 0px;
+    flex: 1 1 0%;
+    overflow: hidden;
+  }
+  capacity-time .capacity-time__wrapper .capacity-time__right {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+  }
+  @media (min-width: 768px) {
+    capacity-time .capacity-time__wrapper .capacity-time__right {
+      max-width: 360px;
+    }
+  }
+  capacity-time .product-select {
+    position: relative;
+  }
+  capacity-time .product-select .product-select-label {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 12px;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-select .product-select-label {
+      padding: 14px;
+    }
+  }
+  capacity-time .product-select .product-select-label {
+    border: 1px solid #e5e5e5;
+    transition: border-color 0.2s ease;
+  }
+  capacity-time .product-select .product-select-label:hover {
+    border-color: rgba(0, 0, 0, 0.3);
+  }
+  capacity-time .product-select .product-select-label span {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-select .product-select-label span {
+      font-size: 16px;
+    }
+  }
+  capacity-time .product-select .product-select-label svg {
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  capacity-time .product-select.open .product-select-label svg {
+    transform: rotate(180deg);
+  }
+  capacity-time .product-select.open .product-select-options {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  capacity-time .product-select .product-select-options {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 100%;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-gap: 8px;
+    gap: 8px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 12px;
+    border: 1px solid #e5e5e5;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+    max-height: 320px;
+    overflow-y: auto;
+  }
+  capacity-time .product-select .product-select-options::-webkit-scrollbar {
+    width: 4px;
+  }
+  capacity-time .product-select .product-select-options::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+  capacity-time .product-select .product-select-options .product-select-item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid transparent;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  capacity-time .product-select .product-select-options .product-select-item:hover {
+    border-color: rgba(0, 0, 0, 0.1);
+    --tw-bg-opacity: 1;
+    background-color: rgba(245, 245, 245, 1);
+    background-color: rgba(245, 245, 245, var(--tw-bg-opacity, 1));
+  }
+  capacity-time .product-select .product-select-options .product-select-item.active {
+    border-color: var(--power-item-active-border);
+    --tw-bg-opacity: 1;
+    background-color: rgba(249, 249, 249, 1);
+    background-color: rgba(249, 249, 249, var(--tw-bg-opacity, 1));
+  }
+  capacity-time .product-select .product-select-options .product-select-item img {
+    height: 36px;
+    width: 36px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-select .product-select-options .product-select-item img {
+      height: 48px;
+      width: 48px;
+    }
+  }
+  capacity-time .product-select .product-select-options .product-select-item .title {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: normal;
+  }
+  capacity-time .product-select .product-select-options .product-select-item .power {
+    font-size: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-select .product-select-options .product-select-item .power {
+      font-size: 13px;
+    }
+  }
+  capacity-time .product-selectd-main {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    border-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(229, 229, 229, 1);
+    border-color: rgba(229, 229, 229, var(--tw-border-opacity, 1));
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 16px;
+  }
+  capacity-time .product-selectd-main .capacity-info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+  capacity-time .product-selectd-main .capacity-info .selected {
+    font-size: 14px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-info .selected {
+      font-size: 13px;
+    }
+  }
+  capacity-time .product-selectd-main .capacity-info .overload {
+    font-size: 12px;
+    line-height: normal;
+    color: var(--overload-color);
+  }
+
+  capacity-time .product-selectd-main .capacity-info .run-time {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  capacity-time .product-selectd-main .capacity-info .run-time .label {
+    font-size: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-info .run-time .label {
+      font-size: 13px;
+    }
+  }
+  capacity-time .product-selectd-main .capacity-info .run-time .value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--power-time-color);
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-info .run-time .value {
+      font-size: 24px;
+    }
+  }
+  capacity-time .product-selectd-main .capacity-product {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+  }
+  capacity-time .product-selectd-main .capacity-product img {
+    height: 48px;
+    width: 48px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-product img {
+      height: 64px;
+      width: 64px;
+    }
+  }
+  capacity-time .product-selectd-main .capacity-product .title {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: normal;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-product .title {
+      font-size: 14px;
+    }
+  }
+  capacity-time .product-selectd-main .capacity-product .power {
+    font-size: 11px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-selectd-main .capacity-product .power {
+      font-size: 12px;
+    }
+  }
+  capacity-time .product-add-power {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    border-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(229, 229, 229, 1);
+    border-color: rgba(229, 229, 229, var(--tw-border-opacity, 1));
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 16px;
+  }
+  capacity-time .product-add-power .left {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  capacity-time .product-add-power .left .label {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  capacity-time .product-add-power .left .quantity-control {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    align-items: center;
+    gap: 0px;
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-btn {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    align-items: center;
+    justify-content: center;
+    --tw-bg-opacity: 1;
+    background-color: rgba(245, 245, 245, 1);
+    background-color: rgba(245, 245, 245, var(--tw-bg-opacity, 1));
+    font-size: 16px;
+    border: 1px solid #e5e5e5;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-btn:hover {
+    border-color: rgba(0, 0, 0, 0.2);
+    --tw-bg-opacity: 1;
+    background-color: rgba(238, 238, 238, 1);
+    background-color: rgba(238, 238, 238, var(--tw-bg-opacity, 1));
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-btn:active {
+    --tw-bg-opacity: 1;
+    background-color: rgba(221, 221, 221, 1);
+    background-color: rgba(221, 221, 221, var(--tw-bg-opacity, 1));
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-minus {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-plus {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-value {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 32px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(229, 229, 229, 1);
+    border-color: rgba(229, 229, 229, var(--tw-border-opacity, 1));
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    font-size: 14px;
+    font-weight: 500;
+  }
+  capacity-time .product-add-power .left .quantity-control .qty-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  capacity-time .product-add-power .right img {
+    height: 48px;
+    width: 48px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  @media (min-width: 768px) {
+    capacity-time .product-add-power .right img {
+      height: 80px;
+      width: 80px;
+    }
+  }
+  capacity-time .product-add-power .right {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    text-align: center;
+  }
+  capacity-time .product-add-power .right .title {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: normal;
+  }
+  capacity-time .product-add-power .right .power {
+    font-size: 11px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+  capacity-time .product-add-btn {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    border-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(229, 229, 229, 1);
+    border-color: rgba(229, 229, 229, var(--tw-border-opacity, 1));
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+  }
+  capacity-time .product-add-btn button {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-style: none;
+    background-color: var(--add-cart-btn-bg);
+    color: var(--add-cart-btn-text);
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    text-align: center;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+  capacity-time .product-add-btn button:hover {
+    opacity: 0.85;
+  }
+  capacity-time .product-add-btn button svg {
+    width: 20px;
+    height: 20px;
+  }
+  capacity-time .power-item--add {
+    border-style: dashed;
+    cursor: pointer;
+    justify-content: center;
+  }
+  capacity-time .power-item--add:hover {
+    border-color: var(--power-item-active-border);
+  }
+  capacity-time .power-item__add-icon {
+    width: 32px;
+    height: 32px;
+    color: #999;
+  }
+  capacity-time .power-item--add:hover .power-item__add-icon {
+    color: var(--power-item-active-border);
+  }
+  capacity-time .custom-device-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.4);
+    align-items: center;
+    justify-content: center;
+  }
+  capacity-time .custom-device-overlay.open {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  capacity-time .custom-device-dialog {
+    width: 90%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 8px;
+    /* 预设设备下拉选项为绝对定位，需允许溢出弹窗 */
+    overflow: visible;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  }
+  capacity-time .custom-device-dialog__header {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+  }
+  capacity-time .custom-device-dialog__title {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  capacity-time .custom-device-dialog__close {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #999;
+    padding: 0;
+    line-height: 1;
+  }
+  capacity-time .custom-device-dialog__close:hover {
+    color: #333;
+  }
+  capacity-time .custom-device-dialog__body {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+  }
+  capacity-time .custom-device-dialog__confirm {
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background-color: var(--power-item-active-border);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  capacity-time .custom-device-dialog__confirm:hover {
+    opacity: 0.85;
+  }
+  capacity-time .custom-device-item {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    font-size: 12px;
+    background: var(--power-item-active-bg);
+    border: 1px solid var(--power-item-active-border);
+    border-radius: 4px;
+  }
+  capacity-time .custom-device-item .remove {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1;
+    opacity: 0.5;
+  }
+  capacity-time .custom-device-item .remove:hover {
+    opacity: 1;
+  }
+{% endstyle %}
+
+{% assign product_blocks = section.blocks | where: 'type', 'product' %}
+
+{%- comment -%}
+  当前默认主产品是否在后台配置了 Add More Power 选项：
+  未配置的产品不显示 Add More Power 模块
+{%- endcomment -%}
+{% assign initial_product = product_blocks[0].settings.product %}
+{% assign has_add_power = false %}
+{% for entry in section.settings.add_power_entries %}
+  {% if initial_product != blank %}
+    {% for ap_product in entry.main_products.value %}
+      {% if ap_product == initial_product %}
+        {% assign has_add_power = true %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if has_add_power %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
+<capacity-time
+  class="capacity-time{% if section.settings.box_class != blank %} {{ section.settings.box_class }}{% endif %}"
+  style="
+    --bg-color: {{ section.settings.bg_color }};
+    --pc-padding-top: {{ section.settings.padding_top }}px;
+    --pc-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --mob-padding-top: {{ section.settings.padding_top_M }}px;
+    --mob-padding-bottom: {{ section.settings.padding_bottom_M }}px;
+    --section-title: {{ section.settings.section_title_color }};
+    --section-desc: {{ section.settings.section_desc_color }};
+    --power-item-bg: {{ section.settings.power_item_bg }};
+    --power-item-active-bg: {{ section.settings.power_item_active_bg }};
+    --power-item-border: {{ section.settings.power_item_border }};
+    --power-item-active-border: {{ section.settings.power_item_active_border }};
+    --power-time-color: {{ section.settings.power_time_color }};
+    --overload-color: {{ section.settings.overload_color }};
+    --add-cart-btn-bg: {{ section.settings.add_cart_btn_bg }};
+    --add-cart-btn-text: {{ section.settings.add_cart_btn_text }};
+  "
+  {% if section.settings.box_id != blank %}
+    id="{{ section.settings.box_id }}"
+  {% endif %}
+>
+  <div class="{{ section.settings.section_width }}">
+    <div class="capacity-time__heading">
+      {% if section.settings.heading_title != blank %}
+        <h2 class="title">{{ section.settings.heading_title }}</h2>
+      {% endif %}
+      {% if section.settings.heading_desc != blank %}
+        <div class="desc">{{ section.settings.heading_desc }}</div>
+      {% endif %}
+    </div>
+
+    <div class="capacity-time__wrapper">
+      <div class="capacity-time__left">
+        <div class="capacity-time__tabs">
+          <div class="wrapper">
+            {% if section.settings.runtime_devices != blank %}
+              <div class="item active">Runtime</div>
+            {% endif %}
+            {% if section.settings.backup_devices != blank %}
+              <div class="item{% if section.settings.runtime_devices == blank %} active{% endif %}">Backup Time</div>
+            {% endif %}
+          </div>
+          <div class="operate">
+            <button class="nav-btn nav-prev" aria-label="Previous">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button class="nav-btn nav-next" aria-label="Next">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+        {% if section.settings.runtime_devices != blank %}
+          <div class="capacity-time__main swiper">
+            <div class="swiper-wrapper">
+              {% for entry in section.settings.runtime_devices %}
+                <div class="swiper-slide">
+                  <div
+                    class="power-item"
+                    data-watt="{{ entry.watt.value }}"
+                  >
+                    {% if entry.image.value != blank %}
+                      {{ entry.image.value | image_url: width: 200 | image_tag: loading: 'lazy' }}
+                    {% endif %}
+                    <div class="title">{{ entry.title.value }}</div>
+                    <div class="power">{{ entry.power.value }}</div>
+                    {% if entry.floating_value.value != blank %}
+                      <div class="power-value">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="10"
+                          height="10"
+                          viewBox="0 0 10 10"
+                          fill="none"
+                          class="jsx-602544524 absolute right-[7px] top-[7px]"
+                        >
+                          <circle cx="5" cy="5" r="5" fill="#D8D8D8" class="jsx-602544524"></circle>
+                          <path
+                              d="M4.56004 6.06411C4.51737 5.84544 4.52537 5.64811 4.58404 5.47211C4.64804 5.29611 4.74137 5.13878 4.86404 5.00011C4.99204 4.85611 5.13071 4.72544 5.28004 4.60811C5.43471 4.48544 5.58137 4.36544 5.72004 4.24811C5.85871 4.13078 5.97337 4.01078 6.06404 3.88811C6.15471 3.76011 6.20004 3.62144 6.20004 3.47211C6.20004 3.28544 6.15471 3.12011 6.06404 2.97611C5.97337 2.83211 5.84004 2.72011 5.66404 2.64011C5.48804 2.55478 5.26137 2.51211 4.98404 2.51211C4.71204 2.51211 4.44804 2.57344 4.19204 2.69611C3.94137 2.81344 3.70137 2.99478 3.47204 3.24011L3.04004 2.84011C3.30671 2.55744 3.60271 2.33344 3.92804 2.16811C4.25337 1.99744 4.63204 1.91211 5.06404 1.91211C5.44271 1.91211 5.76804 1.97344 6.04004 2.09611C6.31737 2.21878 6.53071 2.39211 6.68004 2.61611C6.83471 2.83478 6.91204 3.09878 6.91204 3.40811C6.91204 3.61078 6.86671 3.78944 6.77604 3.94411C6.68537 4.09878 6.56804 4.24011 6.42404 4.36811C6.28537 4.49611 6.13871 4.62144 5.98404 4.74411C5.82937 4.86144 5.68537 4.98411 5.55204 5.11211C5.42404 5.24011 5.32537 5.38144 5.25604 5.53611C5.19204 5.69078 5.17871 5.86678 5.21604 6.06411H4.56004ZM4.90404 8.04011C4.76004 8.04011 4.63737 7.99211 4.53604 7.89611C4.43471 7.80011 4.38404 7.67211 4.38404 7.51211C4.38404 7.35211 4.43471 7.22411 4.53604 7.12811C4.63737 7.02678 4.76004 6.97611 4.90404 6.97611C5.04271 6.97611 5.16271 7.02678 5.26404 7.12811C5.36537 7.22411 5.41604 7.35211 5.41604 7.51211C5.41604 7.67211 5.36537 7.80011 5.26404 7.89611C5.16271 7.99211 5.04271 8.04011 4.90404 8.04011Z"
+                              fill="white" class="jsx-602544524"></path>
+                        </svg>
+                        <div class="floating">{{ entry.floating_value.value }}</div>
+                      </div>
+                    {% endif %}
+                  </div>
+                </div>
+              {% endfor %}
+              {% if section.settings.custom_devices != blank %}
+                <div class="swiper-slide">
+                  <div class="power-item power-item--add" data-watt="0">
+                    <svg
+                      class="power-item__add-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    <div class="title">Add Custom</div>
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+            {% if section.settings.runtime_desc != blank %}
+              <div class="capacity-time__desc">{{ section.settings.runtime_desc }}</div>
+            {% endif %}
+          </div>
+        {% endif %}
+        {% if section.settings.backup_devices != blank %}
+          <div class="capacity-time__main swiper{% if section.settings.runtime_devices != blank %} hidden{% endif %}">
+            <div class="swiper-wrapper">
+              {% for entry in section.settings.backup_devices %}
+                <div class="swiper-slide">
+                  <div
+                    class="power-item"
+                    data-watt="{{ entry.watt.value }}"
+                    data-hours="{{ entry.hours.value | default: 1 }}"
+                  >
+                    {% if entry.image.value != blank %}
+                      {{ entry.image.value | image_url: width: 200 | image_tag: loading: 'lazy' }}
+                    {% endif %}
+                    <div class="title">{{ entry.title.value }}</div>
+                    <div class="power">{{ entry.power.value }}</div>
+                    {% if entry.floating_value.value != blank %}
+                      <div class="power-value">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="10"
+                          height="10"
+                          viewBox="0 0 10 10"
+                          fill="none"
+                          class="jsx-602544524 absolute right-[7px] top-[7px]"
+                        >
+                          <circle cx="5" cy="5" r="5" fill="#D8D8D8" class="jsx-602544524"></circle>
+                          <path
+                              d="M4.56004 6.06411C4.51737 5.84544 4.52537 5.64811 4.58404 5.47211C4.64804 5.29611 4.74137 5.13878 4.86404 5.00011C4.99204 4.85611 5.13071 4.72544 5.28004 4.60811C5.43471 4.48544 5.58137 4.36544 5.72004 4.24811C5.85871 4.13078 5.97337 4.01078 6.06404 3.88811C6.15471 3.76011 6.20004 3.62144 6.20004 3.47211C6.20004 3.28544 6.15471 3.12011 6.06404 2.97611C5.97337 2.83211 5.84004 2.72011 5.66404 2.64011C5.48804 2.55478 5.26137 2.51211 4.98404 2.51211C4.71204 2.51211 4.44804 2.57344 4.19204 2.69611C3.94137 2.81344 3.70137 2.99478 3.47204 3.24011L3.04004 2.84011C3.30671 2.55744 3.60271 2.33344 3.92804 2.16811C4.25337 1.99744 4.63204 1.91211 5.06404 1.91211C5.44271 1.91211 5.76804 1.97344 6.04004 2.09611C6.31737 2.21878 6.53071 2.39211 6.68004 2.61611C6.83471 2.83478 6.91204 3.09878 6.91204 3.40811C6.91204 3.61078 6.86671 3.78944 6.77604 3.94411C6.68537 4.09878 6.56804 4.24011 6.42404 4.36811C6.28537 4.49611 6.13871 4.62144 5.98404 4.74411C5.82937 4.86144 5.68537 4.98411 5.55204 5.11211C5.42404 5.24011 5.32537 5.38144 5.25604 5.53611C5.19204 5.69078 5.17871 5.86678 5.21604 6.06411H4.56004ZM4.90404 8.04011C4.76004 8.04011 4.63737 7.99211 4.53604 7.89611C4.43471 7.80011 4.38404 7.67211 4.38404 7.51211C4.38404 7.35211 4.43471 7.22411 4.53604 7.12811C4.63737 7.02678 4.76004 6.97611 4.90404 6.97611C5.04271 6.97611 5.16271 7.02678 5.26404 7.12811C5.36537 7.22411 5.41604 7.35211 5.41604 7.51211C5.41604 7.67211 5.36537 7.80011 5.26404 7.89611C5.16271 7.99211 5.04271 8.04011 4.90404 8.04011Z"
+                              fill="white" class="jsx-602544524"></path>
+                        </svg>
+                        <div class="floating">{{ entry.floating_value.value }}</div>
+                      </div>
+                    {% endif %}
+                  </div>
+                </div>
+              {% endfor %}
+              {% if section.settings.custom_devices != blank %}
+                <div class="swiper-slide">
+                  <div class="power-item power-item--add" data-watt="0">
+                    <svg
+                      class="power-item__add-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    <div class="title">Add Custom</div>
+                  </div>
+                </div>
+              {% endif %}
+            </div>
+            {% if section.settings.backup_desc != blank %}
+              <div class="capacity-time__desc">{{ section.settings.backup_desc }}</div>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+      <div class="capacity-time__right">
+        {% if product_blocks.size > 0 %}
+          <div class="product-select">
+            <div class="product-select-label">
+              <span>{{ product_blocks[0].settings.title }}</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="8"
+                viewBox="0 0 12 8"
+                fill="none"
+                class="jsx-dab019a89cb44518"
+              >
+                <path d="M1 1L6 7L11 1" stroke="black" stroke-linecap="square"
+                    class="jsx-dab019a89cb44518"></path>
+              </svg>
+            </div>
+            <div class="product-select-options">
+              {% for block in product_blocks %}
+                {%- liquid
+                  assign block_product = block.settings.product
+                  assign block_variant_id = ''
+                  if block_product != blank
+                    assign block_variant = block_product.selected_or_first_available_variant
+                    assign block_variant_id = block_variant.id
+                  endif
+                -%}
+                <div
+                  class="product-select-item{% if forloop.first %} active{% endif %}"
+                  data-capacity-wh="{{ block.settings.capacity_wh }}"
+                  data-main-product-id="{% if block_product != blank %}{{ block_product.id }}{% endif %}"
+                  data-variant-id="{{ block_variant_id }}"
+                  {{ block.shopify_attributes }}
+                >
+                  {% if block.settings.image != blank %}
+                    {{ block.settings.image | image_url: width: 200 | image_tag: loading: 'lazy' }}
+                  {% endif %}
+                  <div class="title">{{ block.settings.title }}</div>
+                  <div class="power">{{ block.settings.power }}</div>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+          <div class="product-selectd-main">
+            <div class="capacity-info">
+              <div class="overload hidden">{{ section.settings.overload_message }}</div>
+              <div class="selected">0 Appliances Selected</div>
+              <div class="run-time">
+                <div class="label">Approximate Run Time:</div>
+                <div class="value">--</div>
+              </div>
+            </div>
+            <div
+              class="capacity-product"
+              data-capacity-wh="{{ product_blocks[0].settings.capacity_wh }}"
+            >
+              {% if product_blocks[0].settings.image != blank %}
+                {{ product_blocks[0].settings.image | image_url: width: 200 | image_tag: loading: 'lazy' }}
+              {% endif %}
+              <div class="title">{{ product_blocks[0].settings.title }}</div>
+              <div class="power">{{ product_blocks[0].settings.power }}</div>
+            </div>
+          </div>
+        {% endif %}
+        <div class="product-add-power{% unless has_add_power %} hidden{% endunless %}">
+          <div class="left">
+            <div class="label">{{ section.settings.add_power_label }}</div>
+            <div class="product-select add-power-select-wrap hidden">
+              <div class="product-select-label">
+                <span></span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="8"
+                  viewBox="0 0 12 8"
+                  fill="none"
+                >
+                  <path d="M1 1L6 7L11 1" stroke="black" stroke-linecap="square"></path>
+                </svg>
+              </div>
+              <div class="product-select-options add-power-options"></div>
+            </div>
+            <div class="quantity-control">
+              <button class="qty-btn qty-minus" aria-label="Decrease quantity">-</button>
+              <span class="qty-value">0</span>
+              <button class="qty-btn qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <div class="right">
+            <img class="hidden" alt="" loading="lazy">
+            <div class="title"></div>
+            <div class="power"></div>
+          </div>
+        </div>
+        <div class="product-add-btn">
+          <button class="add-to-cart-btn" type="button">
+            <span>Add to Cart</span>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </button>
+        </div>
+    </div>
+  </div>
+  {% if section.settings.add_power_entries != blank %}
+    <script type="application/json" class="add-power-data">
+[
+{%- for entry in section.settings.add_power_entries -%}
+  {%- liquid
+    assign ap_product = entry.product.value
+    assign ap_variant_id = ''
+    if ap_product != blank
+      assign ap_variant = ap_product.selected_or_first_available_variant
+      assign ap_variant_id = ap_variant.id
+    endif
+  -%}
+  {"mainProductIds":[{%- for ap_p in entry.main_products.value -%}{{ ap_p.id }}{% unless forloop.last %},{% endunless %}{%- endfor -%}],"variantId":{% if ap_variant_id != blank %}{{ ap_variant_id }}{% else %}null{% endif %},"title":{{ entry.title.value | json }},"power":{{ entry.power.value | json }},"capacityWh":{{ entry.capacity_wh.value | default: 0 | json }},"image":{{ entry.image.value | image_url: width: 200 | json }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
+    </script>
+  {% endif %}
+  <div class="custom-device-overlay">
+    <div class="custom-device-dialog">
+      <div class="custom-device-dialog__header">
+        <span class="custom-device-dialog__title">Add Custom Device</span>
+        <button type="button" class="custom-device-dialog__close">&times;</button>
+      </div>
+      <div class="custom-device-dialog__body">
+        {% if section.settings.custom_devices != blank %}
+          <div class="product-select custom-device-select">
+            <div class="product-select-label">
+              <span>{{ section.settings.custom_devices.first.title.value }}</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="8"
+                viewBox="0 0 12 8"
+                fill="none"
+              >
+                <path d="M1 1L6 7L11 1" stroke="black" stroke-linecap="square"></path>
+              </svg>
+            </div>
+            <div class="product-select-options">
+              {% for entry in section.settings.custom_devices %}
+                <div
+                  class="product-select-item"
+                  data-name="{{ entry.title.value }}"
+                  data-watt="{{ entry.watt.value }}"
+                  data-hours="{{ entry.hours.value | default: 1 }}"
+                  data-scope="{{ entry.scope.value }}"
+                  data-power="{{ entry.power.value }}"
+                >
+                  {% if entry.image.value != blank %}
+                    {{ entry.image.value | image_url: width: 200 | image_tag: loading: 'lazy' }}
+                  {% endif %}
+                  <div class="title">{{ entry.title.value }}</div>
+                  <div class="power">{% if entry.power.value != blank %}{{ entry.power.value }}{% else %}{{ entry.watt.value }}W{% endif %}</div>
+                </div>
+              {% endfor %}
+            </div>
+          </div>
+          <button type="button" class="custom-device-dialog__confirm">Confirm</button>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</capacity-time>
+
+
+
+
+
+
+
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.customElements.get('capacity-time')) return;
+
+      window.customElements.define(
+        'capacity-time',
+        class extends HTMLElement {
+          constructor() {
+            super();
+          }
+          connectedCallback() {
+            if (document.readyState === 'loading') {
+              window.addEventListener('DOMContentLoaded', () => this.init());
+            } else {
+              this.init();
+            }
+          }
+          init() {
+            const _this = this;
+
+            // 非首个 swiper 默认隐藏
+            const swipers = this.querySelectorAll('.capacity-time__main');
+            swipers.forEach((el, i) => {
+              if (i > 0) el.classList.add('hidden');
+            });
+
+            let activeIndex = 0;
+            const swiperInstances = [];
+            swipers.forEach((el) => {
+              const sw = new Swiper(el, {
+                slidesPerView: 3,
+                slidesPerGroup: 3,
+                grid: { rows: 2, fill: 'row' },
+                spaceBetween: 8,
+                watchOverflow: true,
+                observer: true,
+                observeParents: true,
+                breakpoints: {
+                  1024: {
+                    slidesPerView: 5,
+                    slidesPerGroup: 5,
+                    grid: { rows: 2, fill: 'row' },
+                    spaceBetween: 8,
+                  },
+                  1440: {
+                    slidesPerView: 6,
+                    slidesPerGroup: 6,
+                    grid: { rows: 2, fill: 'row' },
+                    spaceBetween: 8,
+                  },
+                },
+              });
+              swiperInstances.push(sw);
+            });
+
+            // Tab 切换
+            const tabs = this.querySelectorAll('.capacity-time__tabs .item');
+            const tabWrapper = this.querySelector('.capacity-time__tabs .wrapper');
+
+            tabs.forEach((tab, index) => {
+              tab.addEventListener('click', () => {
+                tabs.forEach((t) => t.classList.remove('active'));
+                tab.classList.add('active');
+                activeIndex = index;
+
+                swipers.forEach((el, i) => {
+                  el.classList.toggle('hidden', i !== index);
+                });
+
+                // 切换后更新 swiper 尺寸
+                if (swiperInstances[index]) {
+                  swiperInstances[index].update();
+                }
+
+                // 切换 tab 时更新 Run Time 文案 + 按钮状态
+                updateDisplay();
+                updateNavButtons();
+              });
+            });
+
+            // 导航按钮
+            const prevBtn = this.querySelector('.nav-prev');
+            const nextBtn = this.querySelector('.nav-next');
+
+            // 根据当前 swiper 状态切换按钮显隐（CSS 处理样式）
+            function updateNavButtons() {
+              const sw = swiperInstances[activeIndex];
+              if (!prevBtn || !nextBtn || !sw) return;
+              const locked = sw.isLocked;
+              prevBtn.classList.toggle('hidden', locked);
+              nextBtn.classList.toggle('hidden', locked);
+              prevBtn.classList.toggle('swiper-button-disabled', !locked && sw.isBeginning);
+              nextBtn.classList.toggle('swiper-button-disabled', !locked && sw.isEnd);
+            }
+
+            // 监听滑动/尺寸变化，实时刷新按钮状态
+            swiperInstances.forEach((sw) => {
+              sw.on('slideChange resize observerUpdate', () => {
+                if (swiperInstances[activeIndex] === sw) updateNavButtons();
+              });
+            });
+
+            if (prevBtn && nextBtn) {
+              prevBtn.addEventListener('click', () => {
+                if (swiperInstances[activeIndex]) {
+                  swiperInstances[activeIndex].slidePrev();
+                }
+              });
+              nextBtn.addEventListener('click', () => {
+                if (swiperInstances[activeIndex]) {
+                  swiperInstances[activeIndex].slideNext();
+                }
+              });
+            }
+
+            // 默认激活第一个
+            if (tabs.length > 0) {
+              tabs[0].classList.add('active');
+            }
+
+            // === 计算逻辑 ===
+            const select = this.querySelector('.product-select');
+            const capacityInfoSelected = this.querySelector('.capacity-info .selected');
+            const capacityInfoValue = this.querySelector('.capacity-info .run-time .value');
+            const capacityInfoLabel = this.querySelector('.capacity-info .run-time .label');
+            const capacityOverload = this.querySelector('.capacity-info .overload');
+            const capacityProduct = this.querySelector('.capacity-product');
+
+            const addPowerImg = this.querySelector('.product-add-power .right img');
+            const addPowerTitle = this.querySelector('.product-add-power .right .title');
+            const addPowerPower = this.querySelector('.product-add-power .right .power');
+            const addPowerCard = this.querySelector('.product-add-power');
+            const addPowerSelectWrap = this.querySelector('.add-power-select-wrap');
+            const addPowerSelectLabel = addPowerSelectWrap
+              ? addPowerSelectWrap.querySelector('.product-select-label')
+              : null;
+            const addPowerSelectLabelSpan = addPowerSelectLabel ? addPowerSelectLabel.querySelector('span') : null;
+            const addPowerSelectOptions = this.querySelector('.add-power-options');
+            const addPowerDataEl = this.querySelector('.add-power-data');
+            let addPowerOptions = []; // 后台配置的全部 Add More Power 选项
+            try {
+              addPowerOptions = JSON.parse((addPowerDataEl && addPowerDataEl.textContent) || '[]');
+            } catch (e) {
+              addPowerOptions = [];
+            }
+            const addToCartBtn = this.querySelector('.add-to-cart-btn');
+            let productCapacityWh = 0; // 主产品电池容量(Wh)，主产品固定 1 台
+            let addPowerQty = 0; // Add More Power 数量，默认 0
+            let currentAddPower = null; // 当前选中的 Add More Power 选项
+            let selectedWatt = 0; // Runtime: 已选电器瓦数总和
+            let selectedDailyWh = 0; // Backup Time: 已选电器每日耗电量总和 (W × Hr)
+            let selectedCount = 0;
+            let currentVariantId = ''; // 当前选中产品的 variant ID
+            let customDevices = []; // [{name, watt, hours}] 自定义设备
+
+            // Add More Power 额外容量(Wh) = 单个 Power 容量(Wh) × Power 数量
+            function getAddPowerWh() {
+              if (!currentAddPower || addPowerQty <= 0) return 0;
+              return parseFloat(currentAddPower.capacityWh || 0) * addPowerQty;
+            }
+
+            // 总电池容量(Wh) = 主产品容量(Wh) + Add More Power 容量(Wh) × 数量
+            function getProductTotalWh() {
+              return productCapacityWh + getAddPowerWh();
+            }
+
+            // 读取 data-watt 属性值
+            function getWatt(el) {
+              const val = el?.dataset?.watt;
+              return val ? parseFloat(val) : 0;
+            }
+
+            // 读取设备每日耗电量 = 瓦数 × 每日使用时长
+            function getDailyWh(el) {
+              const watt = parseFloat(el?.dataset?.watt || 0);
+              const hours = parseFloat(el?.dataset?.hours || 0);
+              return watt * hours;
+            }
+
+            // 数量加减控件
+            const qtyMinus = this.querySelector('.qty-minus');
+            const qtyPlus = this.querySelector('.qty-plus');
+            const qtyValue = this.querySelector('.qty-value');
+
+            function updateQtyDisplay() {
+              if (qtyValue) qtyValue.textContent = addPowerQty;
+              if (qtyMinus) qtyMinus.disabled = addPowerQty <= 0;
+            }
+
+            // Add More Power 数量加减：默认 0，每 +1 增加 1 个，最少为 0
+            if (qtyMinus) {
+              qtyMinus.addEventListener('click', () => {
+                if (addPowerQty > 0) {
+                  addPowerQty--;
+                  updateQtyDisplay();
+                  updateDisplay();
+                }
+              });
+            }
+
+            if (qtyPlus) {
+              qtyPlus.addEventListener('click', () => {
+                addPowerQty++;
+                updateQtyDisplay();
+                updateDisplay();
+              });
+            }
+
+            // === Add More Power ===
+            // 根据主产品 ID 加载其 Add More Power 配置；后台未配置的产品隐藏整个模块
+            function updateAddPowerOptions(mainProductId) {
+              const options = addPowerOptions.filter((o) =>
+                (o.mainProductIds || []).some((id) => String(id) === String(mainProductId))
+              );
+              addPowerQty = 0;
+              currentAddPower = null;
+              updateQtyDisplay();
+
+              if (options.length === 0) {
+                if (addPowerCard) addPowerCard.classList.add('hidden');
+                return;
+              }
+              if (addPowerCard) addPowerCard.classList.remove('hidden');
+
+              // 同一主产品配置了多个 Power 时展示下拉选择，仅 1 个时直接展示
+              if (addPowerSelectWrap && addPowerSelectOptions) {
+                if (options.length > 1) {
+                  addPowerSelectWrap.classList.remove('hidden');
+                  addPowerSelectOptions.innerHTML = '';
+                  const optionEls = [];
+                  options.forEach((opt) => {
+                    const item = document.createElement('div');
+                    item.className = 'product-select-item';
+                    if (opt.image) {
+                      const img = document.createElement('img');
+                      img.src = opt.image;
+                      img.alt = opt.title || '';
+                      img.loading = 'lazy';
+                      item.appendChild(img);
+                    }
+                    const title = document.createElement('div');
+                    title.className = 'title';
+                    title.textContent = opt.title || '';
+                    const power = document.createElement('div');
+                    power.className = 'power';
+                    power.textContent = opt.power || '';
+                    item.appendChild(title);
+                    item.appendChild(power);
+                    item.addEventListener('click', (e) => {
+                      e.stopPropagation();
+                      selectAddPower(opt, item);
+                      addPowerSelectWrap.classList.remove('open');
+                    });
+                    addPowerSelectOptions.appendChild(item);
+                    optionEls.push(item);
+                  });
+                  selectAddPower(options[0], optionEls[0]);
+                } else {
+                  addPowerSelectWrap.classList.add('hidden');
+                  selectAddPower(options[0], null);
+                }
+              }
+            }
+
+            // 选中某个 Add More Power 选项，同步右侧展示与容量计算
+            function selectAddPower(opt, itemEl) {
+              currentAddPower = opt;
+              if (addPowerImg) {
+                if (opt.image) {
+                  addPowerImg.src = opt.image;
+                  addPowerImg.classList.remove('hidden');
+                } else {
+                  addPowerImg.classList.add('hidden');
+                }
+              }
+              if (addPowerTitle) addPowerTitle.textContent = opt.title || '';
+              if (addPowerPower) addPowerPower.textContent = opt.power || '';
+              if (addPowerSelectLabelSpan) addPowerSelectLabelSpan.textContent = opt.title || '';
+              if (addPowerSelectOptions) {
+                addPowerSelectOptions
+                  .querySelectorAll('.product-select-item')
+                  .forEach((i) => i.classList.remove('active'));
+                if (itemEl) itemEl.classList.add('active');
+              }
+              updateDisplay();
+            }
+
+            // Power 下拉展开/收起
+            if (addPowerSelectLabel) {
+              addPowerSelectLabel.addEventListener('click', (e) => {
+                e.stopPropagation();
+                addPowerSelectWrap.classList.toggle('open');
+              });
+            }
+
+            // 更新显示
+            function updateDisplay() {
+              // 负载过高提示：已选设备总功率超过产品电池容量时显示
+              const productTotalWh = getProductTotalWh();
+              const overloaded = productTotalWh > 0 && selectedWatt > productTotalWh;
+              if (capacityOverload) {
+                capacityOverload.classList.toggle('hidden', !overloaded);
+              }
+
+              // 更新选中数量
+              if (capacityInfoSelected) {
+                capacityInfoSelected.textContent = selectedCount + ' Appliances Selected';
+              }
+
+              // 根据 tab 更新 Run Time / Backup Time 标签
+              if (activeIndex === 0) {
+                if (capacityInfoLabel) capacityInfoLabel.textContent = 'Approximate Run Time:';
+              } else {
+                if (capacityInfoLabel) capacityInfoLabel.textContent = 'Approximate Backup Time:';
+              }
+
+              // 没选电器时显示 --
+              if (selectedCount === 0) {
+                if (capacityInfoValue) capacityInfoValue.textContent = '--';
+                return;
+              }
+
+              // 负载过高时不计算运行时间
+              if (overloaded) {
+                if (capacityInfoValue) capacityInfoValue.textContent = '--';
+                return;
+              }
+
+              const totalWh = getProductTotalWh();
+              let resultText = '0';
+              if (activeIndex === 0) {
+                // Runtime: 运行时间（小时）= 产品电池容量（Wh）× 0.85 ÷ 所有已选设备总功率（W）
+                if (totalWh > 0 && selectedWatt > 0) {
+                  const hours = (totalWh * 0.85) / selectedWatt;
+                  resultText = hours >= 10 ? Math.round(hours) + ' Hrs' : hours.toFixed(1) + ' Hrs';
+                } else {
+                  resultText = '0 Hrs';
+                }
+              } else {
+                // Backup Time: 可使用天数 = 产品电池容量（Wh）× 0.85 ÷ 每日总耗电量（Wh/Day）
+                if (totalWh > 0 && selectedDailyWh > 0) {
+                  const days = (totalWh * 0.85) / selectedDailyWh;
+                  if (days >= 7) {
+                    resultText = '7 DAYS+';
+                  } else {
+                    resultText = days >= 10 ? Math.round(days) + ' Days' : days.toFixed(1) + ' Days';
+                  }
+                } else {
+                  resultText = '0 Days';
+                }
+              }
+              if (capacityInfoValue) capacityInfoValue.textContent = resultText;
+            }
+
+            // 重置所有 power-item 选中状态
+            function resetAllSelections() {
+              const allPowerItems = _this.querySelectorAll('.power-item');
+              allPowerItems.forEach((el) => el.classList.remove('selected'));
+              // 移除所有动态创建的自定义设备 DOM
+              _this.querySelectorAll('.swiper-slide').forEach(function (slide) {
+                if (slide.querySelector('.custom-device-remove')) slide.remove();
+              });
+              selectedWatt = 0;
+              selectedDailyWh = 0;
+              selectedCount = 0;
+              customDevices = [];
+              updateDisplay();
+            }
+
+            // 同步右侧产品展示
+            function syncProductDisplay(item) {
+              if (!capacityProduct) return;
+              const title = item.querySelector('.title')?.textContent || '';
+              const powerText = item.querySelector('.power')?.textContent || '';
+              const img = item.querySelector('img')?.cloneNode(true);
+              const cpImg = capacityProduct.querySelector('img');
+              const cpTitle = capacityProduct.querySelector('.title');
+              const cpPower = capacityProduct.querySelector('.power');
+              if (cpImg && img) {
+                cpImg.src = img.src;
+              }
+              if (cpTitle) cpTitle.textContent = title;
+              if (cpPower) cpPower.textContent = powerText;
+              // 同步 data-capacity-wh 属性
+              capacityProduct.dataset.capacityWh = item.dataset.capacityWh;
+              // 同步 variant ID
+              currentVariantId = item.dataset.variantId || '';
+              updateAddToCartButton();
+            }
+
+            // 更新 Add to Cart 按钮状态
+            function updateAddToCartButton() {
+              if (!addToCartBtn) return;
+              if (currentVariantId) {
+                addToCartBtn.disabled = false;
+              } else {
+                addToCartBtn.disabled = true;
+              }
+            }
+
+            // product-select 下拉
+            if (select) {
+              const label = select.querySelector('.product-select-label');
+              const items = select.querySelectorAll('.product-select-item');
+
+              // 点击 label 展开/收起
+              label.addEventListener('click', (e) => {
+                e.stopPropagation();
+                select.classList.toggle('open');
+              });
+
+              // 点击选项
+              items.forEach((item) => {
+                item.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  const title = item.querySelector('.title')?.textContent || '';
+                  const labelSpan = label.querySelector('span');
+                  if (labelSpan) labelSpan.textContent = title;
+                  items.forEach((i) => i.classList.remove('active'));
+                  item.classList.add('active');
+                  select.classList.remove('open');
+
+                  // 从 data 属性读取产品电池容量
+                  productCapacityWh = parseFloat(item?.dataset?.capacityWh || 0);
+                  syncProductDisplay(item);
+                  // 加载该产品的 Add More Power 配置（数量重置为 0）
+                  updateAddPowerOptions(item.dataset.mainProductId || '');
+                  // 重置电器选择
+                  resetAllSelections();
+                  updateDisplay();
+                });
+              });
+
+              // 点击外部关闭
+              document.addEventListener('click', (e) => {
+                if (!select.contains(e.target)) {
+                  select.classList.remove('open');
+                }
+                if (addPowerSelectWrap && !addPowerSelectWrap.contains(e.target)) {
+                  addPowerSelectWrap.classList.remove('open');
+                }
+              });
+
+              // 窗口缩放时关闭
+              window.addEventListener('resize', () => {
+                select.classList.remove('open');
+              });
+
+              // 默认选中第一个
+              if (items.length > 0) {
+                items[0].classList.add('active');
+                const firstTitle = items[0].querySelector('.title')?.textContent || '';
+                const labelSpan = label.querySelector('span');
+                if (labelSpan) labelSpan.textContent = firstTitle;
+                productCapacityWh = parseFloat(items[0]?.dataset?.capacityWh || 0);
+                syncProductDisplay(items[0]);
+                updateAddPowerOptions(items[0].dataset.mainProductId || '');
+              }
+            }
+
+            // power-item 点击切换选中（一次性事件委托）
+            const leftContainer = this.querySelector('.capacity-time__left');
+            if (leftContainer) {
+              leftContainer.addEventListener('click', (e) => {
+                const powerItem = e.target.closest('.power-item');
+                if (!powerItem) return;
+                // 确保是当前可见 swiper 内的
+                const visibleSwiper = powerItem.closest('.capacity-time__main:not(.hidden)');
+                if (!visibleSwiper) return;
+                // 排除添加卡（点击用于打开弹窗，不参与选中）与自定义设备区域
+                if (powerItem.classList.contains('power-item--add')) return;
+                if (powerItem.closest('.custom-device')) return;
+                powerItem.classList.toggle('selected');
+                const watt = getWatt(powerItem);
+                const dailyWh = getDailyWh(powerItem);
+                if (powerItem.classList.contains('selected')) {
+                  selectedWatt += watt;
+                  selectedDailyWh += dailyWh;
+                  selectedCount++;
+                } else {
+                  selectedWatt -= watt;
+                  selectedDailyWh -= dailyWh;
+                  selectedCount--;
+                }
+                updateDisplay();
+              });
+            }
+
+            // 自定义设备弹窗（后台配置的预设设备下拉选择）
+            const overlay = this.querySelector('.custom-device-overlay');
+            const dialogSelect = this.querySelector('.custom-device-select');
+            const dialogConfirm = this.querySelector('.custom-device-dialog__confirm');
+            const dialogClose = this.querySelector('.custom-device-dialog__close');
+            let activeAddTarget = null; // 当前点击的 + 卡片所在的 swiper-wrapper
+            const dialogOptions = dialogSelect ? Array.from(dialogSelect.querySelectorAll('.product-select-item')) : [];
+
+            function openDialog(targetWrapper) {
+              activeAddTarget = targetWrapper;
+              if (overlay) overlay.classList.add('open');
+              if (dialogSelect) dialogSelect.classList.remove('open');
+
+              // 按当前 tab 过滤可选项（scope 用英文 key，避免中文/空格差异）：
+              // runtime_only 仅 Runtime 可选；backup_only 仅 Backup Time 可选；both 或留空 两个 tab 都可选
+              let firstVisible = null;
+              dialogOptions.forEach((option) => {
+                const scope = option.dataset.scope || 'both';
+                const visible = activeIndex === 0 ? scope !== 'backup_only' : scope !== 'runtime_only';
+                option.classList.toggle('hidden', !visible);
+                option.classList.remove('active');
+                if (visible && !firstVisible) firstVisible = option;
+              });
+
+              // 默认选中第一个可见的预设设备
+              if (firstVisible) firstVisible.classList.add('active');
+              if (dialogSelect) {
+                const labelSpan = dialogSelect.querySelector('.product-select-label span');
+                if (labelSpan) {
+                  labelSpan.textContent = firstVisible ? firstVisible.querySelector('.title')?.textContent || '' : '';
+                }
+              }
+            }
+
+            function closeDialog() {
+              if (overlay) overlay.classList.remove('open');
+              activeAddTarget = null;
+            }
+
+            if (dialogClose) dialogClose.addEventListener('click', closeDialog);
+            if (overlay)
+              overlay.addEventListener('click', (e) => {
+                if (e.target === overlay) closeDialog();
+              });
+
+            // 预设设备下拉展开/收起与选项选择
+            if (dialogSelect) {
+              const dsLabel = dialogSelect.querySelector('.product-select-label');
+              dsLabel.addEventListener('click', (e) => {
+                e.stopPropagation();
+                dialogSelect.classList.toggle('open');
+              });
+              dialogOptions.forEach((option) => {
+                option.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  const title = option.querySelector('.title')?.textContent || '';
+                  const labelSpan = dialogSelect.querySelector('.product-select-label span');
+                  if (labelSpan) labelSpan.textContent = title;
+                  dialogOptions.forEach((o) => o.classList.remove('active'));
+                  option.classList.add('active');
+                  dialogSelect.classList.remove('open');
+                });
+              });
+            }
+
+            // 渲染单个自定义设备 DOM（imageSrc 为空时使用占位图标；powerText 为空时显示 瓦数W）
+            function createCustomDeviceEl(name, watt, hours, imageSrc, powerText) {
+              const slide = document.createElement('div');
+              slide.className = 'swiper-slide';
+              const iconHtml = imageSrc
+                ? '<img src="' + imageSrc + '" alt="' + name + '" loading="lazy">'
+                : '<svg class="power-item__add-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px;color:var(--power-item-active-border)">' +
+                  '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>' +
+                  '<circle cx="8.5" cy="8.5" r="1.5"/>' +
+                  '<polyline points="21 15 16 10 5 21"/>' +
+                  '</svg>';
+              slide.innerHTML =
+                '<div class="power-item selected" data-watt="' +
+                watt +
+                '" data-hours="' +
+                hours +
+                '">' +
+                iconHtml +
+                '<div class="title">' +
+                name +
+                '</div>' +
+                '<div class="power">' +
+                (powerText || watt + 'W') +
+                '</div>' +
+                '<span class="custom-device-remove" style="position:absolute;top:4px;right:6px;cursor:pointer;font-size:14px;line-height:1;opacity:0.5">&times;</span>' +
+                '</div>';
+              return slide;
+            }
+
+            if (dialogConfirm) {
+              dialogConfirm.addEventListener('click', () => {
+                const activeOption = dialogOptions.find((option) => option.classList.contains('active'));
+                if (!activeOption) return;
+                const name = activeOption.dataset.name || '';
+                const watt = parseFloat(activeOption.dataset.watt || 0);
+                const hours = activeIndex === 0 ? 0 : parseFloat(activeOption.dataset.hours || 0);
+                const imageSrc = activeOption.querySelector('img')?.src || '';
+                const powerText = activeOption.dataset.power || '';
+                if (!name || !watt || watt <= 0) return;
+                if (!activeAddTarget) return;
+
+                // 创建 DOM 并插入到 + 卡片之前
+                const newSlide = createCustomDeviceEl(name, watt, hours, imageSrc, powerText);
+                const addSlide = activeAddTarget.querySelector('.power-item--add')?.closest('.swiper-slide');
+                if (addSlide) {
+                  activeAddTarget.insertBefore(newSlide, addSlide);
+                } else {
+                  activeAddTarget.appendChild(newSlide);
+                }
+
+                // 更新计算
+                customDevices.push({ name: name, watt: watt, hours: hours });
+                selectedWatt += watt;
+                selectedDailyWh += watt * hours;
+                selectedCount++;
+                updateDisplay();
+
+                closeDialog();
+              });
+            }
+
+            // 点击 + 卡片打开弹窗
+            leftContainer.addEventListener('click', (e) => {
+              const addCard = e.target.closest('.power-item--add');
+              if (!addCard) return;
+              const wrapper = addCard.closest('.swiper-wrapper');
+              if (!wrapper) return;
+              openDialog(wrapper);
+            });
+
+            // 删除自定义设备（通过 event delegation）
+            leftContainer.addEventListener('click', (e) => {
+              const removeBtn = e.target.closest('.custom-device-remove');
+              if (!removeBtn) return;
+              const slide = removeBtn.closest('.swiper-slide');
+              if (!slide) return;
+              const powerItem = slide.querySelector('.power-item');
+              const watt = getWatt(powerItem);
+              const dailyWh = getDailyWh(powerItem);
+              const name = powerItem?.querySelector('.title')?.textContent || '';
+              const wasSelected = powerItem?.classList.contains('selected') || false;
+              slide.remove();
+              // 仅当卡片仍处于选中状态时才从统计中扣除，避免先取消选中再删除时重复扣减
+              if (wasSelected) {
+                selectedWatt -= watt;
+                selectedDailyWh -= dailyWh;
+                selectedCount--;
+              }
+              customDevices = customDevices.filter(function (d) {
+                return !(d.name === name && d.watt === watt);
+              });
+              updateDisplay();
+            });
+
+            // Add to Cart 按钮点击
+            if (addToCartBtn) {
+              addToCartBtn.addEventListener('click', async () => {
+                if (!currentVariantId) return;
+
+                // 禁用按钮，显示加载状态
+                addToCartBtn.disabled = true;
+                const originalText = addToCartBtn.innerHTML;
+                addToCartBtn.innerHTML = 'Adding...';
+
+                try {
+                  // 加购：主产品 1 台 + Add More Power（数量大于 0 时才加入）
+                  const cartItems = [{ id: currentVariantId, quantity: 1 }];
+                  if (currentAddPower && currentAddPower.variantId && addPowerQty > 0) {
+                    cartItems.push({ id: currentAddPower.variantId, quantity: addPowerQty });
+                  }
+                  const totalQty = cartItems.reduce((sum, line) => sum + line.quantity, 0);
+
+                  const response = await fetch('/cart/add.js', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                      items: cartItems,
+                      sections: 'cart-drawer-section',
+                    }),
+                  });
+
+                  if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.description || 'Failed to add to cart');
+                  }
+
+                  const cartData = await response.json();
+
+                  // 创建 deferred promise，供 CartItemsComponent 和 CartDrawer 使用
+                  let resolvePromise;
+                  const deferredPromise = new Promise((resolve) => {
+                    resolvePromise = resolve;
+                  });
+
+                  const cartEvent = new CustomEvent('shopify:cart:lines-update', { bubbles: true });
+                  Object.defineProperty(cartEvent, 'action', { value: 'add' });
+                  Object.defineProperty(cartEvent, 'promise', { value: deferredPromise });
+                  document.dispatchEvent(cartEvent);
+
+                  // 解析 promise，传递 sections HTML 给 CartItemsComponent 更新 DOM
+                  // CartDrawer 在 promise 完成后自动打开侧边栏
+                  resolvePromise({
+                    detail: {
+                      sections: cartData.sections || {},
+                      items: cartData.items || [],
+                      itemCount: cartData.item_count || totalQty,
+                    },
+                  });
+
+                  // fallback：直接打开 cart-drawer（auto-open 未启用时也能弹出）
+                  requestAnimationFrame(() => {
+                    const cartDrawer = document.getElementById('cart-drawer');
+                    if (cartDrawer && !cartDrawer.hasAttribute('open')) {
+                      cartDrawer.open();
+                    }
+                  });
+                } catch (error) {
+                  console.error('Add to cart failed:', error);
+                } finally {
+                  addToCartBtn.innerHTML = originalText;
+                  updateAddToCartButton();
+                }
+              });
+            }
+
+            // 初始化按钮状态
+            updateAddToCartButton();
+
+            // 初始标记已选
+            updateDisplay();
+
+            // 初始化导航按钮显隐（rAF 等待布局完成）
+            updateNavButtons();
+            requestAnimationFrame(() => updateNavButtons());
+
+            // Tab 切换时重置选中
+            tabs.forEach((tab, index) => {
+              tab.addEventListener('click', () => {
+                setTimeout(() => {
+                  resetAllSelections();
+                  updateDisplay();
+                }, 50);
+              });
+            });
+          }
+        }
+      );
+    });
+  </script>
+
+  {% schema %}
+{
+  "name": "容量时间计算器",
+  "disabled_on": {
+    "groups": ["footer", "header"]
+  },
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "计算方法"
+    },
+    {
+      "type": "paragraph",
+      "content": "Runtime 运行时间(Hrs) = 总电池容量(Wh) × 0.85 ÷ 所有已选设备总功率(W)。Backup Time 可使用天数(Days) = 总电池容量(Wh) × 0.85 ÷ 每日总耗电量(Wh/Day)，其中每日总耗电量 = Σ(设备功率W × 每日使用时长Hr/Day)。总电池容量(Wh) = 主产品电池容量(Wh) + Add More Power 电池容量(Wh) × Power 数量。主产品固定 1 台，只显示与计算自身容量；Add More Power 与主产品相互独立，数量默认 0，每 +1 增加 1 个；仅当后台为该主产品配置了 Power 选项时才在前端显示 Add More Power 模块，未配置的产品自动隐藏。设备（Runtime / Backup Time / 自定义设备）与 Add More Power 条目均在「设置 › 自定义数据 › 元对象」中维护，并在本版块对应列表设置中挑选，显示顺序以挑选顺序为准。"
+    },
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "容器宽度选择",
+      "default": "page-width",
+      "options": [
+        { "value": "full-width", "label": "全宽" },
+        { "value": "page-width", "label": "容器宽度" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "box_id",
+      "label": "盒子ID名"
+    },
+    {
+      "type": "text",
+      "id": "box_class",
+      "label": "盒子类名"
+    },
+    {
+      "type": "header",
+      "content": "标题区"
+    },
+    {
+      "type": "text",
+      "id": "heading_title",
+      "label": "标题",
+      "default": "How Will You Use Your Power?"
+    },
+    {
+      "type": "richtext",
+      "id": "heading_desc",
+      "label": "标题描述"
+    },
+    {
+      "type": "header",
+      "content": "描述文本"
+    },
+    {
+      "type": "richtext",
+      "id": "runtime_desc",
+      "label": "Runtime 说明文本"
+    },
+    {
+      "type": "richtext",
+      "id": "backup_desc",
+      "label": "Backup Time 说明文本"
+    },
+    {
+      "type": "header",
+      "content": "设备条目（元对象）"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "runtime_devices",
+      "label": "Runtime 设备",
+      "metaobject_type": "runtime_device",
+      "info": "在「设置 › 自定义数据 › Runtime 设备」中维护条目，在此挑选用于 Runtime tab 的设备，显示顺序以挑选顺序为准。"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "backup_devices",
+      "label": "Backup Time 设备",
+      "metaobject_type": "backup_device",
+      "info": "在「设置 › 自定义数据 › Backup Time 设备」中维护条目，在此挑选用于 Backup Time tab 的设备。"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "custom_devices",
+      "label": "自定义设备选项",
+      "metaobject_type": "custom_device",
+      "info": "在「设置 › 自定义数据 › 自定义设备」中维护条目，在此挑选「Add Custom」弹窗中可选的预设设备。条目的「适用范围」字段决定其在哪个 tab 的弹窗中可选（仅 Runtime / 仅 Backup Time / 两种都适用）。"
+    },
+    {
+      "type": "header",
+      "content": "添加电源模块"
+    },
+    {
+      "type": "metaobject_list",
+      "id": "add_power_entries",
+      "label": "Add More Power 选项",
+      "metaobject_type": "add_power_option",
+      "info": "在「设置 › 自定义数据 › Add More Power 选项」中创建 Power 条目，每条目通过「支持的主产品」指定适用于哪些主产品；在此挑选启用的条目。"
+    },
+    {
+      "type": "text",
+      "id": "add_power_label",
+      "label": "添加电源标签",
+      "default": "Add More Power"
+    },
+    {
+      "type": "header",
+      "content": "负载提示"
+    },
+    {
+      "type": "text",
+      "id": "overload_message",
+      "label": "负载过高提示文案",
+      "default": "The selected appliances exceed the AC output or surge capacity. Reduce the load or select a different power station."
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_top_M",
+      "label": "移动端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_M",
+      "label": "移动端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "色值配置区"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "color",
+      "id": "section_title_color",
+      "label": "标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "section_desc_color",
+      "label": "描述颜色",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "power_item_bg",
+      "label": "电器项背景",
+      "default": "#F5F5F5"
+    },
+    {
+      "type": "color",
+      "id": "power_item_active_bg",
+      "label": "电器项激活背景",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "power_item_border",
+      "label": "电器项边框",
+      "default": "#cccccc"
+    },
+    {
+      "type": "color",
+      "id": "power_item_active_border",
+      "label": "电器项激活边框",
+      "default": "#fd5000"
+    },
+    {
+      "type": "color",
+      "id": "power_time_color",
+      "label": "时间数值颜色",
+      "default": "#fd5000"
+    },
+    {
+      "type": "color",
+      "id": "add_cart_btn_bg",
+      "label": "加购按钮背景色",
+      "default": "#fd5000"
+    },
+    {
+      "type": "color",
+      "id": "add_cart_btn_text",
+      "label": "加购按钮文字色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "overload_color",
+      "label": "负载提示颜色",
+      "default": "#e02d2d"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "产品选项",
+      "type": "product",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "选择产品"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "产品图片"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "产品名称",
+          "default": "2x F3800 Plus"
+        },
+        {
+          "type": "text",
+          "id": "power",
+          "label": "容量显示文字",
+          "default": "3,840Wh"
+        },
+        {
+          "type": "text",
+          "id": "capacity_wh",
+          "label": "电池容量 (Wh)",
+          "default": "3840"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "容量时间计算器",
+      "category": "新增功能版块"
+    }
+  ]
+}
+  {% endschema %}

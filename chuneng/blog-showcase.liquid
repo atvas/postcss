@@ -1,0 +1,611 @@
+{% style %}
+  blog-showcase {
+    display: block;
+    max-width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    padding-top: var(--mob-padding-top);
+    padding-bottom: var(--mob-padding-bottom);
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase {
+      padding-top: var(--pc-padding-top);
+      padding-bottom: var(--pc-padding-bottom);
+    }
+  }
+
+  blog-showcase .blog-showcase__heading {
+    margin-bottom: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__heading {
+      margin-bottom: 32px;
+    }
+  }
+
+  blog-showcase .blog-showcase__heading .title {
+    margin-bottom: 0px !important;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--section-title);
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__heading .title {
+      font-size: 40px;
+    }
+  }
+
+  blog-showcase .blog-showcase__heading .all-btn {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    gap: 2px;
+    white-space: nowrap;
+    font-size: 14px;
+    color: var(--section-all-btn);
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__heading .all-btn {
+      font-size: 16px;
+    }
+  }
+
+  blog-showcase .blog-showcase__heading .all-btn svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  blog-showcase .blog-showcase__heading .all-btn:hover {
+    -webkit-text-decoration: underline;
+    text-decoration: underline;
+  }
+
+  blog-showcase .blog-showcase__wrapper {
+    position: relative;
+    width: 100%;
+    --swiper-navigation-size: 16px;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__wrapper .swiper-slide {
+      gap: 16px;
+    }
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .image {
+    position: relative;
+    aspect-ratio: 3/4;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    opacity: 0.3;
+    transition: opacity 0.45s ease-in-out;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .image .tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    border-radius: 4px;
+    background-color: var(--block-tag-bg);
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 14px;
+    line-height: 1.1;
+    color: var(--block-tag-color);
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .image img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide-active .info {
+    opacity: 1 !important;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide-active .image {
+    opacity: 1 !important;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.45s ease-in-out;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info .title {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--block-title);
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__wrapper .swiper-slide .info .title {
+      font-size: 24px;
+    }
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info .content {
+    font-size: 14px;
+    line-height: 1.2;
+    color: var(--block-content);
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info .read-btn {
+    margin-top: 4px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: fit-content;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 15px;
+    line-height: 20px;
+    color: var(--block-read-btn);
+    -webkit-text-decoration: none;
+    text-decoration: none;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info .read-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-slide .info .read-btn:hover {
+    -webkit-text-decoration: underline;
+    text-decoration: underline;
+  }
+
+  /* PC 左右导航：仅 md 以上显示，覆盖在图片区域上 */
+
+  blog-showcase .blog-showcase__wrapper .swiper-button-prev,
+  blog-showcase .blog-showcase__wrapper .swiper-button-next {
+    display: none;
+    width: 44px;
+    height: 44px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__wrapper .swiper-button-prev,
+    blog-showcase .blog-showcase__wrapper .swiper-button-next {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-button-prev,
+  blog-showcase .blog-showcase__wrapper .swiper-button-next {
+    background: rgba(255, 255, 255, 0.9);
+    color: #181818;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    --swiper-navigation-color: #181818;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    top: 35%;
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-button-prev:hover,
+  blog-showcase .blog-showcase__wrapper .swiper-button-next:hover {
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-button-prev::after,
+  blog-showcase .blog-showcase__wrapper .swiper-button-next::after {
+    font-weight: 700;
+  }
+
+  /* 移动端分页指示器：仅 md 以下显示 */
+
+  blog-showcase .blog-showcase__wrapper .swiper-pagination {
+    position: static;
+    margin-top: 12px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (min-width: 768px) {
+    blog-showcase .blog-showcase__wrapper .swiper-pagination {
+      display: none;
+    }
+  }
+
+  blog-showcase .blog-showcase__wrapper .swiper-pagination {
+    --swiper-pagination-color: #181818;
+    --swiper-pagination-bullet-inactive-color: #cccccc;
+    --swiper-pagination-bullet-inactive-opacity: 1;
+  }
+{% endstyle %}
+<blog-showcase
+  class="blog-showcase{% if section.settings.box_class != blank %} {{ section.settings.box_class }}{% endif %}"
+  style="
+    --bg-color: {{ section.settings.bg_color }};
+    --pc-padding-top: {{ section.settings.padding_top }}px;
+    --pc-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --mob-padding-top: {{ section.settings.padding_top_M }}px;
+    --mob-padding-bottom: {{ section.settings.padding_bottom_M }}px;
+    --section-title: {{ section.settings.section_title }};
+    --section-all-btn: {{ section.settings.section_all_btn }};
+    --block-tag-bg: {{ section.settings.block_tag_bg }};
+    --block-tag-color: {{ section.settings.block_tag_color }};
+    --block-title: {{ section.settings.block_title }};
+    --block-content: {{ section.settings.block_content }};
+    --block-read-btn: {{ section.settings.block_read_btn }};
+  "
+  {% if section.settings.box_id != blank %}
+    id="{{ section.settings.box_id }}"
+  {% endif %}
+>
+  <div class="{{ section.settings.section_width }}">
+    <div class="blog-showcase__heading">
+      {% if section.settings.heading_title != blank %}
+        <h2 class="title">{{ section.settings.heading_title }}</h2>
+      {% endif %}
+      {% if section.settings.all_btn_label != blank %}
+        <a
+          class="all-btn"
+          {% if section.settings.all_btn_url != blank %}
+            href="{{ section.settings.all_btn_url }}"
+          {% endif %}
+        >
+          <span>{{ section.settings.all_btn_label }}</span>
+          <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+            <path d="M662.613333 489.386667a32 32 0 0 1 0 45.226666L384 813.226667 338.773333 768l256-256-256-256L384 210.773333l278.613333 278.613334z" fill="var(--section-all-btn)"></path>
+          </svg>
+        </a>
+      {% endif %}
+    </div>
+
+    <div class="blog-showcase__wrapper swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide" {{ block.shopify_attributes }}>
+            <div class="image">
+              {% if block.settings.tag != blank %}
+                <div class="tag">{{ block.settings.tag }}</div>
+              {% endif %}
+              {% if block.settings.image != blank %}
+                {{
+                  block.settings.image
+                  | image_url: width: 800
+                  | image_tag: loading: 'lazy', alt: block.settings.title
+                }}
+              {% endif %}
+            </div>
+            <div class="info">
+              {% if block.settings.title != blank %}
+                <div class="title">{{ block.settings.title }}</div>
+              {% endif %}
+              {% if block.settings.content != blank %}
+                <div class="content">{{ block.settings.content }}</div>
+              {% endif %}
+              {% if block.settings.read_btn_label != blank %}
+                <a
+                  class="read-btn"
+                  {% if block.settings.read_btn_url != blank %}
+                    href="{{ block.settings.read_btn_url }}"
+                  {% endif %}
+                >
+                  <span>{{ block.settings.read_btn_label }}</span>
+                  <svg viewBox="0 0 1028 1024" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+                    <path d="M810.341 491.734l-211.407-212.056c-4.787-4.8-11.165-7.434-17.95-7.434-6.837 0-13.265 2.673-18.102 7.511-9.203 9.218-10.107 23.64-2.165 33.759l171.945 172.53-502.568 0c-14.028 0-25.447 11.469-25.447 25.574s11.419 25.562 25.447 25.562l502.555 0-176.107 176.603c-5.296 10.54-3.653 22.71 4.253 30.641 4.735 4.735 11.139 7.332 18.038 7.333 7.587 0 14.83-3.055 20.381-8.605l14.106-14.093 38.712-38.84 7.306-7.178 150.979-151.525c5.002-5.028 7.537-11.916 7.166-19.4l-0.026-0.496 0.026-0.509c0.369-7.498-2.165-14.386-7.142-19.374l0 0zM810.341 491.734z" fill="var(--block-read-btn)"></path>
+                  </svg>
+                </a>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</blog-showcase>
+
+<script>
+  window.customElements.get('blog-showcase') ||
+    window.customElements.define(
+      'blog-showcase',
+      class extends HTMLElement {
+        connectedCallback() {
+          document.readyState === 'loading'
+            ? window.addEventListener('DOMContentLoaded', () => this.init())
+            : this.init();
+        }
+
+        init() {
+          const wrapper = this.querySelector('.blog-showcase__wrapper.swiper');
+          if (!wrapper) return;
+
+          new Swiper(wrapper, {
+            slidesPerView: 1.18,
+            spaceBetween: 12,
+            loop: true,
+            centeredSlides: true,
+            navigation: {
+              prevEl: wrapper.querySelector('.swiper-button-prev'),
+              nextEl: wrapper.querySelector('.swiper-button-next'),
+            },
+            pagination: {
+              el: wrapper.querySelector('.swiper-pagination'),
+              clickable: true,
+            },
+            breakpoints: {
+              768: {
+                slidesPerView: 3.2,
+                spaceBetween: 16,
+                centeredSlides: true,
+              },
+            },
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Blog 展示",
+  "disabled_on": {
+    "groups": ["footer", "header"]
+  },
+  "tag": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "容器宽度",
+      "default": "page-width",
+      "options": [
+        { "value": "page-width", "label": "容器宽度" },
+        { "value": "full-width", "label": "全宽" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "box_id",
+      "label": "盒子 ID"
+    },
+    {
+      "type": "text",
+      "id": "box_class",
+      "label": "盒子类名"
+    },
+    {
+      "type": "header",
+      "content": "标题区"
+    },
+    {
+      "type": "text",
+      "id": "heading_title",
+      "label": "标题",
+      "default": "Jackery Stories"
+    },
+    {
+      "type": "text",
+      "id": "all_btn_label",
+      "label": "View All 按钮文字",
+      "default": "View All"
+    },
+    {
+      "type": "url",
+      "id": "all_btn_url",
+      "label": "View All 按钮链接"
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC 端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC 端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_top_M",
+      "label": "移动端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_M",
+      "label": "移动端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "色值配置"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "section_title",
+      "label": "标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "section_all_btn",
+      "label": "View All 按钮颜色",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "block_tag_bg",
+      "label": "Tag 背景色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "block_tag_color",
+      "label": "Tag 文字色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "block_title",
+      "label": "卡片标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "block_content",
+      "label": "卡片文案颜色",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "block_read_btn",
+      "label": "Read 按钮颜色",
+      "default": "#ec1c26"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "文章卡片",
+      "type": "article_card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "封面图片",
+          "info": "建议比例 3:4，推荐尺寸 600×800px"
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "标签",
+          "info": "显示在图片左上角，如：New Store、Outdoor"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "文章标题"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "文章摘要"
+        },
+        {
+          "type": "text",
+          "id": "read_btn_label",
+          "label": "按钮文字",
+          "default": "Read the Story"
+        },
+        {
+          "type": "url",
+          "id": "read_btn_url",
+          "label": "文章链接"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Blog 展示",
+      "category": "新增功能版块",
+      "blocks": [
+        {
+          "type": "article_card",
+          "settings": {
+            "tag": "New Store",
+            "title": "At Will Rogers State Park",
+            "content": "At Will Rogers State Park, we swapped four noisy gas generators for Jackery units—clean, quiet, and diesel-free.",
+            "read_btn_label": "Read the Story"
+          }
+        },
+        {
+          "type": "article_card",
+          "settings": {
+            "tag": "Outdoor",
+            "title": "Powering the Great Outdoors",
+            "content": "From weekend camping trips to full-scale off-grid adventures, Jackery keeps your gear running silently all night long.",
+            "read_btn_label": "Read the Story"
+          }
+        },
+        {
+          "type": "article_card",
+          "settings": {
+            "tag": "Home Backup",
+            "title": "Never Lose Power at Home Again",
+            "content": "When the grid goes down, Jackery seamlessly takes over—keeping your essentials running without missing a beat.",
+            "read_btn_label": "Read the Story"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

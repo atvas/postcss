@@ -1,0 +1,45 @@
+meida-scroll-x {
+  @apply block py-[--spacer9] bg-[#ECE7FC];
+
+  .we-container {
+    @apply flex flex-col gap-[--spacer5]  px-[16px] max-w-[1352];
+  }
+
+  .heading {
+    @apply max-w-[652px] flex flex-col gap-[16px] ;
+
+    .desc {
+      @apply text-[#727272];
+    }
+  }
+
+  .scroll-main {
+    @apply w-full;
+ 
+    .swiper-slide {
+      @apply w-full max-w-[1100px]   overflow-hidden;
+
+      &__media {
+        @apply w-full rounded-[--radius2] overflow-hidden;
+
+        video {
+          @apply w-full h-auto object-cover;
+        }
+      }
+
+      &__info {
+        @apply p-[32px] md:p-[24px] flex flex-col gap-[16px];
+
+        .desc {
+          @apply text-[#727272];
+        }
+      }
+    }
+
+    .swiper-pagination {
+      @apply static mt-[24px] max-w-[480px]  mx-auto h-[8px] rounded-[50px] overflow-hidden;
+      --swiper-pagination-color: #8100f5; 
+    }
+  }
+}
+ 

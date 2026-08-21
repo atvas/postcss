@@ -1,0 +1,484 @@
+{% style %}
+  activity-flash-sale {
+    display: block;
+    background-color: var(--s-bg);
+  }
+
+  activity-flash-sale .we-container {
+    max-width: 1352px;
+  }
+
+  activity-flash-sale .heading {
+    margin-bottom: var(--spacer6);
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  activity-flash-sale .heading .title {
+    color: #000;
+    color: var(--ht-color, #000);
+  }
+
+  activity-flash-sale .heading .desc {
+    margin-top: 24px;
+    color: #000;
+    color: var(--hc-color, #000);
+  }
+
+  activity-flash-sale .heading.center {
+    text-align: center;
+  }
+
+  activity-flash-sale .swiper {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (max-width: 430px) {
+    activity-flash-sale .swiper .swiper-wrapper {
+      transform: none !important;
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: auto;
+    max-width: 424px;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 24px;
+    background-color: var(--b-bg);
+  }
+
+  activity-flash-sale .swiper .swiper-slide .image {
+    aspect-ratio: 1/1;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .image img {
+    aspect-ratio: 1/1;
+    width: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .info {
+    padding: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .info {
+      padding: 20px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .info .title {
+    margin-bottom: 16px;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .info .tags {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .info .tags .tag {
+    border-radius: 4px;
+    background-color: #f2f2f2;
+    background-color: var(--tag-bg, #f2f2f2);
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 8px;
+    padding-right: 8px;
+    font-size: 10px;
+    color: #000;
+    color: var(--tag-color, #000);
+  }
+
+  activity-flash-sale .swiper .swiper-slide .operate {
+    padding: 12px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .operate {
+      padding: 20px;
+      padding-left: 20px;
+      padding-right: 20px;
+      padding-bottom: 20px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 4px;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    border-radius: 12px;
+    background-color: #f6f6f6;
+    background-color: var(--operate, #f6f6f6);
+    padding: 10px;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product {
+      padding: 12px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .inventory {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .invventory-progress {
+    position: relative;
+    margin-top: 8px;
+    height: 6px;
+    border-radius: 30px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .invventory-progress::after {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    height: 100%;
+    width: var(--progress);
+    border-radius: 30px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(212, 63, 65, 1);
+    background-color: rgba(212, 63, 65, var(--tw-bg-opacity, 1));
+    --tw-content: '';
+    content: '';
+    content: var(--tw-content);
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .price-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    max-width: 200px;
+    align-items: flex-end;
+    gap: 10px;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .price-wrapper .price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #f94a4c;
+    color: var(--peice-color, #f94a4c);
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .price-wrapper .price {
+      font-size: 30px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .price-wrapper .compare-price {
+    font-size: 14px;
+    color: #666666;
+    color: var(--compare-price-color, #666666);
+    text-decoration-line: line-through;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-product .price-wrapper .compare-price {
+      font-size: 18px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-radius: 12px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(249, 74, 76, 1);
+    background-color: rgba(249, 74, 76, var(--tw-bg-opacity, 1));
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 12px;
+    padding-right: 12px;
+    text-align: center;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play:hover {
+    opacity: 0.8;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play {
+      padding-top: 18px;
+      padding-bottom: 18px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play span {
+    line-height: 115%;
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play span:first-child {
+    font-size: 18px;
+    font-weight: 400;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play span:first-child {
+      font-size: 20px;
+    }
+  }
+
+  activity-flash-sale .swiper .swiper-slide .poerate-wrapper .operate-play span:last-child {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  activity-flash-sale .tips {
+    margin-top: var(--spacer6);
+    padding-left: 16px;
+    padding-right: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: #fff;
+    color: var(--tips-color, #fff);
+    opacity: 0.8;
+  }
+
+  @media (min-width: 768px) {
+    activity-flash-sale .tips {
+      font-size: 16px;
+    }
+  }
+{% endstyle %}
+<style>
+  activity-flash-sale {
+    padding: var(--spacer9) 0;
+    --ht-color: #f8d995;
+    --hc-color: #fff;
+    --s-bg: #a52b2e;
+    --b-bg: #fff;
+  }
+</style>
+<activity-flash-sale>
+  <div class="we-container">
+    <div class="heading center">
+      <div class="title header-m">Christmas Flash Sale</div>
+      <div class="desc title-m">Limited Stock. First Come, First Served</div>
+    </div>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982"
+              alt=""
+            >
+          </div>
+          <div class="info">
+            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+            <div class="tags">
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+            </div>
+          </div>
+          <div class="operate">
+            <div class="poerate-wrapper">
+              <div class="operate-product">
+                <div class="price-wrapper">
+                  <span class="price">$499.00</span>
+                  <span class="compare-price">$599.00</span>
+                </div>
+                <div class="inventory">
+                  <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                  <div class="invventory-progress" style="--progress:40%"></div>
+                </div>
+              </div>
+              <a class="operate-play">
+                <span>SAVE EXTRA $1,300</span>
+                <span>BUY NOW</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982"
+              alt=""
+            >
+          </div>
+          <div class="info">
+            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+            <div class="tags">
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+            </div>
+          </div>
+          <div class="operate">
+            <div class="poerate-wrapper">
+              <div class="operate-product">
+                <div class="price-wrapper">
+                  <span class="price">$499.00</span>
+                  <span class="compare-price">$599.00</span>
+                </div>
+                <div class="inventory">
+                  <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                  <div class="invventory-progress" style="--progress:40%"></div>
+                </div>
+              </div>
+              <a class="operate-play">
+                <span>SAVE EXTRA $1,300</span>
+                <span>BUY NOW</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="image">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/jm_0006_18170000_1_1.png?v=1766022982"
+              alt=""
+            >
+          </div>
+          <div class="info">
+            <div class="title title-l">Flash Sale | Wecreat Lumos</div>
+            <div class="tags">
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+              <div class="tag">Best Entry Leve Laser</div>
+            </div>
+          </div>
+          <div class="operate">
+            <div class="poerate-wrapper">
+              <div class="operate-product">
+                <div class="price-wrapper">
+                  <span class="price">$499.00</span>
+                  <span class="compare-price">$599.00</span>
+                </div>
+                <div class="inventory">
+                  <span class="inventory-quantity body-mini">12 Left! Buy now to lock the price!</span>
+                  <div class="invventory-progress" style="--progress:40%"></div>
+                </div>
+              </div>
+              <a class="operate-play">
+                <span>SAVE EXTRA $1,300</span>
+                <span>BUY NOW</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tips title-base">
+      *Flash Sale pricing is exclusive to this Christmas page and applies only to direct purchases here. Limited stock
+      available. While supplies last.
+    </div>
+  </div>
+</activity-flash-sale>
+
+<script>
+  window.customElements.get('activity-flash-sale') ||
+    window.customElements.define(
+      'activity-flash-sale',
+      class extends HTMLElement {
+        connectedCallback() {
+          const swiper = new Swiper(this.querySelector('.swiper'), {
+            slidesPerView: 'auto',
+            spaceBetween: 16,
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Activity Flash Sale",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading"
+    },
+    {
+      "type": "header",
+      "content": "Style Settings"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Block",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "msg",
+          "label": "Message"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Activity Flash Sale"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,394 @@
+{% style %}
+  product-feature-navigation {
+    z-index: 10;
+    display: block;
+    background-color: var(--section-bg);
+    padding-left: 16px;
+    padding-right: 16px;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+  }
+
+  product-feature-navigation .we-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0px;
+  }
+
+  @media (min-width: 768px) {
+    product-feature-navigation .we-container {
+      flex-direction: row;
+      gap: 24px;
+    }
+  }
+
+  product-feature-navigation .navigation-wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    overflow: auto;
+  }
+
+  product-feature-navigation .navigation-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  product-feature-navigation .navigation-wrapper a {
+    white-space: nowrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 14px;
+    line-height: normal;
+    color: var(--text-color);
+  }
+
+  @media (min-width: 768px) {
+    product-feature-navigation .navigation-wrapper a {
+      padding-top: 20px;
+      padding-bottom: 20px;
+      padding-left: 12px;
+      padding-right: 12px;
+      font-size: 16px;
+    }
+  }
+
+  product-feature-navigation .navigation-wrapper a {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+  }
+
+  product-feature-navigation .navigation-wrapper a.active {
+    color: var(--active-text-color);
+    border-bottom: 2px solid var(--active-text-color);
+  }
+
+  product-feature-navigation .product-info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  @media (min-width: 768px) {
+    product-feature-navigation .product-info {
+      justify-content: flex-start;
+      padding-left: 0px;
+      padding-right: 0px;
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }
+
+  product-feature-navigation .product-info .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  product-feature-navigation .product-info .info .price {
+    white-space: nowrap;
+    font-size: 18px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  product-feature-navigation .product-info .info .financing {
+    display: none;
+    white-space: nowrap;
+    font-size: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(153, 153, 153, 1);
+    color: rgba(153, 153, 153, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    product-feature-navigation .product-info .info .financing {
+      display: block;
+    }
+  }
+
+  product-feature-navigation .product-info a {
+    display: block;
+    white-space: nowrap;
+    border-radius: 50px;
+    background-color: var(--btn-bg);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: normal;
+    color: var(--btn-color);
+  }
+
+  product-feature-navigation .product-info a:hover {
+    opacity: 0.9;
+  }
+
+  @media (min-width: 768px) {
+    product-feature-navigation .product-info a {
+      font-size: 14px;
+    }
+  }
+
+  product-feature-navigation .product-info a {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+    transition: all 0.55s ease-in-out;
+  }
+{% endstyle %}
+
+<style>
+  #shopify-section-{{ section.id }} {
+   position: sticky;
+   top: 0px;
+   z-index:10
+  }
+</style>
+
+{% style %}
+  .product-marketing .wrapper .product__info .free_gift__wrapper {
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    --tw-bg-opacity: 1;
+    background-color: #f6f6f6;
+    background-color: rgba(246, 246, 246, var(--tw-bg-opacity, 1));
+    padding: 10px;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__title {
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media {
+    display: flex;
+    gap: 12px;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media .image {
+    height: 40px;
+    width: 40px;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media .image img {
+    height: 100%;
+    width: 100%;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media .info {
+    flex: 1;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media .info .msg {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .product-marketing .wrapper .product__info .free_gift__wrapper .free_gift__media .info .progress-bar {
+    height: 6px;
+    --tw-bg-opacity: 1;
+    background-color: #fff;
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+  }
+{% endstyle %}
+<product-feature-navigation
+  style="
+    --section-bg: {{ section.settings.section_bg }};
+    --text-color: {{ section.settings.text_color }};
+    --active-text-color: {{ section.settings.active_text_color }};
+    --btn-bg: {{ section.settings.btn_bg }};
+    --btn-color: {{ section.settings.btn_color }}
+  "
+>
+  <div class="we-container">
+    <div class="navigation-wrapper">
+      {% for block in section.blocks %}
+        <a href="#{{ block.settings.target }}" {{ block.shopify_attributes }}>
+          {{- block.settings.label -}}
+        </a>
+      {% endfor %}
+    </div>
+    {% if section.settings.product != blank %}
+      <div class="product-wrapper">
+        <div class="info">
+          <div class="price">{{ section.settings.product.price | money }}</div>
+          <div class="financing">
+            {% render 'product-financing', product_handle: section.settings.product.handle, text_only: true %}
+          </div>
+        </div>
+        <a href="{{ section.settings.product.url }}">{{ section.settings.shop_btn_text }}</a>
+      </div>
+    {% endif %}
+  </div>
+</product-feature-navigation>
+
+<script>
+  window.customElements.get('product-feature-navigation') ||
+    window.customElements.define(
+      'product-feature-navigation',
+      class extends HTMLElement {
+        connectedCallback() {
+          if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', () => {
+              this._init();
+            });
+          } else {
+            this._init();
+          }
+        }
+
+        _init() {
+          const wrapper = this.querySelector('.navigation-wrapper');
+          const links = [...wrapper.querySelectorAll('a')];
+
+          const sections = links.reduce((acc, link) => {
+            const id = (link.getAttribute('href') || '').slice(1);
+            if (id) {
+              const el = document.getElementById(id);
+              if (el) acc.push(el);
+            }
+            return acc;
+          }, []);
+
+          if (!sections.length) return;
+
+          const setActive = (id) => {
+            links.forEach((link) => {
+              const isActive = link.getAttribute('href') === `#${id}`;
+              link.classList.toggle('active', isActive);
+              if (isActive) this._scrollToCenter(wrapper, link);
+            });
+          };
+
+          setActive(sections[0].id);
+
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  setActive(entry.target.id);
+                }
+              });
+            },
+            {
+              rootMargin: '-45% 0px -45% 0px',
+              threshold: 0,
+            }
+          );
+
+          sections.forEach((section) => observer.observe(section));
+        }
+
+        _scrollToCenter(wrapper, activeLink) {
+          const scrollLeft = activeLink.offsetLeft - wrapper.offsetWidth / 2 + activeLink.offsetWidth / 2;
+          wrapper.scrollTo({ left: scrollLeft, behavior: 'smooth' });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Feature Navigation",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "section_bg",
+      "label": "Background",
+      "default": "#F5F6FA"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Nav Text Color",
+      "default": "#666666"
+    },
+    {
+      "type": "color",
+      "id": "active_text_color",
+      "label": "Active Nav Color",
+      "default": "#8701FF"
+    },
+    {
+      "type": "color",
+      "id": "btn_bg",
+      "label": "Button Background",
+      "default": "#8701FF"
+    },
+    {
+      "type": "color",
+      "id": "btn_color",
+      "label": "Button Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Product Info"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product"
+    },
+    {
+      "type": "text",
+      "id": "shop_btn_text",
+      "label": "Button Text",
+      "default": "Shop Now"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Nav Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Overview"
+        },
+        {
+          "type": "text",
+          "id": "target",
+          "label": "Target Section ID",
+          "info": "页面中目标 section 的 id 属性值（不含 #)",
+          "default": "overview"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Feature Navigation",
+      "blocks": [
+        { "type": "block", "settings": { "label": "Overview", "target": "overview" } },
+        { "type": "block", "settings": { "label": "Dual Laser Power", "target": "dual-laser-power" } },
+        { "type": "block", "settings": { "label": "Max Efficiency", "target": "max-efficiency" } },
+        { "type": "block", "settings": { "label": "50MP Camera", "target": "50mp-camera" } },
+        { "type": "block", "settings": { "label": "Specs", "target": "specs" } },
+        { "type": "block", "settings": { "label": "FAQs", "target": "faqs" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

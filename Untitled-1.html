@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+
+<body>
+
+    <we-contrast data-animate-type="contrast" class="contrast">
+        <div class="we-container">
+            <div class="contrast__heading">
+                <h1 class="title header-l">2x Deeper Engraving Than 2W IR</h1>
+                <p class="title-m subtitle">Achieve engraving depth comparable to a 6W IR—permanently etch into metals
+                    and jewelry with industrial-grade precision, anywhere you go.</p>
+            </div>
+            <div class="contrast__wrapper" style="--percent:0%;">
+                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6239.png?v=1750140233"
+                    class="image before pc-only">
+                <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6241.png?v=1750140986"
+                    class="image before mob-only">
+                <div class="image-overlay">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6238.png?v=1750140233"
+                        class="image after pc-only">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6240.png?v=1750140986"
+                        class="image after mob-only">
+                </div>
+                <div class="slider-handle"></div>
+            </div>
+        </div>
+    </we-contrast>
+
+
+    <script>
+        window.customElements.get("we-contrast") || window.customElements.define(
+            "we-contrast",
+            class extends HTMLElement {
+                isDragging = false;
+                boundMouseMove;
+                boundMouseUp;
+                boundTouchMove;
+                boundTouchEnd;
+
+                constructor() {
+                    super();
+                    this.boundMouseMove = this.onMouseMove.bind(this);
+                    this.boundMouseUp = this.onMouseUp.bind(this);
+                    this.boundTouchMove = this.onTouchMove.bind(this);
+                    this.boundTouchEnd = this.onTouchEnd.bind(this);
+                }
+
+                connectedCallback() {
+                    this.wrapper = this.querySelector(".contrast__wrapper");
+                    this.overlay = this.querySelector(".image-overlay");
+                    this.handle = this.querySelector(".slider-handle");
+                    if (!this.wrapper || !this.overlay || !this.handle) {
+                        console.warn("<we-contrast> missing required elements");
+                        return;
+                    }
+                    this.handle.addEventListener("mousedown", this.onMouseDown.bind(this));
+                    this.handle.addEventListener("touchstart", this.onTouchStart.bind(this), { passive: false });
+                }
+
+                disconnectedCallback() {
+                    window.removeEventListener("mousemove", this.boundMouseMove);
+                    window.removeEventListener("mouseup", this.boundMouseUp);
+                    window.removeEventListener("touchmove", this.boundTouchMove);
+                    window.removeEventListener("touchend", this.boundTouchEnd);
+                }
+
+                // Mouse Events
+                onMouseDown(e) {
+                    e.preventDefault();
+                    this.isDragging = true;
+                    window.addEventListener("mousemove", this.boundMouseMove);
+                    window.addEventListener("mouseup", this.boundMouseUp);
+                }
+
+                onMouseMove(e) {
+                    if (!this.isDragging) return;
+                    this.updateSlider(e.clientX);
+                }
+
+                onMouseUp() {
+                    this.isDragging = false;
+                    window.removeEventListener("mousemove", this.boundMouseMove);
+                    window.removeEventListener("mouseup", this.boundMouseUp);
+                }
+
+
+                onTouchStart(e) {
+                    if (!this.handle.contains(e.target)) return;
+                    e.preventDefault();
+                    this.isDragging = true;
+                    window.addEventListener("touchmove", this.boundTouchMove, { passive: false });
+                    window.addEventListener("touchend", this.boundTouchEnd);
+                    window.addEventListener("touchcancel", this.boundTouchCancel);
+                }
+
+                onTouchMove(e) {
+                    if (!this.isDragging || !e.touches.length) return;
+                    this.updateSlider(e.touches[0].clientX);
+                }
+
+                onTouchEnd() {
+                    this.isDragging = false;
+                    window.removeEventListener("touchmove", this.boundTouchMove);
+                    window.removeEventListener("touchend", this.boundTouchEnd);
+                }
+
+                // Shared logic
+                updateSlider(clientX) {
+                    const rect = this.wrapper.getBoundingClientRect();
+                    const x = clientX - rect.left;
+                    const min = rect.width * 0.05;
+                    const max = rect.width * 0.95;
+                    const clampedX = Math.max(min, Math.min(max, x));
+                    const percent = clampedX / rect.width;
+                    this.overlay.style.width = `${percent * 100}%`;
+                    this.handle.style.left = `${percent * 100}%`;
+                }
+            }
+        );
+    </script>
+
+</body>
+
+</html>

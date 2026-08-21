@@ -1,0 +1,60 @@
+.linked-sliding {
+  @apply block overflow-x-hidden;
+
+  &__heading {
+    @apply mb-[--spacer10] text-center;
+  }
+
+  &__swiper {
+    --swiper-max-w: 1098px;
+    --swiper-pagination-color: #000;
+    overflow: visible !important;
+
+    .swiper-slide {
+      @apply bg-[#e5e5e5] min-h-[618px] max-w-[--swiper-max-w] transition-opacity duration-500 ease-in-out rounded-[--radius2] opacity-40;
+
+      &-active {
+        @apply opacity-100;
+      }
+    }
+
+    .swiper-button {
+      @apply absolute top-1/2 left-1/2 z-10 w-full px-[24px] flex justify-between  max-w-[--swiper-max-w];
+      transform: translate(-50%, -50%);
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      @apply bg-[#7b7a79] size-[40px] rounded-[50%] cursor-pointer;
+      position: initial;
+
+      &::after {
+        @apply hidden;
+      }
+ 
+    }
+
+    .swiper-button-next svg, .swiper-button-prev svg{
+        @apply size-[16px]
+    }
+    .swiper-pagination {
+      @apply bottom-[16px];
+    }
+  }
+
+  &__content {
+    @apply relative mt-[24px] max-w-[772px] mx-auto min-h-[135px];
+
+    .item {
+      @apply absolute top-0 flex gap-[16px] flex-col invisible  text-center opacity-0 transition-all duration-300 ease-in-out;
+
+      .desc {
+        @apply text-[#727272];
+      }
+
+      &.active {
+        @apply visible opacity-100;
+      }
+    }
+  }
+}

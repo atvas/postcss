@@ -1,0 +1,368 @@
+<style>
+  product-contrast {
+    padding-top: var(--spacer7);
+    padding-bottom: var(--spacer7);
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (min-width: 768px) {
+    product-contrast {
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+  }
+
+  product-contrast .heading {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: var(--spacer6);
+    max-width: 1066px;
+    padding-left: 16px;
+    padding-right: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+
+  product-contrast .operate {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacer7);
+    padding: var(--spacer7) 0 0;
+  }
+
+  product-contrast .scroll-wrapper a[data-btn] {
+    position: absolute;
+    left: 50%;
+    z-index: 10;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transform: translateX(-50%);
+    color: #666666;
+  }
+
+  product-contrast .scroll-wrapper.expand a[data-btn] {
+    position: relative;
+    text-align: center;
+    display: inline-block;
+    margin-top: 24px;
+  }
+
+  product-contrast .operate a[data-btn] {
+    border-radius: 100px;
+    border: 1.5px solid #8100f5;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11.5px 24px;
+    color: #8100f5;
+    text-decoration: none;
+    line-height: 140%;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    text-align: center;
+    min-width: 184px;
+    cursor: pointer;
+  }
+
+  product-contrast .operate a[data-btn] svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  product-contrast .operate a[data-btn]:hover {
+    background: #8100f5;
+    color: #ffffff;
+  }
+
+  product-contrast .operate a[data-link] {
+    border-radius: 100px;
+    width: fit-content;
+    display: block;
+    padding: 11.5px 24px;
+    text-decoration: none;
+    line-height: 140%;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    text-align: center;
+    background: #8100f5;
+    color: #ffffff;
+    min-width: 184px;
+  }
+
+  product-contrast .operate a[data-link]:hover {
+    opacity: 0.8;
+  }
+
+  product-contrast .scroll-wrapper {
+    position: relative;
+    display: flex;
+    height: 520px;
+    scroll-snap-type: x var(--tw-scroll-snap-strictness);
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    max-height: 1100px;
+  }
+
+  product-contrast .scroll-wrapper.expand {
+    max-height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  product-contrast .scroll-wrapper.expand .mask {
+    display: none;
+  }
+
+  product-contrast .scroll-wrapper .hide {
+    display: none;
+  }
+
+  product-contrast .scroll-wrapper.expand .see {
+    display: none;
+  }
+
+  product-contrast .scroll-wrapper.expand .hide {
+    display: inline-block;
+  }
+
+  product-contrast .scroll-wrapper .mask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 66.44%, #fff 92.31%);
+    z-index: 1;
+  }
+
+  @media (min-width: 768px) {
+    product-contrast .scroll-wrapper {
+      height: auto;
+    }
+
+    product-contrast .scrollbar_wrapper {
+      display: none;
+    }
+  }
+
+  product-contrast img.pc-only {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  product-contrast img.mob-only {
+    height: 100%;
+    width: auto;
+    max-width: fit-content;
+  }
+
+  product-contrast .float {
+    position: sticky;
+    left: -1px;
+    top: 0px;
+    z-index: 2;
+    margin-left: 0;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+  }
+
+  product-contrast .float .lumos-p-url {
+    display: none;
+  }
+
+  product-contrast .scrollbar_wrapper {
+    padding: 0 16px;
+  }
+
+  product-contrast .scrollbar {
+    width: 100%;
+    background: #e6e6e6;
+    height: 8px;
+    border-radius: 50px;
+    max-width: 180px;
+    margin: 20px auto 0;
+  }
+
+  product-contrast .scrollbar span {
+    display: block;
+    width: var(--progress);
+    height: 100%;
+    background: #8100f5;
+    border-radius: 50px;
+  }
+
+  product-contrast .heading .desc {
+    font-weight: 400;
+    color: #666666;
+  }
+
+  @media (max-width: 768px) {
+    product-contrast .scroll-wrapper a[data-btn] {
+      display: none;
+    }
+
+    product-contrast .operate {
+      gap: 16px;
+    }
+
+    product-contrast .heading .desc {
+      font-size: 16px;
+    }
+
+    product-contrast .operate a {
+      padding: 12px 30px !important;
+      min-width: 154px !important;
+    }
+
+    product-contrast .scroll-wrapper .mask {
+      display: none;
+    }
+
+    product-contrast .scroll-wrapper {
+      border-radius: 16px;
+      border: 1px solid #dedede;
+    }
+  }
+</style>
+
+<product-contrast class="product-contrast" id="{{ s.section_anchor_id | default: 'overview' }}">
+  <div class="we-container">
+    <div class="heading">
+      {% if section.settings.title != blank %}
+        <h2 class="title header-l">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.subtitle != blank %}
+        <p class="title-l desc">{{ section.settings.subtitle }}</p>
+      {% endif %}
+    </div>
+
+    <div class="scroll-wrapper">
+      {% if section.settings.image_pc != blank %}
+        {% render 'media', media: section.settings.image_pc %}
+      {% endif %}
+
+      {% if section.settings.image_mob_float != blank %}
+        {% render 'media', media: section.settings.image_mob_float, class: 'float mob-only' %}
+      {% endif %}
+
+      {% if section.settings.image_mob_scroll != blank %}
+        {% render 'media', media: section.settings.image_mob_scroll, class: 'mob-only' %}
+      {% endif %}
+
+      <div class="mask"></div>
+
+      <a data-btn="">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="see">
+          <mask id="mask0_{{ section.id }}" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+            <rect width="16" height="16" fill="#D9D9D9"></rect>
+          </mask>
+          <g mask="url(#mask0_{{ section.id }})">
+            <path d="M9 7H13V9H9V14H7V9H3V7H7V2H9V7Z" fill="#666666"></path>
+          </g>
+        </svg>
+        <span class="see">{{ section.settings.btn_expand_label | default: 'See Full Comparison' }}</span>
+        <span class="hide">{{ section.settings.btn_collapse_label | default: 'Hide Full Comparison' }}</span>
+      </a>
+    </div>
+
+    <div class="scrollbar_wrapper" style="--progress:5%">
+      <div class="scrollbar">
+        <span></span>
+      </div>
+    </div>
+  </div>
+</product-contrast>
+
+<script>
+  window.customElements.get('product-contrast') ||
+    window.customElements.define(
+      'product-contrast',
+      class extends HTMLElement {
+        connectedCallback() {
+          const scrollWrapper = this.querySelector('.scroll-wrapper');
+          const progressBar = this.querySelector('.scrollbar_wrapper');
+          const expandBtn = this.querySelector('a[data-btn]');
+
+          expandBtn.addEventListener('click', () => {
+            scrollWrapper.classList.toggle('expand');
+          });
+
+          scrollWrapper.addEventListener('scroll', () => {
+            const maxScrollLeft = scrollWrapper.scrollWidth - scrollWrapper.clientWidth;
+            const scrollPercentage = maxScrollLeft > 0 ? (scrollWrapper.scrollLeft / maxScrollLeft) * 100 : 0;
+            progressBar.style.setProperty('--progress', Math.max(5, scrollPercentage) + '%');
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "Product Contrast",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_anchor_id",
+      "label": "Section anchor ID",
+      "default": "overview"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Section Title"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Section Subtitle"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_pc",
+      "label": "PC image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mob_float",
+      "label": "Mobile sticky (float) image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_mob_scroll",
+      "label": "Mobile scroll image"
+    },
+    {
+      "type": "text",
+      "id": "btn_expand_label",
+      "label": "Expand button label",
+      "default": "See Full Comparison"
+    },
+    {
+      "type": "text",
+      "id": "btn_collapse_label",
+      "label": "Collapse button label",
+      "default": "Hide Full Comparison"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Contrast"
+    }
+  ]
+}
+{% endschema %}

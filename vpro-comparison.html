@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+<body>
+
+<style>
+  .vpro-comparison {
+    padding-top: var(--spacer10);
+    padding-bottom: var(--spacer10);
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .vpro-comparison .heading {
+    margin-bottom: var(--spacer10);
+    text-align: center;
+  }
+  .vpro-comparison .rtr-wrapper {
+    position: relative;
+    border-radius: 24px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper {
+      --tw-bg-opacity: 1;
+      background-color: rgba(246, 246, 247, 1);
+      background-color: rgba(246, 246, 247, var(--tw-bg-opacity, 1));
+      padding: var(--spacer8);
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr-label {
+    margin-bottom: 12px;
+    margin-top: 28px;
+    border-bottom-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(219, 217, 220, 1);
+    border-color: rgba(219, 217, 220, var(--tw-border-opacity, 1));
+    padding-bottom: 16px;
+    --tw-text-opacity: 1;
+    color: rgba(129, 0, 245, 1);
+    color: rgba(129, 0, 245, var(--tw-text-opacity, 1));
+  }
+  .vpro-comparison .rtr-wrapper .rtr {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr .content {
+      width: 100%;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content span {
+    max-width: 164px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr .content span {
+      max-width: 100%;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content span:first-child {
+    margin-top: 8px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content span.min {
+    font-size: 12px;
+    font-weight: 400;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content img {
+    height: 48px;
+    width: auto;
+    max-width: 163px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr .content img {
+      max-width: 100%;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content img.max {
+    height: 70px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content img.lg {
+    height: 56px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content img.min {
+    height: 36px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .content img.xm {
+    height: 50px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr .rtr-title {
+    margin-bottom: 24px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(128, 128, 128, 1);
+    color: rgba(128, 128, 128, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr .rtr-title {
+      margin-bottom: 0px;
+      font-size: 18px;
+      --tw-text-opacity: 1;
+      color: rgba(0, 0, 0, 1);
+      color: rgba(0, 0, 0, var(--tw-text-opacity, 1));
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr .rtr-title span.min {
+    font-size: 12px;
+    font-weight: 400;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr .rtr-title.sub-title {
+      padding-left: 32px;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading {
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 0px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr.rtr-heading {
+      --tw-bg-opacity: 1;
+      background-color: rgba(246, 246, 247, 1);
+      background-color: rgba(246, 246, 247, var(--tw-bg-opacity, 1));
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading .header-s {
+    font-size: 18px;
+    line-height: 22px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr.rtr-heading .header-s {
+      font-size: 32px;
+      line-height: 38px;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck {
+    position: sticky;
+    top: 0px;
+    display: none;
+    border-bottom-width: 1px;
+    --tw-border-opacity: 1;
+    border-color: rgba(219, 217, 220, 1);
+    border-color: rgba(219, 217, 220, var(--tw-border-opacity, 1));
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck.show {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck.show {
+      display: grid;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck .content {
+    flex-direction: row-reverse;
+    gap: 0px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck .content img {
+    display: none;
+    max-height: 80px;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck .content img {
+      display: block;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck .content .header-s {
+    font-size: 18px;
+    line-height: 22px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading.stuck .content div {
+    display: none;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading .content {
+    gap: 16px;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading .content:first-child {
+    display: none;
+  }
+  @media (min-width: 768px) {
+    .vpro-comparison .rtr-wrapper .rtr.rtr-heading .content:first-child {
+      display: block;
+    }
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading .content div {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .vpro-comparison .rtr-wrapper .rtr.rtr-heading .content img {
+    height: 100%;
+    max-height: 120px;
+    width: auto;
+  }
+</style>
+
+    <div class="vpro-comparison" id="spacs">
+        <div class="we-container">
+            <div class="heading">
+                <h2 class="header-m">Comparison</h2>
+            </div>
+            <div class="rtr-wrapper">
+                <div class="rtr rtr-heading">
+                    <div class="content">
+                    </div>
+                    <div class="content">
+                        <p class="header-s">Vision Pro 45W</p>
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___15540000_b9469a96-46cd-449f-86de-e484edb82d12.png?v=1742439119" alt="">
+                        <div>
+                            <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g filter="url(#filter0_i_52_673)">
+                                    <rect x="0.5" width="16" height="16" rx="8" fill="#2F3135"/>
+                                </g>
+                                <defs>
+                                    <filter id="filter0_i_52_673" x="0.5" y="0" width="16" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                                        <feOffset dy="2"/>
+                                        <feGaussianBlur stdDeviation="1"/>
+                                        <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                                        <feBlend mode="normal" in2="shape" result="effect1_innerShadow_52_673"/>
+                                    </filter>
+                                </defs>
+                            </svg>
+                            <span class="min">Space Black</span>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <p class="header-s">Vision 40W</p>
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___16550000_1.png?v=1742439119" alt="">
+                        <div>
+                            <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g filter="url(#filter0_i_52_652)">
+                                    <rect x="0.5" width="16" height="16" rx="8" fill="#32394A"/>
+                                </g>
+                                <defs>
+                                    <filter id="filter0_i_52_652" x="0.5" y="0" width="16" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                                        <feOffset dy="2"/>
+                                        <feGaussianBlur stdDeviation="1"/>
+                                        <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                                        <feBlend mode="normal" in2="shape" result="effect1_innerShadow_52_652"/>
+                                    </filter>
+                                </defs>
+                            </svg>
+                            <span class="min">Midnight Blue</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rtr rtr-heading stuck">
+                    <div class="content">
+                    </div>
+                    <div class="content">
+                        <p class="header-s">Vision Pro 45W</p>
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___15540000_48db7f22-9a08-4900-b761-d285a85cb663.png?v=1742442072" alt="">
+                        <div>
+                            <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g filter="url(#filter0_i_52_673)">
+                                    <rect x="0.5" width="16" height="16" rx="8" fill="#2F3135"/>
+                                </g>
+                                <defs>
+                                    <filter id="filter0_i_52_673" x="0.5" y="0" width="16" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                                        <feOffset dy="2"/>
+                                        <feGaussianBlur stdDeviation="1"/>
+                                        <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                                        <feBlend mode="normal" in2="shape" result="effect1_innerShadow_52_673"/>
+                                    </filter>
+                                </defs>
+                            </svg>
+                            <span class="min">Space Black</span>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <p class="header-s">Vision 40W</p>
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/vision_pro___16550000_1_ad8a72c2-ed32-486f-94b3-86acd97a6cc9.png?v=1742442072" alt="">
+                        <div>
+                            <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g filter="url(#filter0_i_52_652)">
+                                    <rect x="0.5" width="16" height="16" rx="8" fill="#32394A"/>
+                                </g>
+                                <defs>
+                                    <filter id="filter0_i_52_652" x="0.5" y="0" width="16" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                        <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+                                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                                        <feOffset dy="2"/>
+                                        <feGaussianBlur stdDeviation="1"/>
+                                        <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+                                        <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                                        <feBlend mode="normal" in2="shape" result="effect1_innerShadow_52_652"/>
+                                    </filter>
+                                </defs>
+                            </svg>
+                            <span class="min">Midnight Blue</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rtr-label title-m">
+                    CAPABILITY
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Laser Power
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5281_19d8705d-1392-4e65-ac9d-b0a37e0705a0.png?v=1742436274"
+                             alt="">
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5281_a82baf98-8c05-4df2-83d9-9e0e3aa1e591.png?v=1742436344"
+                             alt="">
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        BeamFocus
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5980.png?v=1742436414"
+                             alt="">
+                        <span>Ultra-dense energy</span>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="2" viewBox="0 0 11 2" fill="none">
+                            <path d="M0 0H10.856V1.4H0V0Z" fill="black"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        Max Cutting Depth of Wood
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6044_fd45cf39-60d5-4598-b33f-282d9cb40c41.png?v=1742436642"
+                             alt="">
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5282_6700a43c-bf57-4940-89a2-3207e5fe1eb5.png?v=1742436642" alt="">
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        Cutting Speed
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Dashboard-Gauge-2--Streamline-Sharp_1d23b600-795e-4a05-a274-e725e7eff7d0.png?v=1742436642"
+                             alt="">
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Dashboard-Gauge-2--Streamline-Sharp-1_b714ca23-72ec-463b-9072-d3b9b5653ce3.png?v=1742436642" alt="">
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        Spot Size
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5374_009e8114-807a-4c20-a46e-d561c7d6d887.png?v=1742436642"
+                             alt="">
+                        <span>0.08 x 0.08mm</span>
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5374_009e8114-807a-4c20-a46e-d561c7d6d887.png?v=1742436642" alt="">
+                        <span>0.08 x 0.10mm</span>
+                    </div>
+                </div>
+                <div class="rtr-label title-m">
+                    LARGER OPERATION
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Bed Size
+                    </div>
+                    <div class="content">
+                        <img class="max" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6123_570f9438-7f0f-42dc-a977-98deee484cf0.png?v=1742451285"
+                             alt="">
+                    </div>
+                    <div class="content">
+                        <img class="max" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6119_7f46888f-2843-4a94-b50f-87aa804d6512.png?v=1742451285" alt="">
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Working Area
+                    </div>
+                    <div class="content">
+                        <img class="lg" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6122_20f6a927-ed2f-4c70-b72a-74619cb1bc0c.png?v=1742451285"
+                             alt="">
+                    </div>
+                    <div class="content">
+                        <img class="lg" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6120_55450381-31ac-43d1-9785-55a225f69785.png?v=1742451285" alt="">
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Working Area with Auto Passthrough
+                    </div>
+                    <div class="content">
+                        <img class="xm" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6121_a6194b74-5c3e-4d72-b8a6-007fe93fcf46.png?v=1742451285" alt="">
+                    </div>
+                    <div class="content">
+                        <img class="xm" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6122-1.png?v=1742451285"
+                             alt="">
+                    </div>
+                </div>
+                <div class="rtr-label title-m">
+                    EASY AND PROFESSIONAL
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        World's 1st
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_75055961-cb38-4f32-83dc-18d6d97cab9b.png?v=1742351925" alt="">
+                        <span>Auto Lifting</span>
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/1_75055961-cb38-4f32-83dc-18d6d97cab9b.png?v=1742351925"
+                             alt="">
+                        <span>Auto Lifting</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        Max Project Height without Riser
+                    </div>
+                    <div class="content">
+                       <span>With tray: 100mm</span>
+                        <span>Without tray: 140mm</span>
+                    </div>
+                    <div class="content">
+                      <span>With tray: 100mm</span>
+                        <span>Without tray: 140mm</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        HD Camera
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5367_caa1c1c1-da15-44dd-afe8-19ffc3e405a0.png?v=1742351926" alt="">
+                        <span>Top-mounted</span>
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5367_caa1c1c1-da15-44dd-afe8-19ffc3e405a0.png?v=1742351926" alt="">
+                        <span>Top-mounted</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Auto Focus
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Fully compatitable with LightBurn <br>
+                        <span class="min">With Camera function</span>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Free Software
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        World's 1st QuickView
+                    </div>
+                    <div class="content">
+                        <img class="lg" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6095.png?v=1742437366" alt="">
+                    </div>
+                    <div class="content">
+                        <img class="lg" src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6095.png?v=1742437366" alt="">
+                    </div>
+                </div>
+                <div class="rtr-label title-m">
+                    VERSATILITY
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        2W IR Switchable
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Expands to 300+ Materials</span>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Expands to 300+ Materials</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        The Easiest Rotary
+                    </div>
+                    <div class="content">
+                        <span>Rotary Pro Set</span>
+                    </div>
+                    <div class="content">
+                        <span>Rotary Set</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        Rotary Projects
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_6fdbfaee-cf23-4aee-9232-7b1063e6142c.png?v=1742351926" alt="">
+                        <span>40 Oz</span>
+                        <span class="min">One Pass Full Wrap</span>
+                    </div>
+                    <div class="content">
+                        <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_5338_6fdbfaee-cf23-4aee-9232-7b1063e6142c.png?v=1742351926" alt="">
+                        <span>40 Oz</span>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        3D Preview
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        No Calibration Need
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title sub-title">
+                        No Riser Base Needed
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr-label title-m">
+                    SAFE
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Metal Enclosure
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="rtr">
+                    <div class="rtr-title">
+                        Fume Extractor for clean air
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="min">Recommendation: AirGuard Ultra 99% Odor Removal</span>
+                    </div>
+                    <div class="content">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12.0007 22.7103C17.9165 22.7103 22.7122 17.9145 22.7122 11.9987C22.7122 6.08287 17.9165 1.28711 12.0007 1.28711C6.08483 1.28711 1.28906 6.08287 1.28906 11.9987C1.28906 17.9145 6.08483 22.7103 12.0007 22.7103Z" fill="#00C800"/>
+                            <path d="M6.64453 12.5366L9.85806 15.75L17.3562 8.25195" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="min">Recommendation: AirGuard Pro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+       window.addEventListener('DOMContentLoaded',function (){
+           const stickyElement = document.querySelector('.vpro-comparison .rtr-heading');
+           const stickyElementStuck = document.querySelector('.vpro-comparison .rtr-heading.stuck');
+           window.addEventListener('scroll', () => {
+               if (stickyElement.getBoundingClientRect().bottom <= 0) {
+                   stickyElementStuck.classList.add('show')
+               } else {
+                   stickyElementStuck.classList.remove('show')
+               }
+           });
+       })
+
+    </script>
+</body>
+</html>

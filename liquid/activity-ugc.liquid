@@ -1,0 +1,1729 @@
+{% style %}
+  .activity-ugc {
+    display: block;
+    padding-top: 64px;
+    line-height: normal;
+    background: -webkit-gradient(linear, left top, left bottom, from(#92afcd), color-stop(91.27%, #deedff));
+    background: linear-gradient(180deg, #92afcd 0%, #deedff 91.27%);
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc .swiper-operate-buttom {
+      display: none !important;
+    }
+  }
+
+  .activity-ugc__tabs {
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__tabs {
+      padding-top: 32px;
+      padding-bottom: 32px;
+    }
+  }
+
+  .activity-ugc__tabs tabs-button .list {
+    border-radius: 12px;
+  }
+
+  .activity-ugc__tabs tabs-button .list:before {
+    border-radius: 12px;
+  }
+
+  .activity-ugc__btn {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: fit-content;
+    border-radius: 50px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(0, 118, 255, 1);
+    background-color: rgba(0, 118, 255, var(--tw-bg-opacity, 1));
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    padding-right: 32px;
+    line-height: normal;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__btn {
+      margin-left: 0px;
+      margin-right: 0px;
+      padding-top: 16px;
+      padding-bottom: 16px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .activity-ugc__btn {
+      font-size: 16px;
+    }
+  }
+
+  .activity-ugc__countdown {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    z-index: 10;
+    width: 100%;
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown {
+      bottom: auto;
+      top: 20vh;
+    }
+  }
+
+  .activity-ugc__countdown .we-container {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    max-width: 100%;
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown .we-container {
+      max-width: 1320px;
+    }
+  }
+
+  .activity-ugc__countdown .wrapper {
+    position: static;
+    left: 0px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown .wrapper {
+      margin-left: -38px;
+      width: auto;
+      flex-direction: column;
+      background-color: transparent;
+      padding-top: 0px;
+      padding-bottom: 0px;
+      padding-left: 0px;
+      padding-right: 0px;
+    }
+  }
+
+  @media (min-width: 1660px) {
+    .activity-ugc__countdown .wrapper {
+      transform: translateX(-100%);
+    }
+  }
+
+  .activity-ugc__countdown .wrapper .time-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__countdown .wrapper .time-box {
+      gap: 16px;
+    }
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown .wrapper .time-box {
+      flex-direction: column;
+      padding-top: 32px;
+      padding-bottom: 32px;
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  }
+
+  .activity-ugc__countdown .wrapper .time-box .msg {
+    font-size: 16px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__countdown .wrapper .time-box .msg {
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__countdown .wrapper .time-box .number {
+    font-size: 30px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(0, 118, 255, 1);
+    color: rgba(0, 118, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown .wrapper .time-box .number {
+      font-size: 72px;
+    }
+  }
+
+  .activity-ugc__countdown .wrapper .activity-ugc__btn {
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__countdown .wrapper .activity-ugc__btn {
+      border-radius: 16px;
+    }
+  }
+
+  @media (min-width: 1536px) {
+    .activity-ugc__countdown .wrapper .activity-ugc__btn {
+      width: 100%;
+    }
+  }
+
+  /* banner */
+
+  .activity-ugc__banner {
+    position: relative;
+  }
+
+  .activity-ugc__banner .image img {
+    height: auto;
+    width: 100%;
+  }
+
+  .activity-ugc__banner .content {
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    max-width: 1440px;
+    flex-direction: column;
+    gap: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__banner .content {
+      justify-content: center;
+    }
+  }
+
+  .activity-ugc__banner .content {
+    transform: translateX(-50%);
+  }
+
+  .activity-ugc__banner .content .wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 100%;
+    max-width: 817px;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__banner .content .wrapper {
+      height: auto;
+      gap: 12px;
+      padding-top: 0px;
+      padding-bottom: 0px;
+      text-align: left;
+    }
+  }
+
+  .activity-ugc__banner .content .wrapper .subtitle {
+    font-size: 22px;
+  }
+
+  @media (max-width: 768px) {
+    .activity-ugc__banner .content .wrapper .title {
+      font-size: 26px;
+    }
+  }
+
+  .activity-ugc__banner .content .wrapper .desc {
+    font-weight: 400;
+  }
+
+  @media (max-width: 768px) {
+    .activity-ugc__banner .content .wrapper .desc {
+      font-size: 14px;
+    }
+  }
+
+  .activity-ugc__banner .content .wrapper .msg {
+    margin-top: 6px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__banner .content .wrapper .msg {
+      margin-top: 24px;
+      flex-direction: row;
+      gap: 16px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .activity-ugc__banner .content .wrapper .msg {
+      font-size: 24px;
+    }
+  }
+
+  .activity-ugc__banner .content .wrapper .msg span {
+    line-height: normal;
+  }
+
+  .activity-ugc__banner .content .wrapper .msg span:last-child {
+    border-radius: 8px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(0, 118, 255, 1);
+    background-color: rgba(0, 118, 255, var(--tw-bg-opacity, 1));
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .activity-ugc .theme-prizes {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  /* content */
+
+  .activity-ugc__content {
+    padding-left: 16px;
+    padding-right: 16px;
+    line-height: normal;
+  }
+
+  .activity-ugc__content .we-container {
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container {
+      border-radius: 24px;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      padding-left: 60px;
+      padding-right: 60px;
+    }
+  }
+
+  .activity-ugc__content .we-container .heading {
+    margin-bottom: 24px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .heading {
+      margin-bottom: 32px;
+    }
+  }
+
+  .activity-ugc__content .we-container .heading .desc {
+    font-size: 16px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .heading .desc {
+      font-size: 24px;
+    }
+  }
+
+  .activity-ugc__content .we-container .content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 16px;
+    line-height: 24px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .content {
+      font-size: 24px;
+      line-height: normal;
+    }
+  }
+
+  .activity-ugc__content .we-container .content ul {
+    margin-left: 32px;
+    list-style-type: disc;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  .activity-ugc__content .we-container .content ul li {
+    font-size: 14px;
+    line-height: normal;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .content ul li {
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__content .we-container .content.li-col ul {
+    margin-left: 0px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    list-style-type: none;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .content.li-col ul {
+      margin-left: 32px;
+      list-style-type: disc;
+      gap: 28px;
+    }
+  }
+
+  .activity-ugc__content .we-container .content.li-col ul li strong {
+    margin-bottom: 12px;
+    display: block;
+    font-size: 18px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__content .we-container .content.li-col ul li strong {
+      margin-bottom: 0px;
+      display: inline-block;
+      font-size: 22px;
+    }
+  }
+
+  /* prizes */
+
+  .activity-ugc__prizes {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .activity-ugc__prizes .we-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container {
+      gap: var(--spacer6);
+      border-radius: 24px;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      padding-left: 60px;
+      padding-right: 60px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .heading {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .activity-ugc__prizes .we-container .heading .title {
+    text-align: center;
+  }
+
+  .activity-ugc__prizes .we-container .heading .content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    font-size: 16px;
+    line-height: normal;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .heading .content {
+      gap: 32px;
+      font-size: 24px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .heading .content strong {
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize {
+    margin-left: auto;
+    margin-right: auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    max-width: 488px;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize img {
+    width: 100%;
+    border-radius: 16px;
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize .title {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .grand-prize .title {
+      font-size: 38px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize .tag {
+    width: 100%;
+    --tw-bg-opacity: 1;
+    background-color: rgba(24, 24, 24, 1);
+    background-color: rgba(24, 24, 24, var(--tw-bg-opacity, 1));
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    text-align: center;
+    font-size: 20px;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .grand-prize .tag {
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize .bottom {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize .bottom span:first-child {
+    --tw-text-opacity: 1;
+    color: rgba(153, 153, 153, 1);
+    color: rgba(153, 153, 153, var(--tw-text-opacity, 1));
+  }
+
+  .activity-ugc__prizes .we-container .grand-prize .bottom span:last-child {
+    font-size: 20px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .grand-prize .bottom span:last-child {
+      font-size: 28px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .prize-list {
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    max-width: 311px;
+    flex-direction: column;
+    gap: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(249, 249, 249, 1);
+    background-color: rgba(249, 249, 249, var(--tw-bg-opacity, 1));
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .prize-list .item {
+      max-width: 390px;
+      padding-left: 30px;
+      padding-right: 30px;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item .title {
+    margin-bottom: 0px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(24, 24, 24, 1);
+    background-color: rgba(24, 24, 24, var(--tw-bg-opacity, 1));
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 40px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__prizes .we-container .prize-list .item .title {
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item img {
+    width: 100%;
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item .bottom {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item .bottom span:first-child {
+    --tw-text-opacity: 1;
+    color: rgba(153, 153, 153, 1);
+    color: rgba(153, 153, 153, var(--tw-text-opacity, 1));
+  }
+
+  .activity-ugc__prizes .we-container .prize-list .item .bottom span:last-child {
+    font-size: 20px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(24, 24, 24, 1);
+    color: rgba(24, 24, 24, var(--tw-text-opacity, 1));
+  }
+
+  /* participate */
+
+  .activity-ugc__participate {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .activity-ugc__participate .we-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__participate .we-container {
+      gap: 32px;
+      border-radius: 24px;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      padding-left: 60px;
+      padding-right: 60px;
+    }
+  }
+
+  .activity-ugc__participate .we-container .title {
+    text-align: center;
+  }
+
+  .activity-ugc__participate .we-container .participate-list {
+    margin: 0px;
+  }
+
+  .activity-ugc__participate .we-container .participate-list .item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: auto;
+    max-width: 311px;
+    flex-direction: column;
+    gap: 12px;
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(64, 88, 154, 1);
+    background-color: rgba(64, 88, 154, var(--tw-bg-opacity, 1));
+    padding-left: 14px;
+    padding-right: 14px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__participate .we-container .participate-list .item {
+      max-width: 288px;
+      border-radius: 20px;
+      padding-left: 30px;
+      padding-right: 30px;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+  }
+
+  .activity-ugc__participate .we-container .participate-list .item .heading {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__participate .we-container .participate-list .item .heading {
+      flex-direction: row;
+    }
+  }
+
+  .activity-ugc__participate .we-container .participate-list .item .heading .key {
+    font-size: 46px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__participate .we-container .participate-list .item .heading .key {
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__participate .we-container .participate-list .item .heading .title {
+    margin-bottom: 0px;
+    text-align: left;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .activity-ugc__participate .we-container .participate-list .item .content {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.50196);
+  }
+
+  .activity-ugc__participate .we-container .activity-ugc__btn {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__participate .we-container .activity-ugc__btn {
+      width: -moz-fit-content;
+      width: -webkit-fit-content;
+      width: fit-content;
+      font-size: 22px;
+    }
+  }
+
+  .activity-ugc__participate .we-container .activity-ugc__btn {
+    -webkit-text-decoration: none;
+    text-decoration: none;
+  }
+
+  /* celebrate */
+
+  .activity-ugc__celebrate {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 64px;
+  }
+
+  .activity-ugc__celebrate .we-container {
+    border-radius: 16px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(63, 152, 255, 1);
+    background-color: rgba(63, 152, 255, var(--tw-bg-opacity, 1));
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__celebrate .we-container {
+      border-radius: 24px;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      padding-left: 60px;
+      padding-right: 60px;
+    }
+  }
+
+  .activity-ugc__celebrate .we-container .title {
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__celebrate .we-container .title {
+      margin-bottom: 16px;
+    }
+  }
+
+  .activity-ugc__celebrate .we-container .subtitle {
+    margin-bottom: 24px;
+    text-align: center;
+    font-size: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__celebrate .we-container .subtitle {
+      margin-bottom: 32px;
+      font-size: 24px;
+    }
+  }
+
+  .activity-ugc__celebrate .we-container .activity-ugc__btn {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-size: 18px;
+    --tw-text-opacity: 1;
+    color: rgba(0, 118, 255, 1);
+    color: rgba(0, 118, 255, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__celebrate .we-container .activity-ugc__btn {
+      padding-top: 20px;
+      padding-bottom: 20px;
+      font-size: 22px;
+    }
+  }
+
+  /* highlights */
+
+  .activity-ugc__highlights {
+    --tw-bg-opacity: 1;
+    background-color: rgba(248, 248, 248, 1);
+    background-color: rgba(248, 248, 248, var(--tw-bg-opacity, 1));
+    padding-top: 32px;
+    padding-bottom: 64px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .activity-ugc__highlights .highlights-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__highlights {
+      padding-top: 64px;
+    }
+    .activity-ugc__highlights .highlights-list {
+      justify-content: center;
+      gap: 24px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .activity-ugc__highlights .highlights-list {
+      justify-content: flex-start;
+    }
+  }
+
+  .activity-ugc__highlights .highlights-list .item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: calc((100% - 16px) / 2);
+    width: calc(calc(100% - 16px) / 2);
+    flex-direction: column;
+    gap: 12px;
+    border-radius: 8px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+    padding: 6px;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__highlights .highlights-list .item {
+      width: 312px;
+      border-radius: 12px;
+      padding: 12px;
+      padding-bottom: 12px;
+    }
+  }
+
+  .activity-ugc__highlights .highlights-list .item img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    border-radius: 4px;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__highlights .highlights-list .item img {
+      border-radius: 8px;
+    }
+  }
+
+  .activity-ugc__highlights .highlights-list .item .info {
+    padding-left: 4px;
+    padding-right: 4px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__highlights .highlights-list .item .info {
+      padding-left: 8px;
+      padding-right: 8px;
+      font-size: 16px;
+    }
+  }
+
+  .activity-ugc__highlights .highlights-list .item .auth {
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-top: 12px;
+    font-size: 14px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  @media (min-width: 768px) {
+    .activity-ugc__highlights .highlights-list .item .auth {
+      padding-left: 8px;
+      padding-right: 8px;
+      padding-top: 16px;
+    }
+  }
+
+  .activity-ugc__highlights .highlights-list .item .auth {
+    border-top: 1px solid #f0eff5;
+  }
+{% endstyle %}
+
+<activity-ugc class="activity-ugc">
+  <!-- 倒计时 -->
+  {% for block in section.blocks %}
+    {% if block.type == 'countdown' %}
+      <div
+        class="activity-ugc__countdown"
+        data-end-date="{{ block.settings.end_date }}"
+        data-timezone="{{ block.settings.timezone | default: 'America/New_York' }}"
+        data-trigger-element-id="{{ block.settings.trigger_element_id }}"
+        {{ block.shopify_attributes }}
+      >
+        <div class="we-container">
+          <div class="wrapper">
+            <div class="time-box">
+              <div class="msg">{{ block.settings.prefix_text | default: 'Countdown to' }}</div>
+              <div class="number" data-countdown-number>--</div>
+              <div class="msg">{{ block.settings.unit_text | default: 'Days' }}</div>
+            </div>
+            <a href="{{ block.settings.btn_url }}" class="activity-ugc__btn">
+              {{- block.settings.btn_text | default: 'Enter Now' -}}
+            </a>
+          </div>
+        </div>
+      </div>
+      {% break %}
+    {% endif %}
+  {% endfor %}
+
+  <!-- ugc 切换 -->
+  {%- assign tab_labels = section.settings.tab_labels | default: 'Theme & Prizes,Weekly Highlights' | split: ',' -%}
+  <div class="activity-ugc__tabs">
+    <tabs-button style="--background:#F2F2F2;--after-background:#5C5C5C">
+      <div class="list">
+        {%- for label in tab_labels -%}
+          <div class="item body-lead{% if forloop.first %} active{% endif %}">{{ label | strip }}</div>
+        {%- endfor -%}
+      </div>
+    </tabs-button>
+  </div>
+
+  <!-- 主题与奖项 -->
+  <div class="theme-prizes">
+    {% for block in section.blocks %}
+      {% if block.type == 'content' %}
+        <div class="activity-ugc__content" {{ block.shopify_attributes }} id="{{ block.settings.id }}">
+          <div class="we-container">
+            <div class="heading">
+              <div class="title header-l">{{ block.settings.title }}</div>
+              {% if block.settings.desc != blank %}
+                <div class="desc">{{ block.settings.desc }}</div>
+              {% endif %}
+            </div>
+            <div
+              class="content {% if block.settings.content_col %}li-col{% endif %}"
+              {% if block.settings.collapsible %}
+                data-collapsible
+                style="max-height: {{ block.settings.collapsed_height | default: 120 }}px"
+              {% endif %}
+            >
+              {{ block.settings.content }}
+            </div>
+            {% if block.settings.collapsible %}
+              <div class="content-toggle">
+                <button
+                  data-read-more
+                  data-more-text="{{ block.settings.read_more_text | default: '+ Read More' }}"
+                  data-less-text="{{ block.settings.read_less_text | default: '- Read Less' }}"
+                >
+                  {{ block.settings.read_more_text | default: '+ Read More' }}
+                </button>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+
+      {% if block.type == 'prize' %}
+        <div class="activity-ugc__prizes" {{ block.shopify_attributes }} id="{{ block.settings.id }}">
+          <div class="we-container">
+            <div class="heading">
+              <div class="title header-l">{{ block.settings.title }}</div>
+              <div class="content">
+                {{ block.settings.desc }}
+              </div>
+            </div>
+            <div class="prize-list">
+              {% for prize in section.blocks %}
+                {% if prize.type == 'prizeitem' %}
+                  <div class="item">
+                    <div class="left">
+                      <div class="title">{{ prize.settings.title }}</div>
+                      <div class="value">{{ prize.settings.value }}</div>
+                      <div class="winners mob-only">{{ prize.settings.winners }}</div>
+                    </div>
+
+                    <div class="discount-card">
+                      {% render 'media', media: prize.settings.image %}
+                    </div>
+                    <div class="winners pc-only">{{ prize.settings.winners }}</div>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if block.type == 'participate' %}
+        <div class="activity-ugc__participate" {{ block.shopify_attributes }} id="{{ block.settings.id }}">
+          <div class="we-container">
+            <div class="title header-l">{{ block.settings.title }}</div>
+            <div class="participate-list swiper">
+              <div class="swiper-wrapper">
+                {% for participate in section.blocks %}
+                  {% if participate.type == 'participateitem' %}
+                    <div class="item swiper-slide">
+                      <div class="heading">
+                        <div class="key">{{ participate.settings.key }}</div>
+                        <div class="title">{{ participate.settings.title }}</div>
+                      </div>
+                      <div class="content">
+                        {{ participate.settings.content }}
+                      </div>
+                    </div>
+                  {% endif %}
+                {% endfor %}
+              </div>
+              {% render 'swiper-operate-buttom' %}
+            </div>
+            <a href="{{ block.settings.btn_url  }}" class="activity-ugc__btn title-l">{{ block.settings.btn_text }}</a>
+          </div>
+        </div>
+      {% endif %}
+
+      {% if block.type == 'celebrate' %}
+        <div class="activity-ugc__celebrate" id="{{ block.settings.id }}">
+          <div class="we-container">
+            <div class="title header-l">{{ block.settings.title }}</div>
+            <div class="subtitle">{{ block.settings.desc }}</div>
+            <a href="{{ block.settings.btn_url  }}" class="activity-ugc__btn title-l">{{ block.settings.btn_text }}</a>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="weekly-highlights" style="display: none;">
+    <div class="activity-ugc__highlights">
+      <div class="we-container">
+        <div class="highlights-list">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'highlight_item' -%}
+              <div class="item" {{ block.shopify_attributes }}>
+                <div class="image">
+                  {%- if block.settings.image -%}
+                    <img src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.info }}">
+                  {%- endif -%}
+                </div>
+                {%- if block.settings.info != blank -%}
+                  <div class="info">{{ block.settings.info }}</div>
+                {%- endif -%}
+                {%- if block.settings.auth != blank -%}
+                  <div class="auth">{{ block.settings.auth }}</div>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</activity-ugc>
+
+<script>
+  window.customElements.get('activity-ugc') ||
+    window.customElements.define(
+      'activity-ugc',
+      class extends HTMLElement {
+        constructor() {
+          super();
+        }
+
+        connectedCallback() {
+          this._panels = [this.querySelector('.theme-prizes'), this.querySelector('.weekly-highlights')];
+          this._countdown = this.querySelector('.activity-ugc__countdown');
+          this._activeTabIndex = 0;
+
+          if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', () => {
+              this._initSwipers();
+              this._initCollapsible();
+            });
+          } else {
+            this._initSwipers();
+            this._initCollapsible();
+          }
+
+          if (this._countdown) {
+            const triggerId = this._countdown.dataset.triggerElementId;
+            this._triggerEl = triggerId ? document.getElementById(triggerId) : null;
+            if (this._triggerEl) {
+              // 先短暂显示以测量 countdown 初始位置，再隐藏
+              this._countdown.style.visibility = 'hidden';
+              this._countdown.style.display = '';
+              this._countdownTop = this._countdown.getBoundingClientRect().top;
+              this._countdown.style.display = 'none';
+              this._countdown.style.visibility = '';
+
+              const checkTriggerOverlap = () => {
+                if (this._activeTabIndex !== 0) return;
+                const triggerBottom = this._triggerEl.getBoundingClientRect().bottom;
+                this._countdown.style.display = triggerBottom <= this._countdownTop ? '' : 'none';
+              };
+
+              this._scrollHandler = checkTriggerOverlap;
+              window.addEventListener('scroll', this._scrollHandler, { passive: true });
+            }
+          }
+
+          const tabsButton = this.querySelector('tabs-button');
+          if (tabsButton) {
+            tabsButton.addEventListener('tab:changed', (e) => {
+              this._activeTabIndex = e.detail.index;
+              this._panels.forEach((panel, i) => {
+                if (panel) panel.style.display = i === e.detail.index ? 'block' : 'none';
+              });
+              if (this._countdown) {
+                if (e.detail.index !== 0) {
+                  this._countdown.style.display = '';
+                } else if (this._scrollHandler) {
+                  this._scrollHandler();
+                }
+              }
+            });
+          }
+
+          this._startCountdown();
+          this._watchCountdownVisibility();
+        }
+
+        _updateBodyPadding() {
+          if (!this._countdown) return;
+          // 1536px+ 时 countdown 变为侧边定位，不占底部空间
+          const isBottomFixed = window.matchMedia('(max-width: 1535px)').matches;
+          const isVisible = this._countdown.style.display !== 'none';
+          document.body.style.paddingBottom = isBottomFixed && isVisible ? this._countdown.offsetHeight + 'px' : '';
+        }
+
+        _watchCountdownVisibility() {
+          if (!this._countdown) return;
+          // 监听 countdown style 变化（display 切换时自动同步 padding）
+          this._countdownObserver = new MutationObserver(() => this._updateBodyPadding());
+          this._countdownObserver.observe(this._countdown, { attributes: true, attributeFilter: ['style'] });
+          // 视口宽度变化时重新计算（responsive 断点切换）
+          this._resizeHandler = () => this._updateBodyPadding();
+          window.addEventListener('resize', this._resizeHandler, { passive: true });
+          // 初始计算一次
+          this._updateBodyPadding();
+        }
+
+        _initCollapsible() {
+          this.querySelectorAll('[data-read-more]').forEach((btn) => {
+            const content = btn.closest('.we-container').querySelector('[data-collapsible]');
+            if (!content) return;
+            const collapsedHeight = parseInt(content.style.maxHeight);
+
+            btn.addEventListener('click', () => {
+              const expanded = content.classList.contains('is-expanded');
+              if (expanded) {
+                content.style.maxHeight = collapsedHeight + 'px';
+                content.classList.remove('is-expanded');
+                btn.textContent = btn.dataset.moreText;
+              } else {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                content.classList.add('is-expanded');
+                btn.textContent = btn.dataset.lessText;
+              }
+            });
+          });
+        }
+
+        _initSwipers() {
+          this._swipers = [];
+
+          const participateEl = this.querySelector('.participate-list.swiper');
+          if (participateEl) {
+            this._swipers.push(
+              new Swiper(participateEl, {
+                slidesPerView: 'auto',
+                spaceBetween: 16,
+                pagination: {
+                  el: participateEl.querySelector('.swiper-pagination'),
+                },
+              })
+            );
+          }
+        }
+
+        _getEndTimestamp(dateStr, timezone) {
+          if (!dateStr) return null;
+          const [datePart, timePart = '00:00:00'] = dateStr.trim().split(' ');
+          const [y, mo, d] = datePart.split('-').map(Number);
+          const [h, m, s] = timePart.split(':').map(Number);
+          if (timezone === 'system_time') {
+            return new Date(y, mo - 1, d, h, m, s).getTime();
+          }
+          // 将指定时区的本地时间转为 UTC 时间戳
+          const utcMs = Date.UTC(y, mo - 1, d, h, m, s);
+          const fmt = new Intl.DateTimeFormat('en-US', {
+            timeZone: timezone,
+            year: 'numeric',
+            month: 'numeric',
+            day: 'numeric',
+            hour: 'numeric',
+            minute: 'numeric',
+            second: 'numeric',
+            hour12: false,
+          });
+          const parts = fmt.formatToParts(new Date(utcMs));
+          const get = (type) => parseInt(parts.find((p) => p.type === type).value, 10);
+          const tzMs = Date.UTC(
+            get('year'),
+            get('month') - 1,
+            get('day'),
+            get('hour') % 24,
+            get('minute'),
+            get('second')
+          );
+          return utcMs + (utcMs - tzMs);
+        }
+
+        _startCountdown() {
+          if (!this._countdown) return;
+          const endTs = this._getEndTimestamp(this._countdown.dataset.endDate, this._countdown.dataset.timezone);
+          const numEl = this._countdown.querySelector('[data-countdown-number]');
+          if (!endTs || !numEl) return;
+
+          const tick = () => {
+            const diff = endTs - Date.now();
+            if (diff <= 0) {
+              numEl.textContent = '0';
+              return;
+            }
+            numEl.textContent = Math.ceil(diff / 86400000);
+          };
+          tick();
+          this._countdownTimer = setInterval(tick, 60000);
+        }
+
+        disconnectedCallback() {
+          window.removeEventListener('scroll', this._scrollHandler);
+          window.removeEventListener('resize', this._resizeHandler);
+          this._countdownObserver?.disconnect();
+          clearInterval(this._countdownTimer);
+          this._swipers?.forEach((s) => s.destroy(true, true));
+          document.body.style.paddingBottom = '';
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "UGC Activity",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "tab_labels",
+      "label": "Tab Labels",
+      "info": "One label per tab, separated by commas. E.g. Theme & Prizes,Weekly Highlights",
+      "default": "Theme & Prizes,Weekly Highlights"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "countdown",
+      "name": "Countdown",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "end_date",
+          "label": "End Date",
+          "info": "Format: YYYY-MM-DD HH:MM:SS (e.g. 2026-07-01 00:00:00)",
+          "placeholder": "2026-07-01 00:00:00"
+        },
+        {
+          "type": "select",
+          "id": "timezone",
+          "label": "Timezone",
+          "default": "America/New_York",
+          "options": [
+            { "value": "system_time", "label": "Visitor's local time" },
+            { "value": "America/New_York", "label": "UTC-5/4 New York" },
+            { "value": "America/Los_Angeles", "label": "UTC-8/7 Los Angeles" },
+            { "value": "America/Chicago", "label": "UTC-6/5 Chicago" },
+            { "value": "Europe/London", "label": "UTC+0/1 London" },
+            { "value": "Europe/Paris", "label": "UTC+1/2 Paris" },
+            { "value": "Asia/Shanghai", "label": "UTC+8 Shanghai" },
+            { "value": "Asia/Tokyo", "label": "UTC+9 Tokyo" },
+            { "value": "Australia/Sydney", "label": "UTC+10/11 Sydney" }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "prefix_text",
+          "label": "Prefix Text",
+          "default": "Countdown to"
+        },
+        {
+          "type": "text",
+          "id": "unit_text",
+          "label": "Unit Text",
+          "default": "Days"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button Text",
+          "default": "Enter Now"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button Link"
+        },
+        {
+          "type": "text",
+          "id": "trigger_element_id",
+          "label": "Trigger Element ID",
+          "info": "Countdown shows after this element scrolls out of view. Enter the element's id attribute (without #)."
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "name": "Content",
+      "settings": [
+        {
+          "type": "text",
+          "id": "id",
+          "label": "Block ID"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Desc"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content"
+        },
+        {
+          "type": "checkbox",
+          "id": "content_col",
+          "label": "Content Col",
+          "default": false
+        },
+        {
+          "type": "header",
+          "content": "Collapsible"
+        },
+        {
+          "type": "checkbox",
+          "id": "collapsible",
+          "label": "Enable collapsible",
+          "default": false
+        },
+        {
+          "type": "range",
+          "id": "collapsed_height",
+          "label": "Collapsed height (px)",
+          "min": 60,
+          "max": 400,
+          "step": 10,
+          "default": 120
+        },
+        {
+          "type": "text",
+          "id": "read_more_text",
+          "label": "Read More text",
+          "default": "+ Read More"
+        },
+        {
+          "type": "text",
+          "id": "read_less_text",
+          "label": "Read Less text",
+          "default": "- Read Less"
+        }
+      ]
+    },
+    {
+      "type": "prize",
+      "name": "prize",
+      "settings": [
+        {
+          "type": "text",
+          "id": "id",
+          "label": "Block ID"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Prizes"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Desc",
+          "default": "When you share father’s Day Gift the contest, please add the tag #2026WeCreatFatherGift"
+        },
+        {
+          "type": "header",
+          "content": "Grand Prize"
+        },
+        {
+          "type": "text",
+          "id": "grand_title",
+          "label": "Grand Prize Title",
+          "default": "Featured Machine Prize"
+        },
+        {
+          "type": "text",
+          "id": "grand_tag",
+          "label": "Grand Prize Tag",
+          "default": "Grand Prize"
+        },
+        {
+          "type": "image_picker",
+          "id": "grand_image",
+          "label": "Grand Prize Image"
+        },
+        {
+          "type": "text",
+          "id": "grand_desc",
+          "label": "Grand Prize Description"
+        },
+        {
+          "type": "text",
+          "id": "grand_winners",
+          "label": "Grand Prize Winners",
+          "default": "1 Winner"
+        }
+      ]
+    },
+    {
+      "type": "participate",
+      "name": "Participate",
+      "settings": [
+        {
+          "type": "text",
+          "id": "id",
+          "label": "Block ID"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Prizes"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button",
+          "default": "Join the Challenge"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Link"
+        }
+      ]
+    },
+    {
+      "type": "participateitem",
+      "name": "Participate Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "key",
+          "label": "Key"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Prizes"
+        },
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Content"
+        }
+      ]
+    },
+    {
+      "type": "prizeitem",
+      "name": "Prize Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Prize Name",
+          "default": "First Prize"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Prize Image"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Prize Value",
+          "default": "$300 WECREAT Gift Card"
+        },
+        {
+          "type": "text",
+          "id": "winners",
+          "label": "Winners",
+          "default": "2 Winners"
+        }
+      ]
+    },
+    {
+      "type": "highlight_item",
+      "name": "Highlight Item",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "info",
+          "label": "Title"
+        },
+        {
+          "type": "text",
+          "id": "auth",
+          "label": "Author",
+          "info": "e.g. @username"
+        }
+      ]
+    },
+    {
+      "type": "celebrate",
+      "name": "Celebrate",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Ready to Celebrate Dad?"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Desc",
+          "default": "Fire up your WeCreat, craft something meaningful, and share it with the world."
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button",
+          "default": "Join the Challenge"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "UGC Activity"
+    }
+  ]
+}
+{% endschema %}

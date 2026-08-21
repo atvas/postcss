@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.0/dist/cdn.min.js"></script>
+
+
+</head>
+
+<body>
+    <style>
+        .section-competitor {
+            padding: var(--spacer9) 16px 0;
+        }
+
+        .section-competitor .heading {
+            text-align: center;
+            margin-bottom: var(--spacer10);
+        }
+
+        .section-competitor .competitor_wrapper {
+            position: relative;
+            overflow: hidden;
+            transition: all .55s ease-in-out;
+        }
+
+        .section-competitor .competitor_wrapper.expand .mask{
+            background: transparent;
+            position: relative;
+            margin-top: 16px
+        }
+
+        .section-competitor .competitor_wrapper.expand .mask svg{
+            transform: rotate(180deg);
+        }
+
+        .section-competitor .competitor_wrapper img {
+            width: 100%;
+        }
+
+        .section-competitor .competitor_wrapper .mask {
+            position: absolute;
+            z-index: 1;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 0%, #FFF 79.76%);
+            display: flex;
+            align-items: end;
+            justify-content: center;
+            height: 40%;
+        }
+
+        .section-competitor .competitor_wrapper .view-more {
+            color: #8100F5;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+    </style>
+    <div class="section-competitor" id="section-competitor"
+        x-data="{expand : false , isMobile : window.innerWidth < 758}">
+        <div class="we-container">
+            <div class="heading">
+                <div class="header-m">Here’s How We Stand Out</div>
+            </div>
+            <!-- PC -->
+            <div class="competitor_wrapper pc-only" :class="expand && 'expand'" x-show="expand" x-collapse.min.600px>
+                <a data-pswp='true' data-pswp-width="1470" data-pswp-height="2294"
+                    href="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644"
+                        alt="">
+                </a>
+                <div class="mask">
+                    <div class="view-more" @click="expand = !expand">
+                        <span class="body-base" x-text="expand ? 'View Less' : 'View More'">View More</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none">
+                            <path d="M18 9L12 15L6 9" stroke="#8100F5" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <!-- MOB -->
+            <div class="competitor_wrapper mob-only" :class="expand && 'expand'"  x-show="expand" x-collapse.min.200px>
+                <a data-pswp='true' data-pswp-width="1470" data-pswp-height="2294"
+                    href="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644">
+                    <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644"
+                        alt="">
+                </a>
+                <div class="mask">
+                    <div class="view-more" @click="expand = !expand">
+                        <span class="body-base" x-text="expand ? 'View Less' : 'View More'">View More</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="none">
+                            <path d="M18 9L12 15L6 9" stroke="#8100F5" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <style>
+        .section_expand_show_option {
+          padding:0 16px  var(--spacer9);
+          background: #EDF6F7;
+        }
+      
+        .section_expand_show_option .we-container {
+          display: flex;
+          justify-content: center;
+        }
+      
+        .section_expand_show_option a {
+             
+        text-decoration: none;
+          background: #EDF6F7;
+          padding: 13px 24px;
+          border-radius: 50px;
+          border: 1px solid #000000;
+          display: flex;
+          font-size: 16px;
+          color:#000000;
+          line-height: 22px;
+          align-items: center;
+          cursor: pointer;
+          gap: 8px;
+          transition: all .45s ease-in-out;
+        }
+      
+        .section_expand_show_option a:hover{
+          background: #8100f5;
+          color: #fff;
+          border-color: #8100f5;
+        }
+      
+        .section_expand_show_option a:hover svg{
+          color: #FFFFFF;
+          stroke:#FFFFFF !important;
+      
+        }
+      
+        .section_expand_show_option a svg {
+          transition: all 0.3s ease-in-out;
+          stroke: #000000;
+        } 
+      </style>
+      
+      <div>
+          <div class="section_expand_show_option">
+              <div class="we-container">
+                <a data-pswp='true' data-pswp-width="1470" data-pswp-height="2294"
+                    href="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644">
+                    <span>Compare with Other Brands</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <g clip-path="url(#clip0_1_34374)">
+                            <path d="M11.9998 23.1109C18.1363 23.1109 23.1109 18.1363 23.1109 11.9998C23.1109 5.86328 18.1363 0.888672 11.9998 0.888672C5.86328 0.888672 0.888672 5.86328 0.888672 11.9998C0.888672 18.1363 5.86328 23.1109 11.9998 23.1109Z"  stroke-linejoin="round"/>
+                            <path d="M12.0005 7.55566V16.4446"  stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7.55566 12H16.4446"  stroke-linecap="round" stroke-linejoin="round"/>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_1_34374">
+                                <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    </a>
+              </div>
+          </div>
+      </div>
+    
+
+
+    <script type="module">
+        import { PhotoSwipeLightbox } from "https://wecreat.com/cdn/shop/t/114/assets/vendor.min.js?v=20880576495916334881745204058";
+        const photoswipeCompetitor = new PhotoSwipeLightbox({
+            pswpModule: () => import("https://wecreat.com/cdn/shop/t/114/assets/photoswipe.min.js?v=96595610301167188461745204076"),
+            gallery: '#section-competitor',
+            children: "a[data-pswp='true']",
+            // bgOpacity: 1,
+            arrowPrev: false,
+            arrowNext: false,
+            zoom: false,
+            padding: { top: 40, bottom: 40, left: 16, right: 16 },
+            tapAction: 'close',
+            wheelToZoom: true,
+            // counter: false,
+            closeSVG: `<svg fill="none" xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+      <path d="M56 28C56 12.536 43.464 0 28 0S0 12.536 0 28s12.536 28 28 28 28-12.536 28-28Z" fill="#fff"/>
+      <path d="M55.5 28C55.5 12.812 43.188.5 28 .5S.5 12.812.5 28 12.812 55.5 28 55.5 55.5 43.188 55.5 28Z" stroke="#252627" stroke-opacity=".12"/>
+      <path d="m22.344 22.343 11.313 11.314m-11.313 0 11.313-11.313" stroke="#252627" stroke-width="2"/>
+    </svg>`,
+        });
+        photoswipeCompetitor.init();
+
+        
+    </script>
+
+
+
+
+
+
+
+
+<style>
+    .section_expand_show_option {
+      padding:0 16px  var(--spacer9);
+      background: #EDF6F7;
+    }
+  
+    .section_expand_show_option .we-container {
+      display: flex;
+      justify-content: center;
+    }
+  
+    .section_expand_show_option button {
+      background: #EDF6F7;
+      padding: 14px 24px;
+      border-radius: 50px;
+      border: 1px solid #000000;
+      display: flex;
+      font-size: 16px;
+      line-height: 22px;
+      align-items: center;
+      font-weight: 700;
+      cursor: pointer;
+      gap: 8px;
+      transition: all .45s ease-in-out;
+    }
+  
+    .section_expand_show_option button:hover{
+      background: #8100f5;
+      color: #fff;
+      border-color: #8100f5;
+    }
+  
+    .section_expand_show_option button:hover svg{
+      color: #FFFFFF;
+      stroke:#FFFFFF !important;
+  
+    }
+  
+    .section_expand_show_option button svg {
+      transition: all 0.3s ease-in-out;
+      stroke: #000000;
+    }
+  
+    .section_expand_show_option button[disabled] {
+      color: #000000;
+    }
+  
+    .section_expand_show_wrapper{
+      width: 100%;
+      overflow: auto;
+      padding: var(--spacer10) 0;
+      display: flex;
+      height: 100%;
+    }
+    .section_expand_show_wrapper .we-container {
+      position: relative;
+      background: #FFFFFF;
+      border-radius: 24px;
+      width: 100%;
+      max-width: 1200px;
+      height: fit-content;
+    }
+  
+    .section_expand_show_wrapper .rtr-wrapper {
+      padding:  0   var(--spacer6)  var(--spacer6);
+      display: flex;
+      flex-direction: column;
+    }
+  
+    .section_expand_show_wrapper .rtr-wrapper img{
+      width: 100%;
+    }
+    .section_expand_show_wrapper .close {
+      text-align: center;
+      position: sticky;
+      display: flex;
+      top: 16px;
+      justify-content: flex-end;
+      right: 0;
+      padding-right: 16px;
+      min-height: var(--spacer6);
+    }
+  
+    .section_expand_show_wrapper .close svg {
+      cursor: pointer;
+    }
+  
+    .popup_table_vista{
+      z-index:99999;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #00000080;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      display: none;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+    @media(max-width: 800px){
+      .section_expand_show_wrapper .close{
+        position: absolute;
+        top: 16px;
+        right: 16px;
+      }
+      .section_expand_show_wrapper{
+        padding: 0;
+      }
+  
+      .section_expand_show_wrapper .we-container{
+        border-radius: 0;
+        width: fit-content;
+        padding: 64px 16px;
+        min-height: 100vh;
+        position: inherit;
+      }
+  
+      .section_expand_show_wrapper .rtr-wrapper{
+        padding: 0;
+      }
+    }
+  
+    .popup_table_vista.active{
+      opacity: 1;
+      display: flex;
+    }
+  </style>
+  
+  <div x-data="{ open: false}">
+      <div class="section_expand_show_option">
+          <div class="we-container">
+              <button x-bind:disabled="open" @click="open = !open" x-init="$watch('open', watchOpen)">
+                  <span>Compare with Other Brands</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <g clip-path="url(#clip0_1_34374)">
+                          <path d="M11.9998 23.1109C18.1363 23.1109 23.1109 18.1363 23.1109 11.9998C23.1109 5.86328 18.1363 0.888672 11.9998 0.888672C5.86328 0.888672 0.888672 5.86328 0.888672 11.9998C0.888672 18.1363 5.86328 23.1109 11.9998 23.1109Z"  stroke-linejoin="round"/>
+                          <path d="M12.0005 7.55566V16.4446"  stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M7.55566 12H16.4446"  stroke-linecap="round" stroke-linejoin="round"/>
+                      </g>
+                      <defs>
+                          <clipPath id="clip0_1_34374">
+                              <rect width="24" height="24" fill="white"/>
+                          </clipPath>
+                      </defs>
+                  </svg>
+              </button>
+          </div>
+      </div>
+      <div x-bind:class="open ? 'popup_table_vista active' : 'popup_table_vista'" @click="open = !open">
+          <div class="section_expand_show_wrapper"  >
+              <div class="we-container" @click.stop>
+                  <div class="close" @click="open = !open">
+                      <svg  width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <g id="Frame">
+                              <path id="Vector" d="M20 36.6667C29.2048 36.6667 36.6667 29.2047 36.6667 20C36.6667 10.7952 29.2048 3.33333 20 3.33333C10.7953 3.33333 3.33337 10.7952 3.33337 20C3.33337 29.2047 10.7953 36.6667 20 36.6667Z" stroke="#333333" stroke-width="2.5" stroke-linejoin="round"/>
+                              <path id="Vector_2" d="M24.7146 15.2856L15.2865 24.7137" stroke="#333333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              <path id="Vector_3" d="M15.2865 15.2856L24.7146 24.7137" stroke="#333333" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                          </g>
+                      </svg>
+  
+                  </div>
+  
+                  <div class="rtr-wrapper">
+                      <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/8d359c22844da18d194af6a4ccd860ea_414d4b62-b0e8-4f78-8df8-6a144c76a280.png?v=1745552644" alt="">
+  
+  
+                  </div>
+              </div>
+  
+          </div>
+      </div>
+  </div>
+  
+  
+  <script>
+      function watchOpen(value){
+          console.log(value);
+          if (value) {
+              weUtil.disableScroll()
+          }else{
+              weUtil.enableScroll()
+          }
+      }
+  </script>
+</body>
+
+</html>

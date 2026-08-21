@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <style>
+        .product-group {
+            padding: var(--spacer9) 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="product-group">
+        <div class="we-container">
+            <div class="product-group__heading">
+                <h2 class="header-m">Introducing Machines</h2>
+            </div>
+            <div class="product-group__list">
+                <a href="https://store.insta360.com" class="product-group__item" is="hover-autoplay-video">
+                    <video muted loop class="bg"
+                        src="https://cdn.shopify.com/videos/c/o/v/2ac04314cbb4432db596a0adde5cbf93.mp4"></video>
+                    <div class="product-group__item-content">
+                        <div class="image-box">
+                            <img src="https://cdn.shopify.com/s/files/1/0467/7985/9095/files/P2S_8b1bf678-b9fd-4577-87c4-3c77e90af05d.jpg?v=1730800512"
+                                alt="">
+                            <div class="color-options">
+                                <span style="background: #fff;"></span>
+                                <span style="background: #434749;"></span>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="title title-l">Vision Pro</div>
+                            <div class="message">Flagship 45W Diode Laser Cutter</div>
+                            <div class="tabs">
+                                <span>Small Business</span>
+                                <span>*XX*XX bed size</span>
+                                <span>BeamFocus for XX wood cutting</span>
+                                <span>3m Autopassthrough</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-group__item-bottom">
+                        <div class="price">From $1699.99</div>
+                        <div class="cta">Learn More</div>
+                    </div>
+                </a>
+                <a class="product-group__item" is="hover-autoplay-video">
+                    <video muted loop class="bg"
+                        src="https://media.insta360.com/static/63cd7e2bb65d309d2d960dd7090d8397/WATER-SPORT-16-9.mp4"></video>
+                    <div class="product-group__item-content">
+                        <div class="image-box">
+                            <img src="https://cdn.shopify.com/s/files/1/0467/7985/9095/files/P2S_8b1bf678-b9fd-4577-87c4-3c77e90af05d.jpg?v=1730800512"
+                                alt="">
+                            <div class="color-options">
+                                <span style="background: #fff;"></span>
+                                <span style="background: #434749;"></span>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="title title-l">Vision Pro</div>
+                            <div class="message">Flagship 45W Diode Laser Cutter</div>
+                            <div class="tabs">
+                                <span>Small Business</span>
+                                <span>*XX*XX bed size</span>
+                                <span>BeamFocus for XX wood cutting</span>
+                                <span>3m Autopassthrough</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-group__item-bottom">
+                        <div class="price">From $1699.99</div>
+                        <div class="cta">Learn More</div>
+                    </div>
+                </a>
+                <a class="product-group__item" is="hover-autoplay-video">
+                    <video muted loop class="bg"
+                        src="https://media.insta360.com/static/02cefcdb94613dec71ee4b0895880de3/Biking-16-9.mp4"></video>
+                    <div class="product-group__item-content">
+                        <div class="image-box">
+                            <img src="https://cdn.shopify.com/s/files/1/0467/7985/9095/files/P2S_8b1bf678-b9fd-4577-87c4-3c77e90af05d.jpg?v=1730800512"
+                                alt="">
+                            <div class="color-options">
+                                <span style="background: #fff;"></span>
+                                <span style="background: #434749;"></span>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="title title-l">Vision Pro</div>
+                            <div class="message">Flagship 45W Diode Laser Cutter</div>
+                            <div class="tabs">
+                                <span>Small Business</span>
+                                <span>*XX*XX bed size</span>
+                                <span>BeamFocus for XX wood cutting</span>
+                                <span>3m Autopassthrough</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-group__item-bottom">
+                        <div class="price">From $1699.99</div>
+                        <div class="cta">Learn More</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        customElements.define('hover-autoplay-video', class extends HTMLAnchorElement {
+            constructor() {
+                super();
+                this.video = this.querySelector('video');
+                this.addEventListener('mouseenter', () => {
+                    this.video.currentTime = 0;
+                    this.video.play();
+                });
+                this.addEventListener('mouseleave', () => {
+                    this.video.pause();
+                });
+            }
+        }, { extends: 'a' });
+    </script>
+
+</body>
+
+</html>

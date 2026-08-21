@@ -1,0 +1,438 @@
+{% style %}
+  /* yonghubeishu */
+  user-endorsement {
+    display: block;
+    max-width: 100vw;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    padding-top: var(--mob-padding-top);
+    padding-bottom: var(--mob-padding-bottom);
+  }
+  @media (min-width: 768px) {
+    user-endorsement {
+      padding-top: var(--pc-padding-top);
+      padding-bottom: var(--pc-padding-bottom);
+    }
+  }
+  user-endorsement .user-endorsement__heading {
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__heading {
+      margin-bottom: 40px;
+    }
+  }
+  user-endorsement .user-endorsement__heading .title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--section-title);
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__heading .title {
+      font-size: 40px;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper {
+    overflow: visible;
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-button-prev,
+  user-endorsement .user-endorsement__wrapper .swiper-button-next {
+    display: none;
+    height: 48px;
+    width: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    background-color: rgba(0, 0, 0, 0.3);
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-button-prev,
+    user-endorsement .user-endorsement__wrapper .swiper-button-next {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-button-prev,
+  user-endorsement .user-endorsement__wrapper .swiper-button-next {
+    transition: background 0.3s ease;
+    --swiper-navigation-size: 16px;
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-button-prev:hover,
+  user-endorsement .user-endorsement__wrapper .swiper-button-next:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-button-prev::after,
+  user-endorsement .user-endorsement__wrapper .swiper-button-next::after {
+    font-weight: 700;
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    max-width: 660px;
+    flex-direction: column;
+    background-color: var(--block-slide-bg);
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide {
+      flex-direction: row;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .image {
+    width: 100%;
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide .image {
+      width: 50%;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .image img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex: 1 1 0%;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+    padding-bottom: 24px;
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide .info {
+      padding: 24px;
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .info .content {
+    font-size: 14px;
+    line-height: 110%;
+    color: var(--block-content-color);
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide .info .content {
+      font-size: 16px;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .info .content svg {
+    margin-bottom: 16px;
+    width: 32px;
+    height: 32px;
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide .info .content svg {
+      margin-bottom: 24px;
+      width: 48px;
+      height: 48px;
+    }
+  }
+  user-endorsement .user-endorsement__wrapper .swiper-slide .info .logo img {
+    height: 26px;
+    width: auto;
+  }
+  @media (min-width: 768px) {
+    user-endorsement .user-endorsement__wrapper .swiper-slide .info .logo img {
+      height: 32px;
+    }
+  }
+{% endstyle %}
+
+<user-endorsement
+  style="
+    --bg-color: {{ section.settings.bg_color }};
+    --pc-padding-top: {{ section.settings.padding_top }}px;
+    --pc-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --mob-padding-top: {{ section.settings.padding_top_M }}px;
+    --mob-padding-bottom: {{ section.settings.padding_bottom_M }}px;
+    --section-title: {{ section.settings.section_title }};
+    --block-slide-bg: {{ section.settings.block_slide_bg }};
+    --block-content-color: {{ section.settings.block_content_color }};
+  "
+  data-autoplay="{{ section.settings.enable_autoplay }}"
+  data-autoplay-delay="{{ section.settings.autoplay_delay }}"
+  {% if section.settings.box_id != blank %}
+    id="{{ section.settings.box_id }}"
+  {% endif %}
+  {% if section.settings.box_class != blank %}
+    class="{{ section.settings.box_class }}"
+  {% endif %}
+>
+  <div class="{{ section.settings.section_width }}">
+    <div class="user-endorsement__heading">
+      {% if section.settings.heading_title != blank %}
+        <h2 class="title">{{ section.settings.heading_title }}</h2>
+      {% endif %}
+    </div>
+    <div class="user-endorsement__wrapper swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          <div class="swiper-slide" {{ block.shopify_attributes }}>
+            <div class="image">
+              {% assign mob_img = block.settings.mob_image | default: block.settings.image %}
+              {% if block.settings.image != blank %}
+                {{
+                  block.settings.image
+                  | image_url: width: 900
+                  | image_tag: class: 'pc-img hidden md:block', loading: 'lazy'
+                }}
+              {% endif %}
+              {% if mob_img != blank %}
+                {{ mob_img | image_url: width: 900 | image_tag: class: 'mob-img md:hidden', loading: 'lazy' }}
+              {% endif %}
+              {% if block.settings.image == blank and mob_img == blank %}
+                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+              {% endif %}
+            </div>
+            <div class="info">
+              {% if block.settings.content != blank %}
+                <div class="content">
+                  {{ block.settings.content }}
+                </div>
+              {% endif %}
+              {% if block.settings.logo != blank %}
+                <div class="logo">
+                  {{ block.settings.logo | image_url: width: 200 | image_tag: loading: 'lazy' }}
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</user-endorsement>
+
+<script type="module">
+  import Swiper from 'https://unpkg.com/swiper@8/swiper-bundle.esm.browser.min.js';
+
+  window.customElements.get('user-endorsement') ||
+    window.customElements.define(
+      'user-endorsement',
+      class extends HTMLElement {
+        constructor() {
+          super();
+        }
+        connectedCallback() {
+          if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', () => this.init());
+          } else {
+            this.init();
+          }
+        }
+        init() {
+          const swiperEl = this.querySelector('.swiper');
+          if (!swiperEl) return;
+
+          const autoplayEnabled = this.getAttribute('data-autoplay') !== 'false';
+          const autoplayDelay = (parseInt(this.getAttribute('data-autoplay-delay')) || 4) * 1000;
+
+          new Swiper(swiperEl, {
+            slidesPerView: 'auto',
+            spaceBetween: 16,
+            loop: true,
+            autoplay: autoplayEnabled
+              ? {
+                  delay: autoplayDelay,
+                  disableOnInteraction: false,
+                }
+              : false,
+            navigation: {
+              nextEl: '.swiper-button-next',
+              prevEl: '.swiper-button-prev',
+            },
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "用户背书",
+  "disabled_on": {
+    "groups": ["footer", "header"]
+  },
+  "tag": "section",
+  "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "容器宽度选择",
+      "default": "page-width",
+      "options": [
+        { "value": "full-width", "label": "全宽" },
+        { "value": "page-width", "label": "容器宽度" }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "box_id",
+      "label": "盒子ID名"
+    },
+    {
+      "type": "text",
+      "id": "box_class",
+      "label": "盒子类名"
+    },
+    {
+      "type": "header",
+      "content": "标题区"
+    },
+    {
+      "type": "text",
+      "id": "heading_title",
+      "label": "标题",
+      "default": "Media Endorsements"
+    },
+    {
+      "type": "header",
+      "content": "轮播设置"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_autoplay",
+      "label": "开启自动轮播",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_delay",
+      "label": "自动轮播间隔",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "unit": "s",
+      "default": 4
+    },
+    {
+      "type": "header",
+      "content": "间距设置"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "padding_top_M",
+      "label": "移动端上边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_M",
+      "label": "移动端下边距",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "header",
+      "content": "色值配置区"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "背景颜色",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "section_title",
+      "label": "标题颜色",
+      "default": "#181818"
+    },
+    {
+      "type": "color",
+      "id": "block_slide_bg",
+      "label": "卡片背景",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "color",
+      "id": "block_content_color",
+      "label": "内容颜色",
+      "default": "#000000"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "用户背书",
+      "type": "endorsement",
+      "settings": [
+        {
+          "type": "header",
+          "content": "图片配置"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "PC 端图片"
+        },
+        {
+          "type": "image_picker",
+          "id": "mob_image",
+          "label": "移动端图片",
+          "info": "留空则默认使用 PC 端图片"
+        },
+        {
+          "type": "header",
+          "content": "内容配置"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "正文内容",
+          "info": "支持 HTML，可放置 SVG 图标 + 文字"
+        },
+        {
+          "type": "image_picker",
+          "id": "logo",
+          "label": "Logo 图片"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "用户背书",
+      "category": "新增功能版块"
+    }
+  ]
+}
+{% endschema %}

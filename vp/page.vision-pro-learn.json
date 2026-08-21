@@ -1,0 +1,1721 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "vision_section_scroll_HicyqR": {
+      "type": "vision-section-scroll",
+      "blocks": {
+        "left_4TXRxg": {
+          "type": "left",
+          "settings": {
+            "title": "Overview",
+            "section_id": "overview"
+          }
+        },
+        "left_hG4Qhi": {
+          "type": "left",
+          "settings": {
+            "title": " BeamFocus™",
+            "section_id": "BeamFocus"
+          }
+        },
+        "left_VTbykf": {
+          "type": "left",
+          "settings": {
+            "title": "Bed Size",
+            "section_id": "ben-size"
+          }
+        },
+        "left_Ppykj3": {
+          "type": "left",
+          "settings": {
+            "title": " Smart & Easy",
+            "section_id": "smart-easy"
+          }
+        },
+        "left_Vftztf": {
+          "type": "left",
+          "settings": {
+            "title": "Specs",
+            "section_id": "spacs"
+          }
+        },
+        "left_i7frRQ": {
+          "type": "left",
+          "settings": {
+            "title": "FAQ",
+            "section_id": "faq"
+          }
+        }
+      },
+      "block_order": [
+        "left_4TXRxg",
+        "left_hG4Qhi",
+        "left_VTbykf",
+        "left_Ppykj3",
+        "left_Vftztf",
+        "left_i7frRQ"
+      ],
+      "custom_css": [
+        ".wecreat-vision,.wecreat-vision b {font-size: 18px; font-weight: 700;}",
+        ".vision-scroll-bar-item:hover {color: #8100f5;}",
+        "@media (max-width: 767px) {.vision-scroll-bar-container .wecreat-vision {display: block; }}",
+        "@media (min-width: 768px) {.vision-scroll-bar {height: auto; padding-top: 8px; padding-bottom: 8px; } .vision-scroll-bar-container .vision-scroll-bar-right {top: 0; }}"
+      ],
+      "settings": {
+        "title": "WeCreat Vision Pro",
+        "title_url": "#main",
+        "buy": "shopify://products/wecreat-vision-pro",
+        "buy_text": "Shop Now",
+        "section_show": true,
+        "buy_bg_color": "linear-gradient(180deg, rgba(129, 0, 245, 1), rgba(129, 0, 245, 1) 100%)",
+        "anchor_point_color": "#201f21",
+        "hover_color": "#8100f5"
+      }
+    },
+    "components_banner_Qczfrr": {
+      "type": "components-banner",
+      "blocks": {
+        "heading_384BNT": {
+          "type": "heading",
+          "settings": {
+            "heading": "WeCreat Vision Pro",
+            "html_tags": "h1",
+            "color": "#ffffff",
+            "font_size": "text-s"
+          }
+        },
+        "content_EAiNbm": {
+          "type": "content",
+          "settings": {
+            "content": "Cut like 60W, Engrave like 20W",
+            "color": "#ffffff",
+            "font_size": "title-l"
+          }
+        },
+        "button_RcEAFg": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "text": "Shop Now",
+            "class": "",
+            "attributes": "",
+            "link": "shopify://products/wecreat-vision-pro",
+            "open_tab": false
+          }
+        },
+        "content_4TLRyh": {
+          "type": "content",
+          "settings": {
+            "content": "<div class=\"banner-btns\">\n<a href=\"/products/wecreat-vision-pro\">\n    <button class=\"we-button  primary default  \">\n       <span>Shop Now</span> \n    </button>\n  </a>\n<button class=\"video-btn we-button  primary default   video_button \" id=\"tvc-btn\">\n    <span>Watch Video</span> \n    <svg width=\"32\" height=\"32\" viewbox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path d=\"M10 15.9999V7.91699L17 11.9585L24 15.9999L17 20.0414L10 24.0829V15.9999Z\" fill=\"white\" stroke=\"white\" stroke-width=\"2\" stroke-linejoin=\"round\"></path>\n    </svg>  \n    </button>\n</div>",
+            "color": "#201f21",
+            "font_size": "title-m"
+          }
+        },
+        "video_PEhP8j": {
+          "type": "video",
+          "disabled": true,
+          "settings": {
+            "video": "shopify://files/videos/vp-1-shopify.mp4",
+            "video_play_button": "Play",
+            "video_background": true,
+            "custom_button_text": "",
+            "custom_button_url": ""
+          }
+        },
+        "liquid_MmwRLC": {
+          "type": "liquid",
+          "settings": {
+            "liquid": "<p class=\"body-subtitle\" style=\"color:#ffffff;\">\n  {% render 'product-financing', product_handle: 'wecreat-vision-pro', text_only: true ,label:'From ${money}/mo. for ${month} months' %}\n</p>"
+          }
+        },
+        "html_J3qCwK": {
+          "type": "html",
+          "settings": {
+            "html": "<we-drawer id=\"tvc-drawer\" style=\"\n    --body-background: #00000000;\n    --path-bg: #ffffff;\n    --close-size: 32px;\n--padding-inline:0\n  \" small>\n  <div class=\"drader-main\" style=\"padding-top:24px\">\n    <video muted controls playsinline loop style=\"border-radius: var(--radius2);\" src=\"https://cdn.shopify.com/videos/c/o/v/baf2e9229a274775a9d5a6e5d8052335.mp4\"></video>\n  </div>\n</we-drawer>\n\n\n<script>\nwindow.addEventListener('DOMContentLoaded', () => {\n  const tvcDrawer = document.querySelector('we-drawer#tvc-drawer');\n    const tvcDrawerButton = document.querySelector('button#tvc-btn');\n    if (!tvcDrawer || !tvcDrawerButton) return;\n    // 1. 页面初始化遍历时，直接将 drawer 挂载到 body 下\n    document.body.appendChild(tvcDrawer);\n    // 2. 绑定点击事件：打开 Drawer 并播放视频\n    tvcDrawerButton.addEventListener('click', () => {\n      // 打开 Drawer\n      tvcDrawer.open();\n      const video = tvcDrawer.querySelector('video');\n      if (video) {\n        video.muted = true;          // 静音以确保正常自动播放\n        video.currentTime = 0;        // 重置到第一帧\n        video.play().catch(() => {});  // 触发播放并防错\n      }\n    });\n});\n</script>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_384BNT",
+        "content_EAiNbm",
+        "button_RcEAFg",
+        "content_4TLRyh",
+        "video_PEhP8j",
+        "liquid_MmwRLC",
+        "html_J3qCwK"
+      ],
+      "custom_css": [
+        ".desc p {font-weight: 400;}",
+        ".banner-btns {display: flex; gap: 16px; margin-top: var(--spacer4); justify-content: center;}",
+        ".banner-btns button {height: 52px; min-width: 168px; background: #8100f5; padding: 8px 16px; max-width: 168px; line-height: normal; font-weight: 400;}",
+        "button.video-btn {background: #00000000; border: 1px solid #ffffff; color: #fff;}",
+        "@media (max-width: 768px) {.banner-btns button {height: 46px; min-width: 142px; } .liquid_wrapper p {font-size: 14px; } button svg {width: 20px; }}"
+      ],
+      "settings": {
+        "section_id": "productPageMain",
+        "image_size": "lg",
+        "video": "shopify://files/videos/Vprobanner 横板.mp4",
+        "video_mobile": "shopify://files/videos/Vprobanner 竖板1.mp4",
+        "section_style": "tiling",
+        "content_width": 798,
+        "content_gap": "--spacer3",
+        "desktop_text_position": "top-center",
+        "mobile_text_position": "mobile-center",
+        "mobile_text_align": "mobile-text-center",
+        "mask": 55,
+        "animate__text": false,
+        "show_down_guidelines": false,
+        "section_background": "rgba(0,0,0,0)",
+        "css": "",
+        "spacer_top": "--spacer0",
+        "spacer_bottom": "--spacer0",
+        "radius": "--radius0"
+      }
+    },
+    "vision_section_17_egMLBP": {
+      "type": "vision-section-17",
+      "custom_css": [
+        ".vision-section-desc {margin-left: auto; margin-right: auto;}",
+        ".vision-section-text {margin-bottom: calc(var(--spacer6) - 8px);}",
+        "@media (max-width: 767px) {.vision-section-title, .vision-section-desc {text-align: left; } div {--radius4: 16px; --spacer9: 48px; --spacer6: 24px; }}"
+      ],
+      "settings": {
+        "show_tab_switching": false,
+        "text_absolute": false,
+        "default_display": true,
+        "image_view": false,
+        "animate__text": false,
+        "title": "Highlights at a Glance",
+        "desc": "",
+        "pc_image": "shopify://shop_images/PC_c6f4c91c-68c0-4350-9a68-8129c7f3ea18.png",
+        "mb_image": "shopify://shop_images/M_821729dc-b8ad-4389-80d9-5679aa78de8c.png",
+        "file_type": "image",
+        "section_id": "overview",
+        "text-align-title": "center",
+        "bg_color": "#272727",
+        "titlr_color": "#ffffff",
+        "content_color": "#272727",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "body-subtitle",
+        "mask_size": 40
+      }
+    },
+    "user_endorsement_RQK6YK": {
+      "type": "user-endorsement",
+      "blocks": {
+        "block_YbdBtD": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_10_e4dfbd13-ec9a-42db-8e98-d2633ac94c4d.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Large Decorative Wood Panel</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$300</div>\n                </div>"
+          }
+        },
+        "block_a9Bbq6": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_11_5f968364-c8c5-4ca7-bf0d-706c63e7c251.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Hammer of Thor Wall Art</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$100</div>\n                </div>"
+          }
+        },
+        "block_jKtrzg": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_9_5062178c-c353-406f-a16c-eb51d98334a7.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Engraved Round Tabletop</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$350</div>\n                </div>"
+          }
+        },
+        "block_4nePtj": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_12_3cd57207-d71b-4173-8949-8070236c4a83.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Halloween Light Box</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$66</div>\n                </div>"
+          }
+        },
+        "block_bV8jMT": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_13_30fff944-75a7-4812-bc91-83ead5f5dfa2.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Halloween Metal Candle Holder</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$35</div>\n                </div>"
+          }
+        },
+        "block_rcNCaz": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_14_3342145f-c115-42da-996e-62529e99091e.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Wildlife Wall Art</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$180</div>\n                </div>"
+          }
+        },
+        "block_a8GEhz": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_15_7846611c-db00-4a75-bd2b-a8b512a49c30.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Personalized Engraved Tumbler</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$45</div>\n                </div>"
+          }
+        },
+        "block_pepyVy": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_16_29fc4e45-3a97-42a3-983c-0078425149ab.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Wooden Ambient Lantern</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$79</div>\n                </div>"
+          }
+        },
+        "block_QmaqQT": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_17_5e3f9697-5afe-461d-99a2-43d952013d1b.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Custom Welcome Sign</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$120</div>\n                </div>"
+          }
+        },
+        "block_UMjXXa": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_18_bd7edc48-9bd8-4f6d-b37e-425bce96f4c4.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Vintage Wooden Sign</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$45</div>\n                </div>"
+          }
+        },
+        "block_nwHBmw": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_19_724b190d-bfdf-4e90-9425-82a4ebac2ddf.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Carved Wooden Landscape Art</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$250</div>\n                </div>"
+          }
+        },
+        "block_x6eGiz": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_20_777bab40-0db2-48f7-9f4d-f01370272bb3.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Christmas Acrylic Table Light</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$60</div>\n                </div>"
+          }
+        },
+        "block_z9idpK": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_21_188a3abb-0ae2-49fe-95a7-6efcbddd614b.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Floral Engraved Keepsake Box</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$79</div>\n                </div>"
+          }
+        },
+        "block_VQ4bYb": {
+          "type": "block",
+          "settings": {
+            "bg_color": "#fdeacc",
+            "image": "shopify://shop_images/image_22_2c150394-3884-430a-99ef-efd0554424f5.png",
+            "media_type": "image",
+            "title": "",
+            "description": "",
+            "html": "<div class=\"title-m title\">Holiday Wooden Ornament Set</div>  \n                <div class=\"dividing\"></div>\n                <div class=\"item last body-base\">\n                  <div class=\"label bold body-small\">Retail Price:</div>\n                  <div class=\"value title-m\">$25</div>\n                </div>"
+          }
+        }
+      },
+      "block_order": [
+        "block_YbdBtD",
+        "block_a9Bbq6",
+        "block_jKtrzg",
+        "block_4nePtj",
+        "block_bV8jMT",
+        "block_rcNCaz",
+        "block_a8GEhz",
+        "block_pepyVy",
+        "block_QmaqQT",
+        "block_UMjXXa",
+        "block_nwHBmw",
+        "block_x6eGiz",
+        "block_z9idpK",
+        "block_VQ4bYb"
+      ],
+      "custom_css": [
+        ".content-wrapper {background: #f5f5f5; position: static; transform: none; color: #181818; gap: 12px;}",
+        ".dividing {width: 100%; height: 1px; background: #e6e6e6;}",
+        ".last {display: flex; justify-content: space-between; align-items: center;}",
+        ".media-wrapper {min-height: auto;}",
+        ".value,.desc {color: #666;}",
+        ".swiper-slide {display: flex; flex-direction: column; max-width: 318px; height: auto; border-radius: var(--radius2);}",
+        "@media (max-width: 768px) {.desc {font-size: 16px; margin-top: 12px; } .user-endorsement__heading {text-align: left; }}"
+      ],
+      "name": "User Endorsement",
+      "settings": {
+        "title": "Turn Materials into Marketable Products",
+        "desc": "From home decor to custom corporate orders, see how Vision Pro helps you create products with best selling potential.",
+        "html": "",
+        "heading_t_color": "#272727",
+        "section_id": "",
+        "bg_color": "#fdfcff",
+        "heading_max_width": 1320,
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "black_friday": false,
+        "infinite_scroll": true,
+        "block_centered": true,
+        "block_max_width": 318,
+        "block_title_color": "#181818",
+        "block_desc_color": "#666666",
+        "block_mask": "linear-gradient(180deg, rgba(0, 0, 0, 0) 50.1%, rgba(0, 0, 0, 1) 100%)"
+      }
+    },
+    "section_image_tabs_HCj47k": {
+      "type": "section-image-tabs",
+      "blocks": {
+        "top_6RtRCU": {
+          "type": "top",
+          "settings": {
+            "tabs": "45W Diode Laser",
+            "title": "",
+            "desc": "<p>Switch between the 45W diode laser and 2W infrared laser to take on more materials. Powered by BeamFocus™ technology, the 45W diode laser cuts thicker wood, leather, acrylic, and more with clean edges, while the 2W infrared laser delivers crisp details on metals and plastics.</p>"
+          }
+        },
+        "top_nqtc9z": {
+          "type": "top",
+          "settings": {
+            "tabs": "2W Infrared Laser",
+            "title": "",
+            "desc": "<p>Elevate your engravings with the power of infrared laser module. Our switchable 2W infrared laser delivers the precision needed to engrave intricate details on stainless steel, copper, aluminum, and acrylic. Achieve professional-grade results and unlock new creative possibilities with this powerful and versatile engraving solution.</p>"
+          }
+        },
+        "block_EYihWk": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Silver",
+            "image_pc": "shopify://shop_images/Silver_b080b24b-b6cd-43f7-97c8-1e72d428882d.png",
+            "image_mob": "shopify://shop_images/Silver1.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_XACJLF": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Gold",
+            "image_pc": "shopify://shop_images/Gold.png",
+            "image_mob": "shopify://shop_images/Silver.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_DGrwNQ": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Brass Iron",
+            "image_pc": "shopify://shop_images/lron.png",
+            "image_mob": "shopify://shop_images/lron_4e474ab0-490b-472e-a6f9-88010d1426c2.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_qBNT8k": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Stainless Steel",
+            "image_pc": "shopify://shop_images/Plastic-1.png",
+            "image_mob": "shopify://shop_images/Stanless_Steel.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_nxFHhK": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Acrylic",
+            "image_pc": "shopify://shop_images/Acrylic_badad116-5327-400f-a610-1131a09f12c9.png",
+            "image_mob": "shopify://shop_images/Acrylic_4e0ad4c0-e1fa-400c-aebd-1c23a84353b0.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_RTfdze": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Plastic",
+            "image_pc": "shopify://shop_images/Plastic.png",
+            "image_mob": "shopify://shop_images/Plastic_fb0768f5-e23e-46e3-9a09-7c7dbb73827c.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_xthiBe": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Vinyl",
+            "image_pc": "shopify://shop_images/Vinyl.png",
+            "image_mob": "shopify://shop_images/Vinyl_ca7416ee-7fb6-43b9-90f5-5efb823cb4d8.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_PeQfaU": {
+          "type": "block",
+          "settings": {
+            "index": 1,
+            "icon_svg": "",
+            "title": "Other Metals",
+            "image_pc": "shopify://shop_images/Other_Metals.png",
+            "image_mob": "shopify://shop_images/Other_Metals_b6a477d8-512a-4901-a883-71a0c1961a3d.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_KreCzK": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Wood",
+            "image_pc": "shopify://shop_images/Wood_5f2de3dc-af64-4733-9627-8f7ef16ab7ae.png",
+            "image_mob": "shopify://shop_images/Wood_a1f010be-b429-4a66-80fb-9430f62656ed.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_GenTyj": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Leather",
+            "image_pc": "shopify://shop_images/Leather_249dcf98-0f84-4397-8f02-cdbaef8460de.png",
+            "image_mob": "shopify://shop_images/Leather_98b9ec6f-0514-4c1b-b72c-a8ef6d330d07.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_PW6Jnh": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Stone",
+            "image_pc": "shopify://shop_images/Stone.png",
+            "image_mob": "shopify://shop_images/Stone_bf69a596-2890-4336-8266-a2e6d9e6d5dd.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_9xEkhL": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Acrylic",
+            "image_pc": "shopify://shop_images/Acrylic_4f677127-2d40-47fa-9b93-a92d93ed21ce.png",
+            "image_mob": "shopify://shop_images/Acrylic_8167bc47-e3fb-4409-a5f1-08d0adf16603.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_gBq6Ki": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Stainless Steel",
+            "image_pc": "shopify://shop_images/Stainless_Steel_5a16b8cf-0984-4b16-91f6-faaffdc3e0b8.png",
+            "image_mob": "shopify://shop_images/Stainless_Steel_739997f8-ca5c-417b-ae15-fe2b684b3d1a.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_EQcnwg": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Cork",
+            "image_pc": "shopify://shop_images/Cork.png",
+            "image_mob": "shopify://shop_images/Cork_c546724f-ce57-471f-bb49-cd54293a380a.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_BFbx96": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Rubber",
+            "image_pc": "shopify://shop_images/Rubber.png",
+            "image_mob": "shopify://shop_images/Rubber_c0c200d6-9676-4734-8308-278284d00e74.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_mPQE3g": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Glass",
+            "image_pc": "shopify://shop_images/Glass_e2c453b4-9c57-459b-bfc6-80f7ef60aa42.png",
+            "image_mob": "shopify://shop_images/Glass_62133ad6-2fd9-497b-bab2-94e0bb2ae2b0.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        },
+        "block_A4Nky9": {
+          "type": "block",
+          "settings": {
+            "index": 0,
+            "icon_svg": "",
+            "title": "Food",
+            "image_pc": "shopify://shop_images/Food.png",
+            "image_mob": "shopify://shop_images/Food_0d042166-7b4a-47f5-a498-af6d2db715fa.png",
+            "content_title": "",
+            "desc": "",
+            "button": "Shop Now",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "top_6RtRCU",
+        "top_nqtc9z",
+        "block_EYihWk",
+        "block_XACJLF",
+        "block_DGrwNQ",
+        "block_qBNT8k",
+        "block_nxFHhK",
+        "block_RTfdze",
+        "block_xthiBe",
+        "block_PeQfaU",
+        "block_KreCzK",
+        "block_GenTyj",
+        "block_PW6Jnh",
+        "block_9xEkhL",
+        "block_gBq6Ki",
+        "block_EQcnwg",
+        "block_BFbx96",
+        "block_mPQE3g",
+        "block_A4Nky9"
+      ],
+      "custom_css": [
+        ".desc {color: #727272; font-weight: 400; margin-top: 0;}",
+        ".item:hover {color: #181818 !important;}",
+        "tabs-button {--after-background: #181818 !important;}",
+        ".list,.list:before {border-radius: 12px;}",
+        ".tabs-layer__toptabs-content {padding: 0;}",
+        ".tabs-layer__text .item {color: #666666; --a-color: #181818;}",
+        "@media (max-width: 768px) {.list .item {padding: 12px 14px; } .tabs-layer__all {padding-top: 0; } .section-image-tabs {padding: 0; } .heading {text-align: left; } .desc {font-size: 16px; text-align: left; } .tabs-layer__toptabs {align-items: start; }}"
+      ],
+      "settings": {
+        "section_id": "",
+        "title": "Master Almost  Any Material with Two Laser Power",
+        "desc": "",
+        "auto_play": false,
+        "button_style": "text",
+        "button_position_style": "bottom",
+        "content_position_style": "relative",
+        "heading_color": "#181818",
+        "bg_color": "#ffffff",
+        "content_color": "#ffffff",
+        "tabs_bg_color": "#e6e6e6",
+        "content_color_style": "all",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "heading_max_width": 1320
+      }
+    },
+    "feed_scroll_3aajyA": {
+      "type": "feed-scroll",
+      "blocks": {
+        "item_tU8iUJ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Woodworker.png",
+            "title": "Woodworker",
+            "msg": "",
+            "link": ""
+          }
+        },
+        "item_Xgnmkb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Instore_SMB.png",
+            "title": "Instore SMB",
+            "msg": "",
+            "link": ""
+          }
+        },
+        "item_cxzxxe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Sign_Maker.png",
+            "title": "Sign Maker",
+            "msg": "",
+            "link": ""
+          }
+        },
+        "item_EAjbA8": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Side-Hustle.png",
+            "title": "Side-Hustle",
+            "msg": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_tU8iUJ",
+        "item_Xgnmkb",
+        "item_cxzxxe",
+        "item_EAjbA8"
+      ],
+      "custom_css": [
+        ".info .title {font-size: 20px;}",
+        ".swiper-slide {position: relative; border-radius: 20px;}",
+        ".info {width: 100%; padding: 20px 16px; text-align: center;}",
+        "@media (max-width: 768px) {.feed-scroll__heading {margin-bottom: 16px; text-align: left; } .swiper-slide {border-radius: 16px; } .info {padding: 18px 20px; }}"
+      ],
+      "name": "Feed Scroll",
+      "settings": {
+        "title": "Your Vision, Perfected: <br> The Future of Production",
+        "desc": "",
+        "heading_center": true,
+        "section_id": "",
+        "slide_not_bg": false,
+        "swiper_col": 4,
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "section_bg": "#ffffff",
+        "h_title_color": "#181818",
+        "h_desc_color": "#666666",
+        "block_bg": "#f5f5f5",
+        "block_title_color": "#181818",
+        "block_desc_color": "#666666"
+      }
+    },
+    "custom_html_qqgW3h": {
+      "type": "custom-html",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "html": "<div id=\"BeamFocus\"></div>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "section_content_meida_xCeEVE": {
+      "type": "section-content-meida",
+      "custom_css": [
+        ".we-container {position: relative;}",
+        "@media (max-width: 768px) {.msg {font-size: 16px; aspect-ratio: 358 / 477.33; padding: 20px; border-radius: 0; line-height: 24px; } .content-mediaNEW__wrapper {border-radius: 0; aspect-ratio: 358 / 477.33; } .content-mediaNEW {padding-left: 0; padding-right: 0; } .heading {padding-left: 16px; padding-right: 16px; }}"
+      ],
+      "settings": {
+        "section_id": "BeamFocus",
+        "title": "What Makes Vision Pro Your Pro Choice?",
+        "desc": "BeamFocus is our proprietary optical system that converges laser beams to deliver a dramatically intensified energy density comparable to 60W power, for thicker cuts, blazing speeds and intricate details.",
+        "pc_video": "shopify://files/videos/8月17日(2).mp4",
+        "mb_video": "shopify://files/videos/8月17日-手机.mp4",
+        "youtube_url": "",
+        "media_type": "video",
+        "text-align": "center",
+        "mob-text-align": "mleft",
+        "bg_color": "#272727",
+        "title_color": "#eeedee",
+        "desc_color": "#ffffff",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer0",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "header-s",
+        "max_width": 1100,
+        "heading_icon_size": 200,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "#shopify-section-{{ section.id }} .msg {\n  position: absolute;\n  bottom: 0;\n  left: 0;\n  text-align: left;\n  width: 100%;\n  aspect-ratio: 16 / 9;\n  padding: var(--spacer9);\n  display: flex;\n  justify-content: center;\n  background: rgba(0, 0, 0, 0.6);\n  border-radius: var(--radius2);\n  align-items: center;\n  line-height: normal;\n}\n@media (min-width: 768px) {\n #shopify-section-{{ section.id }} .content-mediaNEW__wrapper {\n    width: 100%;\n    height: auto;\n    aspect-ratio: 16 /9;\n  }\n}",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "section_mouseover_video_kGxgfR": {
+      "type": "section-mouseover-video",
+      "blocks": {
+        "video_ehYGVd": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/亚克力对比_Shopify.mp4",
+            "image": "shopify://shop_images/image_9b08d690-0e87-49a4-9861-64a5da812d2d.png",
+            "media_type": "video",
+            "media_content": "",
+            "title": "43% Faster Engraving Speed",
+            "desc": "Vision Pro engraves 43% faster than standard 40W diode lasers. Make more, wait less with no workflow interruption.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-s",
+            "desc_max_width": 800
+          }
+        },
+        "video_TQUk8R": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/厚度对比_Shopify.mp4",
+            "image": "shopify://shop_images/8F3A4A35-294D-4C76-A268-BDBACB68D25F.png",
+            "media_type": "video",
+            "media_content": "",
+            "title": "Thicker Cuts in One Pass",
+            "desc": "39% greater cutting depth enables you to easily cut 25mm basswood and 0.1mm steel in one pass.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-s",
+            "desc_max_width": 800
+          }
+        },
+        "video_MwjFK6": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/超精细精度.mp4",
+            "image": "shopify://shop_images/image_17faf2f5-173a-4036-babe-a49c43b6c58a.png",
+            "media_type": "video",
+            "media_content": "",
+            "title": "Pinpoint Precision: 0.08 × 0.08mm Spot",
+            "desc": "The ultra-fine laser spot produces crisp lines, clean edges, and intricate engraving details—delivering finer, more precise results than standard 40W diode lasers.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-s",
+            "desc_max_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "video_ehYGVd",
+        "video_TQUk8R",
+        "video_MwjFK6"
+      ],
+      "custom_css": [
+        ".content .title {font-size: 24px;}",
+        "@media (max-width: 768px) {.content .title {color: #ffffff; font-size: 20px; } .content {background: #545454; padding: 18px 20px; } .content .desc {color: #ffffff; font-size: 14px; }}",
+        ".swiper-pagination {color: #666;}",
+        ".swiper-options {max-width: 100%;}",
+        "@media (min-width: 768px) {.content {top: inherit; bottom: 0; width: 100%; padding: 24px; background: linear-gradient( 180deg, rgba(0, 0, 0, 0) 11.06%, rgba(0, 0, 0, 0.8) 100% ); } .swiper-slide {height: 480px; } .content .desc {font-size: 16px; line-height: 22px; }}"
+      ],
+      "settings": {
+        "title": "",
+        "desc": "",
+        "section_id": "",
+        "section_style": "play_on_hover",
+        "slides_perView": 2,
+        "pc_hover_play": false,
+        "content_font_size": "header-s",
+        "title_color": "#201f21",
+        "desc_color": "#b4b2b6",
+        "bg_color": "#272727",
+        "content_bg_color": "#282828",
+        "block_color": "#edf6f7",
+        "spacer": "--spacer6",
+        "spacer_bottom": "--spacer7"
+      }
+    },
+    "section_content_meida_pgLUgU": {
+      "type": "section-content-meida",
+      "blocks": {
+        "pop_up_window_ppHPXQ": {
+          "type": "pop-up-window",
+          "settings": {
+            "title": "",
+            "image_1": "shopify://shop_images/image_23_9f771a23-c24d-4814-8886-42701fe60d59.png",
+            "s_title_1": "For Large Tumblers",
+            "s_msg_1": "True Full-Wrap engraving is achieved with the innovative expansion claw design, which grabs ahold of the tumbler tightly and securely from within.",
+            "image_2": "shopify://shop_images/image_24_a7412e27-de1e-4b8c-939a-a263bd867f6d.png",
+            "s_title_2": "For Smaller Cylindrical Objects",
+            "s_msg_2": "Full-wrap engraving is now possible on Shot Glasses and smaller cylindrical objects, thanks to the Silicone Grip design which goes through the ring studs.",
+            "image_3": "shopify://shop_images/image_100.png",
+            "s_title_3": "Jaw Chuck Rotary",
+            "s_msg_3": "For solid, non-hollow cylindrical objects",
+            "image_4": "shopify://shop_images/image_99_8fea0ecc-dfdc-4138-86fa-b7a02d991822.png",
+            "s_title_4": "Sphere Rotary",
+            "s_msg_4": "For spherical objects",
+            "image_5": "shopify://shop_images/Frame_6192_7f6e8222-d9e4-45cd-ad71-80696f8debce.png",
+            "s_title_5": "Ring Rotary",
+            "s_msg_5": "For rings and circular bracelets"
+          }
+        }
+      },
+      "block_order": [
+        "pop_up_window_ppHPXQ"
+      ],
+      "custom_css": [
+        "@media (max-width: 768px) {.msg {font-size: 16px; } .content-mediaNEW__wrapper {border-radius: 12px; }}"
+      ],
+      "settings": {
+        "section_id": "",
+        "title": "One-Pass 360° Full-Wrap Engraving",
+        "desc": "Rotary Pro makes full-wrap engraving easy. Set up in just 1 minute, secure your workpiece with the multi-jaw chuck, and position your design with 3D preview.",
+        "pc_video": "shopify://files/videos/ratary_Shopify.mp4",
+        "mb_video": "shopify://files/videos/ratary_Shopify.mp4",
+        "youtube_url": "",
+        "media_type": "video",
+        "text-align": "center",
+        "mob-text-align": "mleft",
+        "bg_color": "#272727",
+        "title_color": "#ffffff",
+        "desc_color": "#ffffff",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "max_width": 1100,
+        "heading_icon_size": 200,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "section_content_meida_V4PJkF": {
+      "type": "section-content-meida",
+      "custom_css": [
+        "@media (max-width: 768px) {.msg {font-size: 16px; }}"
+      ],
+      "settings": {
+        "section_id": "ben-size",
+        "title": "Go Big. Go Beyond. With Auto Feeder",
+        "desc": "Handle oversized projects with an 18.11\" x 137\" work area. From wall art to long wood panels, \nAuto Passthrough lets Vision Pro keep cutting and engraving in one seamless process.",
+        "pc_image": "shopify://shop_images/137_PC.png",
+        "mb_image": "shopify://shop_images/137_M_b751c09b-923d-4b97-981b-0350f001444c.png",
+        "youtube_url": "",
+        "media_type": "image",
+        "text-align": "center",
+        "mob-text-align": "mleft",
+        "bg_color": "#272727",
+        "title_color": "#ffffff",
+        "desc_color": "#ffffff",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "radius": "--radius2",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "max_width": 1100,
+        "heading_icon_size": 200,
+        "video_loop": true,
+        "animate__text": false,
+        "custom_css": "",
+        "swiper_style": "pc_tiling",
+        "slide_bg": "#d3e7ff"
+      }
+    },
+    "section_mouseover_video_YbTjc9": {
+      "type": "section-mouseover-video",
+      "blocks": {
+        "video_pxgpqP": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Vpro 上升.mp4",
+            "media_type": "video",
+            "media_content": "",
+            "title": "World’s First Auto-Lifting System",
+            "desc": "One click, and the laser head adjusts automatically to accommodate materials from 1mm to 140mm thick—no manual height adjustments, risers, or extra setup required.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-m",
+            "desc_max_width": 800
+          }
+        },
+        "video_m8dBLT": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/HD camera_Shopify.mp4",
+            "media_type": "video",
+            "media_content": "",
+            "title": "Perfect Placement. \nLess Wastage.",
+            "desc": "See exactly where your design will land with the built-in camera to avoid misalignment, wasted material, and costly rework. Compatible with MakeIt and LightBurn.",
+            "custom_liquid": "",
+            "reversal": true,
+            "heading_font_size": "header-m",
+            "desc_max_width": 800
+          }
+        },
+        "video_AWwTBK": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2026.8.11 Vpro 高度升降2.mp4",
+            "media_type": "video",
+            "media_content": "",
+            "title": "Precise Autofocus in Seconds",
+            "desc": "Built-in LiDAR scans your material, finds the ideal focal length, and automatically adjusts the Z-axis—delivering clean cuts, sharp engravings, and reliable accuracy without manual setup.",
+            "custom_liquid": "",
+            "reversal": false,
+            "heading_font_size": "header-m",
+            "desc_max_width": 800
+          }
+        }
+      },
+      "block_order": [
+        "video_pxgpqP",
+        "video_m8dBLT",
+        "video_AWwTBK"
+      ],
+      "custom_css": [
+        ".media_video_item {background: #3f3f3f; gap: 0; border-radius: 20px; overflow: hidden;}",
+        ".media {border-radius: 0;}",
+        ".content {padding: 0 40px; max-width: 45%;}",
+        ".desc {font-size: 20px;}",
+        ".media_video_list {gap: var(--spacer6);}",
+        "@media (max-width: 768px) {.media_video_list {gap: 32px; } .media_video_item {border-radius: 12px; } .content .title {font-size: 20px; } .content {max-width: 100%; padding: 18px 20px; } .desc {font-size: 14px; line-height: 20px; margin-top: 12px; }}"
+      ],
+      "settings": {
+        "title": "",
+        "desc": "",
+        "section_id": "",
+        "section_style": "video_content",
+        "slides_perView": 2,
+        "pc_hover_play": false,
+        "content_font_size": "title-m",
+        "title_color": "#ffffff",
+        "desc_color": "#b4b2b6",
+        "bg_color": "#272727",
+        "content_bg_color": "#ffffff",
+        "block_color": "#edf6f7",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7"
+      }
+    },
+    "list_video_with_text_swiper_b4dFLL": {
+      "type": "list-video-with-text-swiper",
+      "blocks": {
+        "block_YqeDtL": {
+          "type": "block",
+          "settings": {
+            "play_mode": "embedded",
+            "vide_url": "https://www.youtube.com/watch?v=NO6ugMvGvY8",
+            "vide_link": "",
+            "image": "shopify://shop_images/image_129_50aef40d-c7a3-4125-a447-7b861a111740.png",
+            "avatar": "shopify://shop_images/image_0d8358f1-8d23-4f8e-b88d-ec5227022c22.png",
+            "title": "DIY PRO",
+            "fan": "65.9k Subscribers",
+            "info_title": "",
+            "content": "<p>“Definitely an awesome upgrade and that's still not the thing. I'm most excited about the spot size. That it is engraving and cutting for the smaller type of laser engravers <strong>it's got a smaller size so you can get those finite details you can do the paper and the fine stuff on leather.</strong>”</p>",
+            "product_model_url": "",
+            "product_model_label": "",
+            "product_model": "",
+            "tag": ""
+          }
+        },
+        "block_3MyAwh": {
+          "type": "block",
+          "settings": {
+            "play_mode": "embedded",
+            "vide_url": "https://www.youtube.com/watch?v=C5qdJclwknA&t=421s",
+            "vide_link": "",
+            "image": "shopify://shop_images/image_7fcf4648-6931-49e5-b0c8-7860da411a5c.png",
+            "avatar": "shopify://shop_images/image-1_8cf239cd-a33a-45ff-b93f-890b17704fd2.png",
+            "title": "The Laser Channel",
+            "fan": "13.8k Subscribers",
+            "info_title": "",
+            "content": "<p>“WeCreat Vision pro 45W with an updated laser alignment and focusing system <strong>creating a super tiny spot size of 08 by 08 mm</strong>, a smaller spot size means more engraving Detail no longer do I have to sacrifice engraving quality for more cutting power now I can have both detailed engraving and deep cutting ability.”</p>",
+            "product_model_url": "",
+            "product_model_label": "",
+            "product_model": "",
+            "tag": ""
+          }
+        },
+        "block_9iCp9X": {
+          "type": "block",
+          "settings": {
+            "play_mode": "embedded",
+            "vide_url": "https://www.youtube.com/watch?v=2T5BmLgVcRc&t=633s",
+            "vide_link": "",
+            "image": "shopify://shop_images/image-1_c0b0f39a-a9ae-47a3-9c3b-a115a0df212b.png",
+            "avatar": "shopify://shop_images/image-2_11354c51-e333-43be-9df6-70f24d3a7d5e.png",
+            "title": "Fresh Start Customs",
+            "fan": "10.5k Subscribers",
+            "info_title": "",
+            "content": "<p>“The WeCreat Vision PRO is shaking up the laser engraving world with its <strong>powerful 45W laser that outperforms a 60W machine! </strong>This should be your first ever laser from ease of use to power.”</p>",
+            "product_model_url": "",
+            "product_model_label": "",
+            "product_model": "",
+            "tag": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_YqeDtL",
+        "block_3MyAwh",
+        "block_9iCp9X"
+      ],
+      "custom_css": [
+        ".list-video-with-text-swiper .swiper-slide {height: auto;}",
+        ".swiper {overflow: visible;}",
+        ".list-video-with-text-swiper .title-wraper .title {font-size: var(--header-l);}",
+        "@media (max-width: 768px) {list-video-swiper .title-wraper {text-align: left; }}"
+      ],
+      "settings": {
+        "title": "Hear it from the Experts",
+        "desc": "",
+        "tags": "",
+        "theme_color": "#8601ff",
+        "bg_color": "#f8f8f8",
+        "block_color": "#ffffff",
+        "content_color": "#181818",
+        "content_strong_color": "#8100f5",
+        "content_icon": false,
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "show_play_icon": true,
+        "pc_layout": "column"
+      }
+    },
+    "custom_html_jTJJ96": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "html": "<div id=\"smart-easy\"></div>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "components_image_free_gCNkxG": {
+      "type": "components-image-free",
+      "blocks": {
+        "block_TCXVBc": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/image_5f0d929e-d43e-4524-88a6-389790291edf.png",
+            "m_image": "shopify://shop_images/image_5f0d929e-d43e-4524-88a6-389790291edf.png",
+            "title": "Smart Fill",
+            "sub_title": "",
+            "description": "<p>With a single click, effortlessly fill your design with the precise batch of materials you intend to engrave or cut, streamlining your workflow.</p>",
+            "url": "",
+            "url_text": "Learn More",
+            "bg_color": ""
+          }
+        },
+        "block_MzTE6p": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/5b392f3099f2685c80eeb64a617e2646_245a3273-2b3a-4355-862f-0d490dc0241f.png",
+            "title": "World’s First QuickView",
+            "sub_title": "",
+            "description": "<p>Discover the ideal settings instantly, and contribute to the community by easily uploading and sharing your own tested configurations.</p>",
+            "url": "",
+            "url_text": "Learn More",
+            "bg_color": "#f4f4f4"
+          }
+        },
+        "block_GDkNhE": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/image_79a10c50-9f04-4378-88e0-7f855420bb17.png",
+            "title": "Enhanced Algorithm",
+            "sub_title": "",
+            "description": "<p>Experience consistently smooth, crisp engravings that capture even the most intricate details, thanks to our advanced processing algorithms.</p>",
+            "url": "",
+            "url_text": "Learn More",
+            "bg_color": "#f4f4f4"
+          }
+        },
+        "block_CrCVWp": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/image-1_c253c224-3fb0-4568-beb7-d9ddc34cfadd.png",
+            "title": "Batch Processing",
+            "sub_title": "",
+            "description": "<p>Accelerate your output with efficient batch processing, allowing you to create custom jigs and ensure ultimate accuracy across every run.</p>",
+            "url": "",
+            "url_text": "Learn More",
+            "bg_color": "#f4f4f4"
+          }
+        }
+      },
+      "block_order": [
+        "block_TCXVBc",
+        "block_MzTE6p",
+        "block_GDkNhE",
+        "block_CrCVWp"
+      ],
+      "custom_css": [
+        ".desc {color: #201f21;}",
+        ".msg {color: #727272;}",
+        ".heading-wrapper {padding: 0 16px;}",
+        ".heading-content {padding: 0;}",
+        "@media (max-width: 768px) {.title-m {font-size: 16px; } .heading-content {text-align: left; } .msg {font-size: 16px; }}"
+      ],
+      "settings": {
+        "title": "User-Friendly Software with a Wealth of Resources",
+        "subtitle": "<p>Experience the power of effortless creativity with WeCreat MakeIt, the intuitive software designed to be the perfect companion for all WeCreat machines. </p>",
+        "section_style": "f_card",
+        "heading_t_color": "#272727",
+        "bg_color": "#ffffff",
+        "block_bg_color": "#f4f4f4",
+        "heading_font_size": "header-l",
+        "content_font_size": "title-l",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "animate__text": false,
+        "css": ""
+      }
+    },
+    "feed_scroll_qX4bcE": {
+      "type": "feed-scroll",
+      "blocks": {
+        "item_mNtjRE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Fire-Retardant_Metal_Enclosure.png",
+            "title": "Durable Full Metal Construction",
+            "msg": "Ensures long-term reliability and safety with robust, fire-retardant metal components.",
+            "link": ""
+          }
+        },
+        "item_bRHVMi": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1_d1fb95b8-e68b-4076-9db9-6e9f2146b424.png",
+            "title": "Certified FDA Class 1 Safety",
+            "msg": "Guarantees complete peace of mind with stringent safety compliance.",
+            "link": ""
+          }
+        },
+        "item_FUhVgb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5968.png",
+            "title": "Fully Enclosed Protection",
+            "msg": "Effectively contains smoke and fumes, protecting both the user and surrounding area.",
+            "link": ""
+          }
+        },
+        "item_DT3JD4": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5969.png",
+            "title": "High-Capacity Smoke and Fume Extraction",
+            "msg": "Delivers a clean and safe workspace with rapid fume removal",
+            "link": ""
+          }
+        },
+        "item_CKC4Ck": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5969_1f56f0f2-a921-4c99-8dfe-e3db02799b98.png",
+            "title": "Integrated Light-Filtering Top Cover",
+            "msg": "Offers eye-friendly operation and allowing for clear, goggle-free viewing of project progress",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_mNtjRE",
+        "item_bRHVMi",
+        "item_FUhVgb",
+        "item_DT3JD4",
+        "item_CKC4Ck"
+      ],
+      "custom_css": [
+        ".image {width: 64px; height: 64px;}",
+        ".info {padding: 20px 0 0 0; gap: 12px;}",
+        ".info .title {font-size: 20px;}",
+        ".info .msg {font-size: 16px;}",
+        ".swiper-slide {padding: 24px;}",
+        ".feed-scroll__heading .title {max-width: 710px; margin: 0 auto;}",
+        "@media (max-width: 768px) {.feed-scroll__heading {margin-bottom: 16px; text-align: left; }}"
+      ],
+      "name": "Feed Scroll",
+      "settings": {
+        "title": "Uncompromising Safety with FDA Class 1 Full Metal Enclosure",
+        "desc": "Safety is our priority with FDA Class 1 full metal enclosure. This meticulously designed enclosure ensures a secure, reliable workspace, protecting you from laser light, radiation and smoke/debris leakage.",
+        "heading_center": true,
+        "section_id": "",
+        "slide_not_bg": false,
+        "swiper_col": 4,
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "section_bg": "#ffffff",
+        "h_title_color": "#181818",
+        "h_desc_color": "#666666",
+        "block_bg": "#f4f4f4",
+        "block_title_color": "#181818",
+        "block_desc_color": "#181818"
+      }
+    },
+    "feed_scroll_MMkXzq": {
+      "type": "feed-scroll",
+      "blocks": {
+        "item_CtVP8P": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5879_888b508a-08f4-4b46-b5d2-3a808dde5f3d.png",
+            "title": "<a href=\"/products/wecreat-rotary-pro\">Rotary Pro</a>",
+            "msg": "<a href=\"/products/wecreat-rotary-pro\">One pass full wrap.</a>\n\n<div class=\"play_icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"44\" height=\"44\" viewbox=\"0 0 44 44\" fill=\"none\">\n  <rect width=\"44\" height=\"44\" rx=\"22\" fill=\"white\"></rect>\n  <path d=\"M25.4697 11.7217C26.8098 11.7271 28.0968 12.2467 29.0645 13.1738C30.032 14.1009 30.6062 15.3646 30.6689 16.7031L30.6719 16.8223L32.5703 15.4961C32.9973 15.2191 33.5066 15.0969 34.0127 15.1514C34.5187 15.2058 34.9904 15.4335 35.3486 15.7949L35.4609 15.915L35.5615 16.041C35.7486 16.3521 35.8822 16.6927 35.96 17.0557L36 17.2744V27.2793C35.9995 27.5585 35.9442 27.835 35.8369 28.0928C35.7296 28.3506 35.5719 28.5851 35.374 28.7822C35.1762 28.9792 34.9417 29.1358 34.6836 29.2422C34.4254 29.3486 34.1484 29.4028 33.8691 29.4023C33.4897 29.4023 33.1186 29.3042 32.79 29.1191L32.6299 29.0186L30.6572 27.6797L30.6504 27.7373C30.4949 28.9209 29.9387 30.0156 29.0742 30.8389C28.2095 31.6621 27.0884 32.1645 25.8984 32.2617L25.6816 32.2744L25.4688 32.2783H13.2051C11.865 32.2729 10.578 31.7533 9.61035 30.8262C8.64275 29.8991 8.06858 28.6355 8.00586 27.2969L8 27.0928V16.9062C8.01063 15.5664 8.53517 14.2814 9.46582 13.3174C10.3965 12.3534 11.6623 11.7843 13.001 11.7266L13.2051 11.7217H25.4697ZM13.2041 13.9375C12.4451 13.9389 11.7147 14.2288 11.1621 14.749C10.6095 15.2693 10.2756 15.9808 10.2285 16.7383L10.2236 16.9072V27.0918C10.228 27.8509 10.5214 28.5803 11.0439 29.1309C11.5664 29.6812 12.2786 30.0116 13.0361 30.0557L13.2051 30.0615H25.4385C26.1972 30.0601 26.927 29.77 27.4795 29.25C28.0321 28.7297 28.366 28.0182 28.4131 27.2607L28.4199 27.0918L28.4492 27.0605V16.9072C28.4449 16.1484 28.1521 15.4197 27.6299 14.8691C27.1076 14.3187 26.3952 13.9877 25.6377 13.9434L25.4688 13.9375H13.2041ZM30.6445 19.5137L30.6045 24.9238L33.6846 27.0674V17.4453L30.6445 19.5137ZM17.5146 18.375C17.6773 18.3755 17.837 18.4182 17.9775 18.5L22.6172 21.1992C22.7569 21.2807 22.8725 21.3979 22.9531 21.5381C23.0338 21.6785 23.0762 21.8381 23.0762 22C23.0761 22.1618 23.0337 22.3207 22.9531 22.4609C22.8725 22.6012 22.7569 22.7183 22.6172 22.7998H22.6182L17.9775 25.499C17.837 25.5808 17.6773 25.6245 17.5146 25.625C17.3519 25.6254 17.1909 25.5821 17.0498 25.501C16.9089 25.4199 16.7914 25.3028 16.71 25.1621C16.6286 25.0214 16.586 24.8617 16.5859 24.6992V19.3008C16.586 19.1381 16.6285 18.9777 16.71 18.8369C16.7914 18.6962 16.9089 18.5792 17.0498 18.498C17.1909 18.4169 17.3519 18.3746 17.5146 18.375Z\" fill=\"#666666\"></path>\n</svg></div>\n\n<we-drawer style=\"\n    --body-background: #00000000;\n    --path-bg: #ffffff;\n    --close-size: 32px;\n--padding-inline:0\n  \" small>\n  <div class=\"drader-main\" style=\"padding-top:24px\">\n    <video muted controls playsinline loop style=\"border-radius: var(--radius2);\" src=\"https://cdn.shopify.com/videos/c/o/v/458079dd346e4b5fa73f5eed8c28f502.mp4\"></video>\n  </div>\n</we-drawer>",
+            "link": ""
+          }
+        },
+        "item_9mVnBV": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Product_Image_Container.png",
+            "title": "<a href=\"/products/wecreat-airguard-ultra-fume-extractor\">AirGuard Ultra</a>",
+            "msg": "<a href=\"/products/wecreat-airguard-ultra-fume-extractor\">Eliminates laser cutting odors.  </a>\n\n<div class=\"play_icon\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"44\" height=\"44\" viewbox=\"0 0 44 44\" fill=\"none\">\n  <rect width=\"44\" height=\"44\" rx=\"22\" fill=\"white\"></rect>\n  <path d=\"M25.4697 11.7217C26.8098 11.7271 28.0968 12.2467 29.0645 13.1738C30.032 14.1009 30.6062 15.3646 30.6689 16.7031L30.6719 16.8223L32.5703 15.4961C32.9973 15.2191 33.5066 15.0969 34.0127 15.1514C34.5187 15.2058 34.9904 15.4335 35.3486 15.7949L35.4609 15.915L35.5615 16.041C35.7486 16.3521 35.8822 16.6927 35.96 17.0557L36 17.2744V27.2793C35.9995 27.5585 35.9442 27.835 35.8369 28.0928C35.7296 28.3506 35.5719 28.5851 35.374 28.7822C35.1762 28.9792 34.9417 29.1358 34.6836 29.2422C34.4254 29.3486 34.1484 29.4028 33.8691 29.4023C33.4897 29.4023 33.1186 29.3042 32.79 29.1191L32.6299 29.0186L30.6572 27.6797L30.6504 27.7373C30.4949 28.9209 29.9387 30.0156 29.0742 30.8389C28.2095 31.6621 27.0884 32.1645 25.8984 32.2617L25.6816 32.2744L25.4688 32.2783H13.2051C11.865 32.2729 10.578 31.7533 9.61035 30.8262C8.64275 29.8991 8.06858 28.6355 8.00586 27.2969L8 27.0928V16.9062C8.01063 15.5664 8.53517 14.2814 9.46582 13.3174C10.3965 12.3534 11.6623 11.7843 13.001 11.7266L13.2051 11.7217H25.4697ZM13.2041 13.9375C12.4451 13.9389 11.7147 14.2288 11.1621 14.749C10.6095 15.2693 10.2756 15.9808 10.2285 16.7383L10.2236 16.9072V27.0918C10.228 27.8509 10.5214 28.5803 11.0439 29.1309C11.5664 29.6812 12.2786 30.0116 13.0361 30.0557L13.2051 30.0615H25.4385C26.1972 30.0601 26.927 29.77 27.4795 29.25C28.0321 28.7297 28.366 28.0182 28.4131 27.2607L28.4199 27.0918L28.4492 27.0605V16.9072C28.4449 16.1484 28.1521 15.4197 27.6299 14.8691C27.1076 14.3187 26.3952 13.9877 25.6377 13.9434L25.4688 13.9375H13.2041ZM30.6445 19.5137L30.6045 24.9238L33.6846 27.0674V17.4453L30.6445 19.5137ZM17.5146 18.375C17.6773 18.3755 17.837 18.4182 17.9775 18.5L22.6172 21.1992C22.7569 21.2807 22.8725 21.3979 22.9531 21.5381C23.0338 21.6785 23.0762 21.8381 23.0762 22C23.0761 22.1618 23.0337 22.3207 22.9531 22.4609C22.8725 22.6012 22.7569 22.7183 22.6172 22.7998H22.6182L17.9775 25.499C17.837 25.5808 17.6773 25.6245 17.5146 25.625C17.3519 25.6254 17.1909 25.5821 17.0498 25.501C16.9089 25.4199 16.7914 25.3028 16.71 25.1621C16.6286 25.0214 16.586 24.8617 16.5859 24.6992V19.3008C16.586 19.1381 16.6285 18.9777 16.71 18.8369C16.7914 18.6962 16.9089 18.5792 17.0498 18.498C17.1909 18.4169 17.3519 18.3746 17.5146 18.375Z\" fill=\"#666666\"></path>\n</svg>\n</div>\n<we-drawer style=\"\n    --body-background: #00000000;\n    --path-bg: #ffffff;\n    --close-size: 32px;\n--padding-inline:0\n  \" small>\n  <div class=\"drader-main\" style=\"padding-top:24px\">\n    <video muted controls playsinline loop style=\"border-radius: var(--radius2);\" src=\"https://cdn.shopify.com/videos/c/o/v/45e1933be8464b13b71c0b848fe28467.mp4\"></video>\n  </div>\n</we-drawer>",
+            "link": ""
+          }
+        },
+        "item_cenC9q": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ir_ee571370-94d5-4087-b49c-faa32def7b80.png",
+            "title": "<a href=\"/products/wecreat-2w-infrared-laser-module-for-vision-pro\">2W IR Laser Module</a>",
+            "msg": "<a href=\"/products/wecreat-2w-infrared-laser-module-for-vision-pro\">Ideal for engraving all metals, plastics, and acrylics.</a>\n\n<div class=\"play_icon\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"44\" height=\"44\" viewbox=\"0 0 44 44\" fill=\"none\">\n  <rect width=\"44\" height=\"44\" rx=\"22\" fill=\"white\"></rect>\n  <path d=\"M25.4697 11.7217C26.8098 11.7271 28.0968 12.2467 29.0645 13.1738C30.032 14.1009 30.6062 15.3646 30.6689 16.7031L30.6719 16.8223L32.5703 15.4961C32.9973 15.2191 33.5066 15.0969 34.0127 15.1514C34.5187 15.2058 34.9904 15.4335 35.3486 15.7949L35.4609 15.915L35.5615 16.041C35.7486 16.3521 35.8822 16.6927 35.96 17.0557L36 17.2744V27.2793C35.9995 27.5585 35.9442 27.835 35.8369 28.0928C35.7296 28.3506 35.5719 28.5851 35.374 28.7822C35.1762 28.9792 34.9417 29.1358 34.6836 29.2422C34.4254 29.3486 34.1484 29.4028 33.8691 29.4023C33.4897 29.4023 33.1186 29.3042 32.79 29.1191L32.6299 29.0186L30.6572 27.6797L30.6504 27.7373C30.4949 28.9209 29.9387 30.0156 29.0742 30.8389C28.2095 31.6621 27.0884 32.1645 25.8984 32.2617L25.6816 32.2744L25.4688 32.2783H13.2051C11.865 32.2729 10.578 31.7533 9.61035 30.8262C8.64275 29.8991 8.06858 28.6355 8.00586 27.2969L8 27.0928V16.9062C8.01063 15.5664 8.53517 14.2814 9.46582 13.3174C10.3965 12.3534 11.6623 11.7843 13.001 11.7266L13.2051 11.7217H25.4697ZM13.2041 13.9375C12.4451 13.9389 11.7147 14.2288 11.1621 14.749C10.6095 15.2693 10.2756 15.9808 10.2285 16.7383L10.2236 16.9072V27.0918C10.228 27.8509 10.5214 28.5803 11.0439 29.1309C11.5664 29.6812 12.2786 30.0116 13.0361 30.0557L13.2051 30.0615H25.4385C26.1972 30.0601 26.927 29.77 27.4795 29.25C28.0321 28.7297 28.366 28.0182 28.4131 27.2607L28.4199 27.0918L28.4492 27.0605V16.9072C28.4449 16.1484 28.1521 15.4197 27.6299 14.8691C27.1076 14.3187 26.3952 13.9877 25.6377 13.9434L25.4688 13.9375H13.2041ZM30.6445 19.5137L30.6045 24.9238L33.6846 27.0674V17.4453L30.6445 19.5137ZM17.5146 18.375C17.6773 18.3755 17.837 18.4182 17.9775 18.5L22.6172 21.1992C22.7569 21.2807 22.8725 21.3979 22.9531 21.5381C23.0338 21.6785 23.0762 21.8381 23.0762 22C23.0761 22.1618 23.0337 22.3207 22.9531 22.4609C22.8725 22.6012 22.7569 22.7183 22.6172 22.7998H22.6182L17.9775 25.499C17.837 25.5808 17.6773 25.6245 17.5146 25.625C17.3519 25.6254 17.1909 25.5821 17.0498 25.501C16.9089 25.4199 16.7914 25.3028 16.71 25.1621C16.6286 25.0214 16.586 24.8617 16.5859 24.6992V19.3008C16.586 19.1381 16.6285 18.9777 16.71 18.8369C16.7914 18.6962 16.9089 18.5792 17.0498 18.498C17.1909 18.4169 17.3519 18.3746 17.5146 18.375Z\" fill=\"#666666\"></path>\n</svg>\n</div>\n<we-drawer style=\"\n    --body-background: #00000000;\n    --path-bg: #ffffff;\n    --close-size: 32px;\n--padding-inline:0\n  \" small>\n  <div class=\"drader-main\" style=\"padding-top:24px\">\n    <video muted controls playsinline loop style=\"border-radius: var(--radius2);\" src=\"https://cdn.shopify.com/videos/c/o/v/f433749606cc4239887249d49ddf2b41.mp4\"></video>\n  </div>\n</we-drawer>",
+            "link": ""
+          }
+        },
+        "item_Njfnze": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5881_b06119d0-f8a4-4b13-9e4c-da1363544e6b.png",
+            "title": "<a href=\"/products/wecreat-auto-pass-through-feeder\">Auto Passthrough Conveyor</a>",
+            "msg": "<a href=\"/products/wecreat-auto-pass-through-feeder\">Accommodates projects up to 137 inches.\n</a>\n<div class=\"play_icon\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"44\" height=\"44\" viewbox=\"0 0 44 44\" fill=\"none\">\n  <rect width=\"44\" height=\"44\" rx=\"22\" fill=\"white\"></rect>\n  <path d=\"M25.4697 11.7217C26.8098 11.7271 28.0968 12.2467 29.0645 13.1738C30.032 14.1009 30.6062 15.3646 30.6689 16.7031L30.6719 16.8223L32.5703 15.4961C32.9973 15.2191 33.5066 15.0969 34.0127 15.1514C34.5187 15.2058 34.9904 15.4335 35.3486 15.7949L35.4609 15.915L35.5615 16.041C35.7486 16.3521 35.8822 16.6927 35.96 17.0557L36 17.2744V27.2793C35.9995 27.5585 35.9442 27.835 35.8369 28.0928C35.7296 28.3506 35.5719 28.5851 35.374 28.7822C35.1762 28.9792 34.9417 29.1358 34.6836 29.2422C34.4254 29.3486 34.1484 29.4028 33.8691 29.4023C33.4897 29.4023 33.1186 29.3042 32.79 29.1191L32.6299 29.0186L30.6572 27.6797L30.6504 27.7373C30.4949 28.9209 29.9387 30.0156 29.0742 30.8389C28.2095 31.6621 27.0884 32.1645 25.8984 32.2617L25.6816 32.2744L25.4688 32.2783H13.2051C11.865 32.2729 10.578 31.7533 9.61035 30.8262C8.64275 29.8991 8.06858 28.6355 8.00586 27.2969L8 27.0928V16.9062C8.01063 15.5664 8.53517 14.2814 9.46582 13.3174C10.3965 12.3534 11.6623 11.7843 13.001 11.7266L13.2051 11.7217H25.4697ZM13.2041 13.9375C12.4451 13.9389 11.7147 14.2288 11.1621 14.749C10.6095 15.2693 10.2756 15.9808 10.2285 16.7383L10.2236 16.9072V27.0918C10.228 27.8509 10.5214 28.5803 11.0439 29.1309C11.5664 29.6812 12.2786 30.0116 13.0361 30.0557L13.2051 30.0615H25.4385C26.1972 30.0601 26.927 29.77 27.4795 29.25C28.0321 28.7297 28.366 28.0182 28.4131 27.2607L28.4199 27.0918L28.4492 27.0605V16.9072C28.4449 16.1484 28.1521 15.4197 27.6299 14.8691C27.1076 14.3187 26.3952 13.9877 25.6377 13.9434L25.4688 13.9375H13.2041ZM30.6445 19.5137L30.6045 24.9238L33.6846 27.0674V17.4453L30.6445 19.5137ZM17.5146 18.375C17.6773 18.3755 17.837 18.4182 17.9775 18.5L22.6172 21.1992C22.7569 21.2807 22.8725 21.3979 22.9531 21.5381C23.0338 21.6785 23.0762 21.8381 23.0762 22C23.0761 22.1618 23.0337 22.3207 22.9531 22.4609C22.8725 22.6012 22.7569 22.7183 22.6172 22.7998H22.6182L17.9775 25.499C17.837 25.5808 17.6773 25.6245 17.5146 25.625C17.3519 25.6254 17.1909 25.5821 17.0498 25.501C16.9089 25.4199 16.7914 25.3028 16.71 25.1621C16.6286 25.0214 16.586 24.8617 16.5859 24.6992V19.3008C16.586 19.1381 16.6285 18.9777 16.71 18.8369C16.7914 18.6962 16.9089 18.5792 17.0498 18.498C17.1909 18.4169 17.3519 18.3746 17.5146 18.375Z\" fill=\"#666666\"></path>\n</svg>\n</div>\n<we-drawer style=\"\n    --body-background: #00000000;\n    --path-bg: #ffffff;\n    --close-size: 32px;\n--padding-inline:0\n  \" small>\n  <div class=\"drader-main\" style=\"padding-top:24px\">\n    <video muted controls playsinline loop style=\"border-radius: var(--radius2);\" src=\"https://cdn.shopify.com/videos/c/o/v/a29103d4312d4b1a901522aa7a615bce.mp4\"></video>\n  </div>\n</we-drawer>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_CtVP8P",
+        "item_9mVnBV",
+        "item_cenC9q",
+        "item_Njfnze"
+      ],
+      "custom_css": [
+        ".msg {font-size: 16px;}",
+        ".info .title {font-size: 20px;}",
+        ".feed-scroll__heading .title {font-size: var(--font-header-l);}",
+        ".info {gap: 8px;}",
+        ".swiper-slide {position: relative;}",
+        ".play_icon {position: absolute; width: 100%; top: 0; left: 0; aspect-ratio: 1/1; padding: 10px; display: flex; justify-content: flex-end; align-items: flex-end;}",
+        "@media (max-width: 768px) {.msg {font-size: 14px; } .swiper-slide {max-width: 280px; } .feed-scroll__heading {margin-bottom: 16px; text-align: left; }}"
+      ],
+      "name": "Feed Scroll",
+      "settings": {
+        "title": "One-Stop Versatility Solutions",
+        "desc": "",
+        "heading_center": true,
+        "section_id": "vp-accessories",
+        "slide_not_bg": true,
+        "swiper_col": 4,
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "section_bg": "#ffffff",
+        "h_title_color": "#181818",
+        "h_desc_color": "#666666",
+        "block_bg": "#ffffff",
+        "block_title_color": "#181818",
+        "block_desc_color": "#666666"
+      }
+    },
+    "product_contrast_VJ4FUy": {
+      "type": "product-contrast",
+      "custom_css": [
+        "@media (min-width: 768px) {.scroll-wrapper {border-radius: 24px; overflow: hidden; }}",
+        "@media (max-width: 768px) {.heading {padding: 0; margin-bottom: 16px; margin: 0 0 16px; text-align: left; align-items: self-start; }}"
+      ],
+      "name": "Product Contrast",
+      "settings": {
+        "section_id": "spacs",
+        "title": "Why Choose Vision Pro?",
+        "subtitle": "",
+        "image_pc": "shopify://shop_images/PC_1d9efbb0-5b30-49e1-81ed-80955550f57a.png",
+        "image_mob_float": "shopify://shop_images/734-1.png",
+        "image_mob_scroll": "shopify://shop_images/734.png",
+        "btn_expand_label": "See Full Comparison",
+        "btn_collapse_label": "Hide Full Comparison",
+        "section_bg": "#ffffff",
+        "title_color": "#181818",
+        "mask_color": "linear-gradient(180deg, rgba(255, 255, 255, 0) 66.44%, rgba(255, 255, 255, 1) 92.31%)",
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "heading_font_size": "header-l",
+        "content_font_size": "body-base",
+        "pc_max_height": 1100,
+        "mob_height": 420
+      }
+    },
+    "custom_html_btiMWk": {
+      "type": "custom-html",
+      "name": "Custom HTML",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "html": "<script>\nwindow.addEventListener('DOMContentLoaded', () => {\n  const vpAccessoriesItems = document.querySelectorAll('#vp-accessories .swiper-slide');\n\n  vpAccessoriesItems.forEach((item) => {\n    const drawer = item.querySelector('we-drawer');\n    const drawerButton = item.querySelector('.play_icon');\n\n    if (!drawer || !drawerButton) return;\n\n    // 1. 页面初始化遍历时，直接将 drawer 挂载到 body 下\n    document.body.appendChild(drawer);\n\n    // 2. 绑定点击事件：打开 Drawer 并播放视频\n    drawerButton.addEventListener('click', () => {\n      // 打开 Drawer\n      drawer.open();\n\n      // 处理视频播放\n      const video = drawer.querySelector('video');\n      if (video) {\n        video.muted = true;          // 静音以确保正常自动播放\n        video.currentTime = 0;        // 重置到第一帧\n        video.play().catch(() => {});  // 触发播放并防错\n      }\n    });\n  });\n});\n</script>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "feed_scroll_qLwPyK": {
+      "type": "feed-scroll",
+      "blocks": {
+        "item_bAQQwG": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_1_8cc164c2-91eb-4991-85b4-7ae06b9b62ad.png",
+            "title": "Jennifer Faulkenberry",
+            "msg": "I am having a blast cutting all these 3D Wood designs! Some are time consuming but the end result is worth it. Check them out! I have a Vision Pro 45 W.",
+            "link": ""
+          }
+        },
+        "item_h9c4ki": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_2_8fb8dcda-64d8-4864-bf83-af2fa0fdddfe.png",
+            "title": "Peter Dyrholm",
+            "msg": "Learning the laser is a new project and different than my typical scroll saw experience. The wecreat Vision Pro makes it easier to get started with everything in one convenient and safe box leaving me to focus on creating.",
+            "link": ""
+          }
+        },
+        "item_jQMEG3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_3_31f1ceaf-a8d9-48da-aad8-736256c8ed49.png",
+            "title": "Steven Smith",
+            "msg": "I take advantage of the auto passthru to give me long Bathymetric maps",
+            "link": ""
+          }
+        },
+        "item_TmfM3Y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_4_d669566b-30cf-400d-b2f2-8990c0f2f533.png",
+            "title": "Darren Jex",
+            "msg": "I do a lot of laser creations and personalized gifts. I love new creations and use the Vision Pro on a daily basis to create new and personalized products! My customers love the creations and I couldn't do it without the Vision Pro!",
+            "link": ""
+          }
+        },
+        "item_RNaJne": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5_e4a46367-0806-417a-94ca-75d4c3d817e9.png",
+            "title": "Ray Moore",
+            "msg": "I've only had my Vision Pro a few weeks and I am loving it! So far, I have enjoyed playing and experimenting with various projects and materials. I am excited to explore all the possibilities with my Vision Pro!",
+            "link": ""
+          }
+        },
+        "item_xH3wmM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_6_10230cf2-964d-4631-98a7-442fb016cbca.png",
+            "title": "Steve Moore",
+            "msg": "I started a laser engraving business that is targeting Real Estate Agents and closing gifts as well as marketing items. I also do local craft fairs and had a strong holiday sales season.",
+            "link": ""
+          }
+        },
+        "item_37Af4y": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_7_29f6af84-41e8-4877-b0b9-8c3f2c53f46f.png",
+            "title": "Alexndre BOUTHORS",
+            "msg": "WeCreat is great for slightly larger objects thanks to its very practical lifting system. Now, here is one of my Christmas creations: Nutcracker Cats with their storage box.",
+            "link": ""
+          }
+        },
+        "item_6HDgN7": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Frame_8_b646f8db-7426-4a74-b88b-5b10bc6af2e5.png",
+            "title": "Noble Woodcraft",
+            "msg": "This week I got hooked on making layered wooden pet wall art. They all came out pretty nice.",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_bAQQwG",
+        "item_h9c4ki",
+        "item_jQMEG3",
+        "item_TmfM3Y",
+        "item_RNaJne",
+        "item_xH3wmM",
+        "item_37Af4y",
+        "item_6HDgN7"
+      ],
+      "custom_css": [
+        ".msg {font-size: 16px;}",
+        ".info {gap: 12px;}",
+        ".facebook_btn {background: #181818; width: fit-content; padding: 8px 16px; border-radius: 10px; display: flex; gap: 8px; align-items: center; margin: 16px auto 0;}",
+        ".facebook_btn:hover {background: #3b8ff7;}",
+        ".info .title {font-size: 20px;}",
+        "@media (min-width: 768px) {.swiper-slide {max-width: 360px; }}",
+        "@media (max-width: 768px) {.msg {font-size: 14px; } .feed-scroll__heading {margin-bottom: 16px; text-align: left; } .facebook_btn {margin: 0; }}"
+      ],
+      "name": "Feed Scroll",
+      "settings": {
+        "title": "Created by Real Users. Proven in Real Projects",
+        "desc": "<a href=\"https://m.facebook.com/groups/wecreatofficial/\" class=\"facebook_btn body-subtitle\">\n <svg width=\"24\" height=\"24\" viewbox=\"0 0 24 24\" fill=\"#ffffff\" aria-hidden=\"true\">\n    <path d=\"M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.027 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.973h-1.514c-1.491 0-1.956.93-1.956 1.885v2.26h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z\"></path>\n  </svg>\nExplore Real Project\n</a>",
+        "heading_center": true,
+        "section_id": "",
+        "slide_not_bg": false,
+        "swiper_col": 3,
+        "spacer": "--spacer7",
+        "spacer_bottom": "--spacer7",
+        "section_bg": "#ffffff",
+        "h_title_color": "#181818",
+        "h_desc_color": "#ffffff",
+        "block_bg": "#f5f5f5",
+        "block_title_color": "#181818",
+        "block_desc_color": "#666666"
+      }
+    },
+    "faq_hjUTFB": {
+      "type": "faq",
+      "blocks": {
+        "item_nBFhYF": {
+          "type": "item",
+          "settings": {
+            "title": "1. Where do you ship?",
+            "content": "<p>United States (48 contiguous states), Canada</p>",
+            "html": ""
+          }
+        },
+        "item_L4DeRD": {
+          "type": "item",
+          "settings": {
+            "title": "2. What materials can I do with 45W?",
+            "content": "<p>Cuttable: Paper, Wood, Leather, MDF, Felt, Some dark opaque acrylic<br/>Engravable: Paper, Wood, Leather, MDF, Stainless steel, Some dark opaque acrylic, Bamboo, Fabric, Dark glass, Ceramic, Jade, Marble, Shale, Cement, Brick, Plated metal, Painted metal and so on.</p>",
+            "html": ""
+          }
+        },
+        "item_d73y6t": {
+          "type": "item",
+          "settings": {
+            "title": "3. How large and thick can Vision Pro cut?",
+            "content": "<p>Vision Pro supports an 18.11\" x 25.59\" working area, or up to 18.11\" x 137\" with Auto Passthrough. With BeamFocus™, the 45W laser can cut up to 25mm basswood and 0.1mm stainless steel in one pass.</p>",
+            "html": ""
+          }
+        },
+        "item_AbtwJf": {
+          "type": "item",
+          "settings": {
+            "title": "4. Why can a 45W laser deliver 65W-level cutting efficiency?",
+            "content": "<p>Vision Pro uses BeamFocus™ technology to concentrate laser energy into a finer, more powerful beam. This improves cutting depth and efficiency, helping the 45W laser achieve cutting performance comparable to higher-power machines.</p>",
+            "html": ""
+          }
+        },
+        "item_MXrM6W": {
+          "type": "item",
+          "settings": {
+            "title": "5. ls it a professional and easy-to-use machine for newcomers?",
+            "content": "<p>Yes. Vision Pro is designed for both professionals and newcomers:<br/>· BeamFocus™: Strong cutting performance with easier focus control.<br/>· Versatility: Large work area, auto passthrough, Rotary Pro, and 2W IR laser support more materials and project types.<br/>· Flexible Workflow: Start easily with MakeIt, or keep working your way with LightBurn compatibility.<br/>· Safety: Fire detection and auto shut-off help you work with confidence.</p>",
+            "html": ""
+          }
+        },
+        "item_m43C3j": {
+          "type": "item",
+          "settings": {
+            "title": "6. Does the machine come with the software? ",
+            "content": "<p>Yes, the machine comes with our own software, WeCreat MakeIt, which is included with the machine. The machine is also compatible with LightBurn for customers who prefer to use that software.</p>",
+            "html": ""
+          }
+        },
+        "item_HnrktW": {
+          "type": "item",
+          "settings": {
+            "title": "7. What is the 2W infrared laser module?",
+            "content": "<p>It is an additional laser head. It can engrave on almost all metallic surfaces, as well as most plastic materials like acrylic (plexiglass). If you often work with accessories, jewelry and plastics, you should also get it.</p>",
+            "html": ""
+          }
+        },
+        "item_8AUf66": {
+          "type": "item",
+          "settings": {
+            "title": "8. Is the fume extractor/air purifier necessary?",
+            "content": "<p>The fume extractor/air purifier is not always required. If you have a window or another way to vent the smoke and fumes directly outside, you may not need it. However, if you cannot exhaust the fumes outdoors, we recommend purchasing the fume extractor to help maintain a cleaner and safer working environment.</p>",
+            "html": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_nBFhYF",
+        "item_L4DeRD",
+        "item_d73y6t",
+        "item_AbtwJf",
+        "item_MXrM6W",
+        "item_m43C3j",
+        "item_HnrktW",
+        "item_8AUf66"
+      ],
+      "custom_css": [
+        ".section-stack__intro .h2 {font-size: 32px; font-weight: bold;}",
+        ".rounded {padding: 0;}",
+        "div.section-full {}",
+        ".section-stack {gap: 0;}",
+        ".section-stack__intro {margin-bottom: var(--spacer6);}",
+        "div.section-blends {padding-bottom: var(--spacer9); padding-top: var(--spacer7);}",
+        ".section-stack__intro .h2 {font-size: var(--header-l); color: #181818;}",
+        ".prose {color: #656367;}",
+        ".accordion-box > :last-child {border-bottom: 1px solid #dbd9dc;}",
+        "@media (max-width: 768px) {div {--spacer9: 48px; --spacer6: 24px; } .text-center {text-align: left; }}"
+      ],
+      "settings": {
+        "full_width": true,
+        "expand_only_one": false,
+        "first_open": false,
+        "subheading": "",
+        "title": "FAQ",
+        "content": "",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "vision_section_scroll_HicyqR",
+    "components_banner_Qczfrr",
+    "vision_section_17_egMLBP",
+    "user_endorsement_RQK6YK",
+    "section_image_tabs_HCj47k",
+    "feed_scroll_3aajyA",
+    "custom_html_qqgW3h",
+    "section_content_meida_xCeEVE",
+    "section_mouseover_video_kGxgfR",
+    "section_content_meida_pgLUgU",
+    "section_content_meida_V4PJkF",
+    "section_mouseover_video_YbTjc9",
+    "list_video_with_text_swiper_b4dFLL",
+    "custom_html_jTJJ96",
+    "components_image_free_gCNkxG",
+    "feed_scroll_qX4bcE",
+    "feed_scroll_MMkXzq",
+    "product_contrast_VJ4FUy",
+    "custom_html_btiMWk",
+    "feed_scroll_qLwPyK",
+    "faq_hjUTFB"
+  ]
+}

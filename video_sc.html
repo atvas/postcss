@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+
+</head>
+
+<body style="background:#000;">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js" defer></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            gsap.registerPlugin(ScrollTrigger);
+        })
+    </script>
+
+    <div style="height: 100vh"></div>
+
+    <section class="w-full">
+      <div class="we-container">
+        <div class="video_wrapper rounded-lg overflow-hidden w-full" >
+          <video class="w-full h-auto" src="https://www.apple.com.cn/105/media/us/airpods-4/2024/62a51629-9227-413a-98ae-ba9e09984c00/anim/hero-airpods/xlarge.mp4" controls></video>
+        </div>
+      </div>
+    </section>
+    <div style="height: 100vh"></div>
+</body>
+
+</html>

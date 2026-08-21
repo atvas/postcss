@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+<style>
+    we-card{
+        padding: 120px 16px;
+    }
+</style>
+
+<body>
+
+    <we-card>
+        card
+    </we-card>
+
+    <script>
+        const WeCard = class extends HTMLDivElement{
+            constructor(){
+                super();
+            }
+        }
+        window.customElements.define('we-card', WeCard);
+
+
+
+        // const WeButton = class extends HTMLElement {
+        //     constructor() {
+        //         super();
+        //         this.attachShadow({ mode: 'open' });
+        //         this.shadowRoot.innerHTML = `
+        //             <style>
+        //                 button{
+        //                     background-color: #4CAF50;
+        //                     border: none;
+        //                     color: white;
+        //                     padding: var(--spacer10);
+        //                     text-align: center;
+        //                     text-decoration: none;
+        //                     display: inline-block;
+        //                     font-size: 16px;
+        //                     cursor: pointer;
+        //                 }
+        //             </style>
+        //             <button>
+        //                 <slot></slot>
+        //             </button>
+        //         `;
+        //     }
+
+        //     connectedCallback() {
+        //         this.shadowRoot.querySelector('button').addEventListener('click', () => {
+        //             alert('Button clicked');
+        //         });
+        //     }
+        // }
+
+        // customElements.define('we-button', WeButton);
+
+    </script>
+</body>
+
+</html>

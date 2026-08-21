@@ -1,0 +1,562 @@
+{% style %}
+  .ugc-product {
+    display: block;
+    background-color: var(--main-bg);
+  }
+
+  .ugc-product .we-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacer5);
+  }
+
+  .ugc-product__heading {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .ugc-product .swiper {
+    width: 100%;
+  }
+
+  .ugc-product__wrapper .swiper-slide {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    max-width: var(--item-max-w);
+    flex-direction: column;
+    gap: 24px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: var(--item-bg);
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product__wrapper .swiper-slide {
+      padding-top: 30px;
+      padding-bottom: 30px;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+  }
+
+  .ugc-product__wrapper .swiper-slide .user-message {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product__wrapper .swiper-slide .user-message {
+      gap: 30px;
+    }
+  }
+
+  .ugc-product__wrapper .swiper-slide .user-message .title {
+    color: var(--item-title-color);
+  }
+
+  .ugc-product__wrapper .swiper-slide .user-message .desc {
+    font-size: 16px;
+    line-height: normal;
+    color: var(--item-desc-color);
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product__wrapper .swiper-slide .user-message .desc {
+      font-size: 18px;
+    }
+  }
+
+  .ugc-product__wrapper .swiper-slide .info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+  }
+
+  .ugc-product__wrapper .swiper-slide .info img {
+    width: 100%;
+    max-width: 34%;
+  }
+
+  .ugc-product__wrapper .swiper-slide .info .right {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ugc-product__wrapper .swiper-slide .info .title {
+    line-height: normal;
+  }
+
+  .ugc-product__wrapper .swiper-slide .info .reviews {
+    line-height: normal;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+  }
+
+  .ugc-product__wrapper .swiper-slide .product-wrapper {
+    margin-top: auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .ugc-product__wrapper .swiper-slide .price-main {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+  }
+
+  .ugc-product__wrapper .swiper-slide .price-main .compare_at_price {
+    font-size: 12px;
+    --tw-text-opacity: 1;
+    color: rgba(102, 102, 102, 1);
+    color: rgba(102, 102, 102, var(--tw-text-opacity, 1));
+    text-decoration-line: line-through;
+  }
+
+  .ugc-product__wrapper .swiper-slide .price-main .price {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .ugc-product__wrapper .swiper-slide .buy-cart a {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    --tw-bg-opacity: 1;
+    background-color: rgba(237, 237, 237, 1);
+    background-color: rgba(237, 237, 237, var(--tw-bg-opacity, 1));
+  }
+
+  .ugc-product__wrapper .swiper-slide .buy-cart a svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .ugc-product .swiper-button {
+    position: static;
+    left: 24px;
+    margin-top: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product .swiper-button {
+      justify-content: space-between;
+    }
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev,
+  .ugc-product .swiper-button .swiper-button-next {
+    position: static;
+    margin: 0px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    --tw-bg-opacity: 1;
+    background-color: rgba(255, 255, 255, 1);
+    background-color: rgba(255, 255, 255, var(--tw-bg-opacity, 1));
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev:hover,
+  .ugc-product .swiper-button .swiper-button-next:hover {
+    opacity: 0.8;
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product .swiper-button .swiper-button-prev,
+    .ugc-product .swiper-button .swiper-button-next {
+      width: 54px;
+      height: 54px;
+    }
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev::after,
+  .ugc-product .swiper-button .swiper-button-next::after {
+    font-size: 18px;
+    font-weight: 700;
+    --tw-text-opacity: 1;
+    color: rgba(255, 255, 255, 1);
+    color: rgba(255, 255, 255, var(--tw-text-opacity, 1));
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev svg,
+  .ugc-product .swiper-button .swiper-button-next svg {
+    width: 16px;
+  }
+
+  .ugc-product .swiper-button .swiper-button-disabled {
+    opacity: 0.3 !important;
+  }
+
+  .ugc-product .swiper-button .swiper-pagination {
+    position: static;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: -moz-fit-content;
+    width: -webkit-fit-content;
+    width: fit-content;
+    border-radius: 50px;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product .swiper-button .swiper-pagination {
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+  }
+
+  .ugc-product .swiper-button .swiper-pagination {
+    --swiper-theme-color: #fff;
+    --swiper-pagination-bullet-inactive-color: #fff;
+  }
+
+  .ugc-product .swiper-button .swiper-pagination span {
+    transition-duration: 500ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-property: width border-radius;
+  }
+
+  .ugc-product .swiper-button .swiper-pagination span[aria-current='true'] {
+    width: 22px;
+    border-radius: 6px;
+  }
+
+  .ugc-product .swiper-button .button_wrapper {
+    left: 24px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 16px;
+  }
+
+  .ugc-product .swiper-button {
+    --swiper-navigation-size: 20px;
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev,
+  .ugc-product .swiper-button .swiper-button-next {
+    all: inherit;
+    margin: 0px;
+    display: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.30196);
+  }
+
+  @media (min-width: 768px) {
+    .ugc-product .swiper-button .swiper-button-prev,
+    .ugc-product .swiper-button .swiper-button-next {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+  }
+
+  .ugc-product .swiper-button .swiper-button-prev,
+  .ugc-product .swiper-button .swiper-button-next {
+    position: static;
+  }
+{% endstyle %}
+<style>
+  #shopify-section-{{ section.id }} ugc-product {
+    padding: var({{section.settings.spacer}}) 16px var({{section.settings.spacer_bottom}});
+  }
+</style>
+<ugc-product
+  class="ugc-product"
+  style="
+    --main-bg:{{ section.settings.section_bg }};
+    --heading-max-width: 1320px;
+    --heading-title-color: {{ section.settings.heading_title_color }};
+    --item-bg: {{ section.settings.block_bg }};
+    --item-title-color: {{ section.settings.item_title_color }};
+    --item-desc-color: {{ section.settings.item_desc_color }};
+    --item-max-w: 429px;
+  "
+>
+  <div class="we-container">
+    <div class="ugc-product__heading">
+      <div class="title header-l">{{ section.settings.title }}</div>
+      {% if section.settings.subtitle != blank %}
+        <div class="desc body-subtitle">{{ section.settings.subtitle }}</div>
+      {% endif %}
+    </div>
+    <div class="ugc-product__wrapper swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          {% assign product = block.settings.product %}
+          <div class="swiper-slide" {{ block.shopify_attributes }}>
+            <div class="user-message">
+              <div class="title title-m">{{ block.settings.user_name }}</div>
+              {% if block.settings.message != blank %}
+                <div class="desc">{{ block.settings.message }}</div>
+              {% endif %}
+            </div>
+            {% if product != blank %}
+              <div class="product-wrapper">
+                <div class="info">
+                  {% if product.featured_image %}
+                    <img src="{{ product.featured_image | image_url: width: 200 }}" alt="{{ product.title | escape }}">
+                  {% endif %}
+                  <div class="right">
+                    <div class="title body-small">{{ product.title }}</div>
+                    {% if block.settings.reviews_count != blank %}
+                      <div class="reviews body-mini">{{ block.settings.reviews_count }} reviews</div>
+                    {% endif %}
+                    <div class="price-main">
+                      <div class="price">{{ product.price | money }}</div>
+                      {% if product.compare_at_price > product.price %}
+                        <div class="compare_at_price">{{ product.compare_at_price | money }}</div>
+                      {% endif %}
+                    </div>
+                  </div>
+                </div>
+                <div class="buy-cart">
+                  {%- capture product_form_id -%}product-form-{{  product.first_available_variant.id }}-{{ section.id }}{%- endcapture -%}
+                  {%- form 'product', product, is: 'product-form', id: product_form_id -%}
+                    <input
+                      type="hidden"
+                      class="product-input"
+                      id="{{ section.id }}-variant-id"
+                      name="id"
+                      value="{{ product.first_available_variant.id }}"
+                    >
+                    <buy-buttons
+                      class="buy-bar-buttons"
+                      template="{{ product.template_suffix | escape }}"
+                      form="{{ product_form_id }}"
+                    >
+                      {%- render 'button', icon: 'new-cart', type: 'submit' -%}
+                    </buy-buttons>
+                  {% endform %}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-button">
+        <div class="swiper-pagination"></div>
+        <div class="button_wrapper">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</ugc-product>
+
+<script>
+  window.customElements.get('ugc-product') ||
+    window.customElements.define(
+      'ugc-product',
+      class extends HTMLElement {
+        constructor() {
+          super();
+        }
+
+        connectedCallback() {
+          if (document.readyState === 'loading') {
+            window.addEventListener('DOMContentLoaded', () => {
+              this.initSwiper();
+            });
+          } else {
+            this.initSwiper();
+          }
+        }
+
+        initSwiper() {
+          const el = this.querySelector('.swiper');
+          const nextEl = el.querySelector('.swiper-button-next');
+          const prevEl = el.querySelector('.swiper-button-prev');
+          const pagination = el.querySelector('.swiper-pagination');
+          this.mediaSwiper = new Swiper(el, {
+            slidesPerView: 'auto',
+            spaceBetween: 16,
+            navigation: {
+              nextEl: nextEl,
+              prevEl: prevEl,
+            },
+            pagination: {
+              el: pagination,
+            },
+          });
+        }
+      }
+    );
+</script>
+
+{% schema %}
+{
+  "name": "UGC Product",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Heading Title",
+      "default": "See What Our Customers Say"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Heading Subtitle"
+    },
+    {
+      "type": "header",
+      "content": "Style Settings"
+    },
+    {
+      "type": "color",
+      "id": "heading_title_color",
+      "label": "Heading Title Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "section_bg",
+      "label": "Section Background",
+      "default": "#F6F6F6"
+    },
+    {
+      "type": "color",
+      "id": "block_bg",
+      "label": "Block Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "item_title_color",
+      "label": "Item Title Color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "item_desc_color",
+      "label": "Item Description Color",
+      "default": "#999999"
+    },
+    {
+      "type": "select",
+      "id": "spacer",
+      "label": "Element top padding",
+      "options": [
+        { "value": "--spacer0", "label": "spacer0" },
+        { "value": "--spacer1", "label": "spacer1" },
+        { "value": "--spacer2", "label": "spacer2" },
+        { "value": "--spacer3", "label": "spacer3" },
+        { "value": "--spacer4", "label": "spacer4" },
+        { "value": "--spacer5", "label": "spacer5" },
+        { "value": "--spacer6", "label": "spacer6" },
+        { "value": "--spacer7", "label": "spacer7" },
+        { "value": "--spacer8", "label": "spacer8" },
+        { "value": "--spacer9", "label": "spacer9" }
+      ],
+      "default": "--spacer9"
+    },
+    {
+      "type": "select",
+      "id": "spacer_bottom",
+      "label": "Element bottom padding",
+      "options": [
+        { "value": "--spacer0", "label": "spacer0" },
+        { "value": "--spacer1", "label": "spacer1" },
+        { "value": "--spacer2", "label": "spacer2" },
+        { "value": "--spacer3", "label": "spacer3" },
+        { "value": "--spacer4", "label": "spacer4" },
+        { "value": "--spacer5", "label": "spacer5" },
+        { "value": "--spacer6", "label": "spacer6" },
+        { "value": "--spacer7", "label": "spacer7" },
+        { "value": "--spacer8", "label": "spacer8" },
+        { "value": "--spacer9", "label": "spacer9" }
+      ],
+      "default": "--spacer9"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Review Card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "user_name",
+          "label": "User Name",
+          "default": "@username"
+        },
+        {
+          "type": "textarea",
+          "id": "message",
+          "label": "Review Message"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "text",
+          "id": "reviews_count",
+          "label": "Reviews Count",
+          "default": "128"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "UGC Product"
+    }
+  ]
+}
+{% endschema %}

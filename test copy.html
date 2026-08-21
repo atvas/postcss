@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+  <link rel="stylesheet" href="./dist/idnex.css">
+  <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+
+<body>
+
+  <anchor-nav-float class="visible" style="
+  --bg-color:rgba(255, 255, 255, 0.70);
+  --nav-item-bg:rgba(0, 0, 0, 0.08);
+  --nav-item-color:#181818;
+  --nav-item-active-bg:#ffffff;
+  --nav-item-active-color:#181818;
+  --nav-heading-bg:#ffffff;
+  --nav-heading-btn-bg:#8100F5;
+  --nav-heading-btn-color:#ffffff;
+  ">
+    <div class="anchor-nav-float__heading">
+      <div class="we-container">
+        <div class="anchor-nav-float__title body-base">In This Article</div>
+        <a class="anchor-nav-float__btn body-base">
+          Pay $50 Deposit Now
+        </a>
+      </div>
+    </div>
+    <div class="anchor-nav-float__wrapper">
+      <div class="we-container">
+        <nav class="anchor-nav-float__scroll type-btn">
+          <span class="anchor-nav-float__item" data-scrollto="deposit">
+            VIP&nbsp;Offer</span>
+          <span class="anchor-nav-float__item" data-scrollto="why-ultra">
+            Why&nbsp;Lumos&nbsp;Ultra</span>
+          <span class="anchor-nav-float__item" data-scrollto="uv-mopa">
+            UV&nbsp;+&nbsp;MOPA&nbsp;Power</span>
+          <span class="anchor-nav-float__item active" data-scrollto="workflow">
+            One-Click&nbsp;Workflow</span>
+          <span class="anchor-nav-float__item" data-scrollto="roi">
+            Boost&nbsp;Your&nbsp;ROI</span>
+          <span class="anchor-nav-float__item" data-scrollto="pricing">
+            Bundles&nbsp;&amp;&nbsp;Pricing</span>
+          <span class="anchor-nav-float__item" data-scrollto="faq">
+            FAQ</span>
+        </nav>
+      </div>
+    </div>
+
+  </anchor-nav-float>
+
+  <script>
+    window.customElements.get('anchor-nav-float') ||
+      window.customElements.define(
+        'anchor-nav-float',
+        class extends HTMLElement {
+          constructor() {
+            super();
+            this.init = this._init.bind(this);
+          }
+          connectedCallback() {
+            if (document.readyState === 'loading') {
+              window.addEventListener('DOMContentLoaded', () => {
+              });
+            } else {
+            }
+          }
+        }
+      );
+  </script>
+
+
+
+
+
+
+  <!-- 锚点导航  -->
+
+
+  <!-- 
+  <div class="title-l title">Crystal Portrait Pendant</div>
+  <div class="item body-base cost">
+    <div class="label body-small" style="--tag-bg:#AB4BFF">UV</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Estimated Cost:</div>
+    <div class="value">$28</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Selling Price:</div>
+    <div class="value">$130</div>
+  </div>
+  <div class="dividing"></div>
+  <div class="item last body-base">
+    <div class="label bold body-small">Profit:</div>
+    <div class="value header-l" style="color: #AB4BFF;">$102</div>
+  </div>
+
+
+
+  <div class="title-l title">Color Engraved Stainless Tumbler</div>
+  <div class="item body-base cost">
+       <div class="label body-small" style="--tag-bg:#FF564E">MOPA</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Estimated Cost:</div>
+    <div class="value">$18</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Selling Price:</div>
+    <div class="value">$85</div>
+  </div>
+  <div class="dividing"></div>
+  <div class="item last body-base">
+    <div class="label bold body-small">Profit:</div>
+    <div class="value header-l" style="color: #FF564E;">$67</div>
+  </div>
+
+
+  <div class="title-l title">Custom Brass & Wood Storefront Sign</div>
+  <div class="item body-base cost">
+       <div class="label body-small" style="--tag-bg:#FF564E">MOPA</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Estimated Cost:</div>
+    <div class="value">$60</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Selling Price:</div>
+    <div class="value">$280</div>
+  </div>
+  <div class="dividing"></div>
+  <div class="item last body-base">
+    <div class="label bold body-small">Profit:</div>
+    <div class="value header-l" style="color: #FF564E;">$220</div>
+  </div>
+
+  <div class="title-l title">Engraved Crystal Memory Trophy</div>
+  <div class="item body-base cost">
+   <div class="label body-small" style="--tag-bg:#AB4BFF">UV</div>
+
+  </div>
+  <div class="item body-base">
+    <div class="label">Estimated Cost:</div>
+    <div class="value">$45</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Selling Price:</div>
+    <div class="value">$200</div>
+  </div>
+  <div class="dividing"></div>
+  <div class="item last body-base">
+    <div class="label bold body-small">Profit:</div>
+    <div class="value header-l"  style="color: #AB4BFF;">$155</div>
+  </div>
+
+  <div class="title-l title">Crystal Portrait & Brass Pendant Necklace</div>
+  <div class="item body-base cost">
+       <div class="label body-small" style="--tag-bg:#AB4BFF">UV</div>
+      <div class="label body-small" style="--tag-bg:#FF564E">MOPA</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Estimated Cost:</div>
+    <div class="value">$30</div>
+  </div>
+  <div class="item body-base">
+    <div class="label">Selling Price:</div>
+    <div class="value">$150</div>
+  </div>
+  <div class="dividing"></div>
+  <div class="item last body-base">
+    <div class="label bold body-small">Profit:</div>
+    <div class="value header-l" style="color: transparent;background: linear-gradient(90deg, #AB4BFF 0%, #FF564E 100%);background-clip: text;-webkit-background-clip: text;">$120</div>
+  </div> -->
+
+
+
+  <!-- <div class="we-container" style="padding-top: 200px;padding-bottom: 200px;">
+    <style>
+      .lumos-ultra-contrast {
+        padding-top: var(--spacer7);
+        padding-bottom: var(--spacer7);
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .lumos-ultra-contrast {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+      }
+
+      .lumos-ultra-contrast .heading {
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: var(--spacer6);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+
+      }
+
+      .lumos-ultra-contrast .operate {
+        display: flex;
+        justify-content: center;
+        gap: var(--spacer7);
+        padding: var(--spacer7) 0 0;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper a[data-btn] {
+        position: absolute;
+        left: 50%;
+        z-index: 10;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        font-size: 18px;
+        transform: translateX(-50%);
+        color: #666666;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper.expand a[data-btn] {
+        /* bottom: -100px; */
+        position: relative;
+        text-align: center;
+        display: inline-block;
+        margin-top: 24px;
+      }
+
+      .lumos-ultra-contrast .operate a[data-btn] {
+        border-radius: 100px;
+        border: 1.5px solid #8100F5;
+        width: fit-content;
+        display: block;
+        padding: 11.5px 24px;
+        color: #8100F5;
+        text-decoration: none;
+        line-height: 140%;
+        transition: all 0.3s ease;
+        font-size: 16px;
+        text-align: center;
+        min-width: 184px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+      }
+
+      .lumos-ultra-contrast .operate a[data-btn] svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      .lumos-ultra-contrast .operate a[data-btn]:hover {
+        background: #8100F5;
+        color: #ffffff;
+      }
+
+      .lumos-ultra-contrast .operate a[data-link] {
+        border-radius: 100px;
+        width: fit-content;
+        display: block;
+        padding: 11.5px 24px;
+        color: #8100F5;
+        text-decoration: none;
+        line-height: 140%;
+        transition: all 0.3s ease;
+        font-size: 16px;
+        text-align: center;
+        background: #8100F5;
+        color: #ffffff;
+        min-width: 184px;
+      }
+
+      .lumos-ultra-contrast .operate a[data-link]:hover {
+        opacity: 0.8;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        flex-direction: column;
+        scroll-snap-type: x var(--tw-scroll-snap-strictness);
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        position: relative;
+        max-height: 1200px;
+        overflow: hidden;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper.expand {
+        max-height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper.expand .mask {
+        display: none;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper .hide {
+        display: none;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper.expand .see {
+        display: none;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper.expand .hide {
+        display: inline-block;
+      }
+
+      .lumos-ultra-contrast .scroll-wrapper .mask {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 66.44%, #FFF 92.31%);
+        z-index: 1;
+      }
+
+      @media (min-width: 768px) {
+
+        .lumos-ultra-contrast .scroll-wrapper {
+          height: auto;
+        }
+
+
+        .lumos-ultra-contrast .scrollbar_wrapper {
+          display: none;
+        }
+
+      }
+
+      .lumos-ultra-contrast img.pc-only {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      .lumos-ultra-contrast img.mob-only {
+        width: 100%;
+        height: auto;
+        max-width: 375px;
+        margin: 0 auto;
+      }
+
+      .lumos-ultra-contrast .float {
+        position: sticky;
+        top: 40px;
+        left: 0;
+        z-index: 2;
+        margin-left: 0;
+      }
+
+      .lumos-ultra-contrast .float.is-stuck {
+        border-bottom: 1px solid #E6E6E6;
+      }
+
+      .lumos-ultra-contrast .float .lumos-p-url {
+        display: none;
+      }
+
+      .lumos-ultra-contrast .scrollbar_wrapper {
+        padding: 0 16px;
+      }
+
+      .lumos-ultra-contrast .scrollbar {
+        width: 100%;
+        background: #E6E6E6;
+        height: 8px;
+        border-radius: 50px;
+        max-width: 180px;
+        margin: 20px auto 0;
+
+      }
+
+      .lumos-ultra-contrast .scrollbar span {
+        display: block;
+        width: var(--progress);
+        height: 100%;
+        background: #8100F5;
+        border-radius: 50px;
+      }
+
+      .lumos-ultra-contrast .heading .desc {
+        font-weight: 400;
+        color: #666666;
+      }
+
+      @media (max-width:768px) {
+        .lumos-ultra-contrast .scroll-wrapper a[data-btn] {
+          display: none;
+        }
+
+        .lumos-ultra-contrast .scroll-wrapper {
+          max-height: 100%;
+          overflow: visible;
+        }
+
+        .lumos-ultra-contrast .operate {
+          gap: 16px;
+        }
+
+
+        .lumos-ultra-contrast .operate a {
+          padding: 12px 30px !important;
+          min-width: 154px !important;
+        }
+
+        .lumos-ultra-contrast .scroll-wrapper .mask {
+          display: none;
+        }
+      }
+    </style>
+    <div class="lumos-ultra-contrast" id="overview">
+      <div class="we-container">
+        <div class="heading">
+          <h2 class="title header-l">Why Choose WeCreat's <span class="gradient-hs"> One-stop </span> Productivity
+            Machine
+          </h2>
+
+        </div>
+        <div class="scroll-wrapper">
+          <div class="sticky-sentinel mob-only"></div>
+          <img src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Group_159.png?v=1773397181" alt=""
+            class="pc-only">
+          <img class="float mob-only" c="" fetchpriority="high"
+            src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6787_3c63017f-0497-4b18-99d2-f4100d909416.png?v=1773397220"
+            alt="">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6789_ec199628-3f41-4134-ab62-88651e474ab6.png?v=1773397221"
+            alt="" fetchpriority="high" class="mob-only">
+          <div class="mask"></div>
+          <a data-btn="">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewbox="0 0 16 16" fill="none" class="see">
+              <mask id="mask0_12387_2784" style="mask-type:alpha" maskunits="userSpaceOnUse" x="0" y="0" width="16"
+                height="16">
+                <rect width="16" height="16" fill="#D9D9D9"></rect>
+              </mask>
+              <g mask="url(#mask0_12387_2784)">
+                <path d="M9 7H13V9H9V14H7V9H3V7H7V2H9V7Z" fill="#666666"></path>
+              </g>
+            </svg>
+            <span class="see">See Full Comparison</span>
+            <span class="hide">Hide Full Comparison</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        const flexScrollWrapper = document.querySelector('.lumos-ultra-contrast .scroll-wrapper');
+        const flexExpandBtn = document.querySelector('.lumos-ultra-contrast a[data-btn]');
+
+        flexExpandBtn.addEventListener('click', () => {
+          flexScrollWrapper.classList.toggle('expand');
+        })
+
+        const stickyEl = document.querySelector('.lumos-ultra-contrast .float');
+        const sentinel = document.querySelector('.lumos-ultra-contrast .sticky-sentinel');
+
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            if (entry.isIntersecting) {
+              stickyEl.classList.remove('is-stuck');
+            } else {
+              stickyEl.classList.add('is-stuck');
+            }
+          },
+          {
+            root: null,
+            threshold: 0
+          }
+        );
+        observer.observe(sentinel);
+      })
+    </script>
+  </div> -->
+
+
+
+  <style>
+    .section-ultra {
+      padding: var(--spacer7) 16px;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      background: url('https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Section-3_7d4beeac-bcfa-414d-85c1-879234ea89bb.png?v=1772871583&width=1200') no-repeat center center;
+      background-size: cover;
+      color: #fff;
+
+    }
+
+    .section-ultra .we-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--spacer7);
+    }
+
+    .ticket-row {
+      margin-top: var(--spacer6);
+      width: 100%;
+    }
+
+    .ticket-wrapepr img {
+      width: 100%;
+      height: auto;
+    }
+
+    .ticket-wrapepr .title {
+      text-align: center;
+    }
+
+
+    .steps-wrapper .title {
+      text-align: center;
+    }
+
+    .steps-wrapper .cart-small {
+      color: rgba(255, 255, 255, 0.60);
+    }
+
+    .cart-desc {
+      font-weight: 400;
+    }
+
+    .steps-cards {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .steps-cards .steps-card__item {
+      min-height: 248px;
+      border-radius: 20px;
+      padding: 30px 40px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .steps-cards .cart-small {
+      margin-top: auto;
+    }
+
+    .steps-head {
+      margin-top: var(--spacer6);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      align-items: center;
+    }
+
+    .step-num {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .step-num .line {
+      flex: 1;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.92);
+      position: relative;
+    }
+
+    .step-num .line::after {
+      content: "";
+      position: absolute;
+      right: 0px;
+      top: 50%;
+      width: 14px;
+      height: 14px;
+      border-top: 3px solid rgba(255, 255, 255, 0.92);
+      border-right: 3px solid rgba(255, 255, 255, 0.92);
+      transform: translateY(-50%) rotate(45deg);
+    }
+
+    .step-num.last .line {
+      display: none;
+    }
+
+    .ultra-note {
+      width: 100%;
+    }
+
+    .ultra-note p {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+
+
+    /* weiding */
+
+    @media(max-width: 768px) {
+      .steps-cards .steps-card__item {
+        padding: 24px;
+      }
+
+      .ticket-row {
+        margin-top: 20px;
+      }
+
+      .steps-cards {
+        grid-template-columns: repeat(1, 1fr);
+        padding-left: 50px;
+      }
+
+      .steps-main {
+        position: relative;
+      }
+
+      .steps-cards .steps-card__item {
+        min-height: auto;
+        gap: 8px;
+      }
+
+      .steps-main {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .steps-head {
+        position: absolute;
+        top: 0;
+        left: 16px;
+        height: 100%;
+        grid-template-columns: 1fr;
+        grid-auto-rows: repeat(4, auto);
+        margin-top: 0;
+      }
+
+      .step-num {
+        height: 100%;
+        align-items: center;
+        flex-direction: column;
+        font-size: 28px;
+
+      }
+
+      .cart-title {
+        font-size: 24px;
+      }
+
+      .step-num .line {
+        height: 100%;
+        width: 4px;
+      }
+
+      .step-num .line::after {
+        bottom: 0;
+        top: auto;
+        left: 50%;
+        transform: translateX(-50%) rotate(135deg);
+      }
+
+      .steps-cards {
+        margin-top: 20px;
+      }
+
+      .ultra-note p {
+        font-size: 12px;
+      }
+
+      .ultra-note .title-l {
+        text-align: center;
+      }
+
+      .section-ultra .we-container {
+        gap: 48px;
+      }
+    }
+  </style>
+  <section class="section-ultra">
+    <div class="we-container">
+      <div class="ticket-wrapepr">
+        <div class="title header-l">Secure Early Access. Unlock $300 VIP Cashback</div>
+        <div class="ticket-row">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6601_842e6911-cb1e-431c-9f0a-74b4b3384767.png?v=1772870866&amp;width=1200"
+            alt="" class="pc-only">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Frame_6601_bfa4e3f2-f3ff-4e46-8850-43b1abcbd0df.png?v=1772870890"
+            alt="" class="mob-only">
+        </div>
+      </div>
+
+      <div class="steps-wrapper">
+        <div class="title header-l">How the $50 Deposit Works</div>
+
+        <div class="steps-main">
+          <!-- <div class="steps-head">
+            <div class="step-num">01 <span class="line"></span>
+            </div>
+            <div class="step-num">02 <span class="line"></span>
+            </div>
+            <div class="step-num">03 <span class="line"></span>
+            </div>
+            <div class="step-num last">04 <span class="line"></span>
+            </div>
+          </div>
+
+          <div class="steps-cards">
+            <article class="steps-card__item ">
+              <div class="cart-title title-l">Pay $50 Deposit</div>
+              <div class="cart-desc title-m">Secure your VIP savings and early launch access</div>
+              <div class="cart-small body-mini">Reserve $300 VIP savings and get a 24h early alert to secure your Super
+                Early Bird at launch.</div>
+            </article>
+
+            <article class="steps-card__item">
+              <div class="cart-title title-l">Kickstarter Launch</div>
+              <div class="cart-desc title-m">Choose your reward and back on Kickstarter</div>
+              <div class="cart-small body-mini">[Only 100 Units] Super Early Bird — up to 41% off (from $3,699). First
+                come, first served when the campaign opens.</div>
+            </article>
+
+            <article class="steps-card__item">
+              <div class="cart-title title-l">Receive Cashback</div>
+              <div class="cart-desc title-m">$300 returned via Kickstarter</div>
+              <div class="cart-small body-mini">Your $50 deposit + extra $250 VIP discount will be refunded via
+                Kickstarter.</div>
+            </article>
+
+            <article class="steps-card__item">
+              <div class="cart-title title-l">Shipping</div>
+              <div class="cart-desc title-m">Priority fulfillment for deposit holders</div>
+              <div class="cart-small body-mini">Deposit holders will receive priority shipping once the product becomes
+                available and starts shipping.</div>
+            </article>
+          </div>
+        </div> -->
+
+        <div class="steps-main">
+          <div class="steps-head">
+            <div class="step-num"><span class="line"></span>
+            </div>
+            <div class="step-num"><span class="line"></span>
+            </div>
+            <div class="step-num"><span class="line"></span>
+            </div>
+            </div>
+          </div>
+
+          <div class="steps-cards">
+            <article class="steps-card__item ">
+              <div class="cart-title title-l">Reserve VIP Perks with $50</div>
+              <div class="cart-desc body-base">Fully refundable. Zero risk. VIP access locked.</div>
+            </article>
+
+            <article class="steps-card__item">
+              <div class="cart-title title-l">Reserve your bundle starting from $3,699.</div>
+              <div class="cart-desc body-base">Plus, grab limited Super Early Bird spots on select bundles for maximum savings.</div>
+              <div class="cart-small body-mini">View all bundles </div>
+            </article>
+
+            <article class="steps-card__item">
+              <div class="cart-title title-l">Receive your $300 VIP Cashback</div>
+              <div class="cart-desc body-base">Includes your $50 deposit + $250 exclusive discount. Effective Price: From $3,399</div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="ultra-note">
+        <div class="title-l">Please note:</div>
+        <div class="body-subtitle">
+          <p>1. Use the same email address for your deposit and Kickstarter account. We’ll use it to verify your VIP
+            status.
+          </p>
+          <p>2. If you don’t back the project on Kickstarter, your deposit can be refunded after the campaign ends.</p>
+          <p>3. Super Early Bird is limited and not guaranteed. First come, first served.</p>
+          <p>4. Shipping and the $300 cashback are issued after the campaign for fully paid pledges. Backers using
+            pledge-over-time will receive them once their pledge is fully paid.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  
+
+
+  <style>
+    .spring-sale-week {
+      background: url('https://cdn.shopify.com/s/files/1/0734/9773/9561/files/Section-3_5e9e0f61-d570-478d-88a6-5b4aafab64f7.png?v=1773040530') no-repeat center center;
+      background-size: cover;
+      padding: var(--spacer7) 16px;
+    }
+
+    .spring-sale-week .we-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .spring-sale-week .heading-wrapper {
+      display: flex;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .spring-sale-week .week-list {
+      margin-top: var(--spacer5);
+      display: flex;
+      flex-direction: column;
+      color: #fff;
+
+    }
+
+    .spring-sale-week .week-item {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+      position: relative;
+      padding-left: 50px;
+      opacity: 60%;
+    }
+
+    .spring-sale-week .week-item.active {
+      opacity: 100%;
+    }
+
+    .spring-sale-week .week-item.active::after {
+      opacity: 1;
+    }
+
+    .spring-sale-week .week-item.active::before {
+      opacity: 1;
+    }
+
+    .spring-sale-week .week-item::after {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 6px;
+      left: 0;
+      width: 12px;
+      height: 12px;
+      border-radius: 50px;
+      background: #fff;
+      opacity: 0.6;
+    }
+
+    .spring-sale-week .week-item::before {
+      content: "";
+      display: block;
+      position: absolute;
+      top: 22px;
+      left: 4px;
+      width: 4px;
+      height: 100%;
+      background: #fff;
+      opacity: 0.6;
+
+    }
+
+    .spring-sale-week .week-item:last-child::before {
+      height: calc(100% - 20px);
+    }
+
+    .spring-sale-week .weel-card {
+      display: flex;
+      gap: 8px;
+    }
+
+    .spring-sale-week .week-item .item {
+      min-height: 228px;
+      max-width: 318px;
+      border-radius: 20px;
+      padding: 30px 40px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(3px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .spring-sale-week .week-item .item .desc {
+      font-weight: 400;
+    }
+
+    .spring-sale-week .week-item .item .msg {
+      margin-top: auto;
+      color: rgba(255, 255, 255, 0.60);
+    }
+
+    @media(max-width: 768px) {
+
+      .spring-sale-week .week-item .item {
+        min-height: 157px;
+        padding: 24px;
+        border-radius: 16px;
+        gap: 8px;
+
+      }
+
+      .spring-sale-week .week-item {
+        padding-left: 32px;
+      }
+
+      .spring-sale-week .weel-card {
+        flex-direction: column;
+      }
+    }
+  </style>
+  <section id="saving" class="spring-sale-week">
+    <div class="we-container">
+      <div class="heading-wrapper">
+        <div class="title header-l">New Surprises Unlock Each Week.</div>
+      </div>
+      <div class="week-list">
+        <div class="week-item">
+          <div class="week-date title-s">Week 1: 3.9-3.15</div>
+        </div>
+        <div class="week-item ">
+          <div class="week-date title-s">Week 2: 3.16-3.22</div>
+        </div>
+        <div class="week-item active">
+          <div class="week-date title-s">Week 3: 3.23-3.29</div>
+          <div class="weel-card">
+            <div class="item ">
+              <div class="title-l">Laser Machines</div>
+              <div class="title-m desc">Save Up to 57%</div>
+              <div class="body-mini msg">Start your creative journey at the best Spring Sale price.</div>
+            </div>
+            <div class="item ">
+              <div class="title-l">Spring Sale Bonus</div>
+              <div class="title-m desc">5 Buyers Will Win a $50 Coupon</div>
+              <div class="body-mini msg">Subscribe and order duringthe spring sale for a chance to win.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+ 
+  </main>
+
+</body>
+
+</html>

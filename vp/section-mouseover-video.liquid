@@ -1,0 +1,846 @@
+<style>
+  #shopify-section-{{ section.id }} .media_video_play {
+    padding: var({{ section.settings.spacer }}){% if section.settings.section_style != 'play_on_hover' %}16px{% else %}0{% endif %}
+    var({{ section.settings.spacer_bottom }});
+    --section-bg: {{ section.settings.bg_color }};
+    --content-bg: {{ section.settings.content_bg_color }};
+    --desc-color: {{ section.settings.desc_color }};
+    --title-color: {{ section.settings.title_color }};
+    --desc-bg-color:  {{ section.settings.block_color }};
+  }
+</style>
+{% assign background_block = section.blocks | where: 'type', 'background' | first %}
+
+<div
+  class="media_video_play {{ section.settings.section_style }} {% if background_block != blank %}background_media{% endif %}"
+  id="{{ section.settings.section_id }}"
+>
+  {% if background_block != blank %}
+    <div class="background_media-warpper">
+      {% if background_block.settings.media_type == 'video' %}
+        {{- background_block.settings.video | video_tag: autoplay: true, muted: true, loop: true, class: 'pc-only' -}}
+        {% if background_block.settings.mob_video != blank %}
+          {{-
+            background_block.settings.mob_video
+            | video_tag: autoplay: true, muted: true, loop: true, class: 'mob-only'
+          -}}
+        {% else %}
+          {{-
+            background_block.settings.video
+            | video_tag: autoplay: true, muted: true, loop: true, class: 'mob-only'
+          -}}
+        {% endif %}
+      {% else %}
+        {% render 'media', media: background_block.settings.image %}
+      {% endif %}
+      <div class="mask"></div>
+    </div>
+  {% endif %}
+
+  <div class="we-container">
+    {% if section.settings.title != blank or section.settings.desc != blank %}
+      <div class="media_video_play_heading">
+        <h2 class="header-l">{{ section.settings.title }}</h2>
+        {% if section.settings.desc != blank %}
+          <p class="{{ section.settings.content_font_size }}">
+            {{ section.settings.desc }}
+          </p>
+        {% endif %}
+      </div>
+    {% endif %}
+    {% if section.settings.section_style == 'play_on_hover' or section.settings.section_style == 't_video_b_text' %}
+      <div class="swiper {% if section.settings.section_style == 'play_on_hover' %} hover_video_swiper {% else %} my_swiper {% endif %}">
+        <div class="swiper-wrapper">
+          {% for block in section.blocks %}
+            {% if block.type == 'video' %}
+              <div class="swiper-slide {% if forloop.first %} active {% endif %}" {{ block.shopify_attributes }}>
+                {% liquid
+                  assign autoplay = false
+                  if forloop.first or section.settings.section_style == 't_video_b_text'
+                    assign autoplay = true
+                  endif
+
+                  assign loop = false
+                  if section.settings.section_style == 't_video_b_text'
+                    assign loop = true
+                  endif
+                %}
+
+                {{- block.settings.video | video_tag: autoplay: autoplay, muted: true, loop: loop -}}
+
+                {% if block.settings.image != blank %}
+                  <div class="static_image">
+                    {% render 'media', media: block.settings.image %}
+                  </div>
+                {% endif %}
+
+                <div class="content">
+                  <div class="title header-s">{{ block.settings.title }}</div>
+                  <div class="desc">
+                    {{ block.settings.desc }}
+                  </div>
+                  {% if block.settings.custom_liquid != blank %}
+                    {{ block.settings.custom_liquid }}
+                  {% endif %}
+                </div>
+                <div class="hidden md:block absolute top-0 left-0 bg-[#00000066] w-full h-full content-mask"></div>
+              </div>
+            {% endif %}
+            {% if block.type == 'html' %}
+              <div class="media_video_item">
+                {{ block.settings.html }}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+        <div class="swiper-options">
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+    {% else %}
+      <div class="media_video_list">
+        {% for block in section.blocks %}
+          {% if block.type == 'video' %}
+            <div
+              class="media_video_item {% if block.settings.reversal %} reversal {% endif %}"
+              style="--desc-max-width: {{ block.settings.desc_max_width }}px;"
+              {{ block.shopify_attributes }}
+            >
+              {% if block.settings.media_type == 'video' %}
+                <div class="media">
+                  {{- block.settings.video | video_tag: autoplay: true, muted: true, loop: true -}}
+
+                  {% if block.settings.media_content != blank %}
+                    <div class="media-content">
+                      {{ block.settings.media_content }}
+                    </div>
+                  {% endif %}
+                </div>
+              {% else %}
+                <div class="media">
+                  {% render 'media', media: block.settings.image, class: 'pc-only' %}
+                  {% if block.settings.mob_image != blank %}
+                    {% render 'media', media: block.settings.mob_image, class: 'mob-only' %}
+                  {% else %}
+                    {% render 'media', media: block.settings.image, class: 'mob-only' %}
+                  {% endif %}
+                  {% if block.settings.media_content != blank %}
+                    <div class="media-content">
+                      {{ block.settings.media_content }}
+                    </div>
+                  {% endif %}
+                </div>
+              {% endif %}
+
+              <div class="content">
+                <div class="title {{ block.settings.heading_font_size }}">{{ block.settings.title }}</div>
+                {% if block.settings.desc != blank %}
+                  <div class="desc">
+                    {{ block.settings.desc }}
+                  </div>
+                {% endif %}
+                {% if section.settings.section_style == 'steps' and block.settings.custom_liquid != blank %}
+                  {% assign list = block.settings.custom_liquid | split: '||' %}
+                  <div class="steps">
+                    {% for item in list %}
+                      <div class="item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                          <path d="M8.00001 15.1668C9.84094 15.1668 11.5076 14.4206 12.714 13.2142C13.9205 12.0078 14.6667 10.3411 14.6667 8.50016C14.6667 6.65923 13.9205 4.99256 12.714 3.78612C11.5076 2.57969 9.84094 1.8335 8.00001 1.8335C6.15908 1.8335 4.49241 2.57969 3.28596 3.78612C2.07954 4.99256 1.33334 6.65923 1.33334 8.50016C1.33334 10.3411 2.07954 12.0078 3.28596 13.2142C4.49241 14.4206 6.15908 15.1668 8.00001 15.1668Z" fill="#8100F5" stroke="#8100F5" stroke-linejoin="round"/>
+                          <path d="M5.33334 8.5L7.33334 10.5L11.3333 6.5" stroke="white" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>{{ item }}</span>
+                      </div>
+                    {% endfor %}
+                  </div>
+                {% elsif block.settings.custom_liquid != blank %}
+                  {{ block.settings.custom_liquid }}
+                {% endif %}
+              </div>
+            </div>
+          {% endif %}
+          {% if block.type == 'html' %}
+            <div class="media_video_item">
+              {{ block.settings.html }}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</div>
+{% if section.settings.section_style == 't_video_b_text' %}
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var swiper = new Swiper('#shopify-section-{{ section.id }} .my_swiper', {
+        pagination: {
+          el: '#shopify-section-{{ section.id }} .swiper-pagination',
+        },
+        navigation: {
+          nextEl: '#shopify-section-{{ section.id }} .swiper-button-next',
+          prevEl: '#shopify-section-{{ section.id }} .swiper-button-prev',
+        },
+        breakpoints: {
+          220: {
+            //当屏幕宽度大于等于320
+            slidesPerView: 1,
+            spaceBetween: 16,
+          },
+          768: {
+            //当屏幕宽度大于等于768
+            slidesPerView: {{ section.settings.slides_perView }},
+            spaceBetween: 16,
+          },
+        },
+        on: {
+          init: function () {
+            const videos = document.querySelectorAll('#shopify-section-{{ section.id }} .swiper-slide video');
+            const pagination = document.querySelector('#shopify-section-{{ section.id }} .swiper-pagination');
+            const pcHoverPlay = {{ section.settings.pc_hover_play }}
+
+            videos.forEach((v, i) => {
+              v.loop = false; 
+              v.currentTime = 0.1;
+              // 默认暂停非活动幻灯片
+              if (this.realIndex != i) {
+                v.pause();
+              }
+              if (pcHoverPlay) {
+                v.pause();
+                
+                v.addEventListener('mouseover',()=>{
+                  if (window.innerWidth >= 768) {
+                    v.play()
+                  }
+                })
+                v.addEventListener('mouseout',()=>{
+                  if (window.innerWidth >= 768) {
+                    v.pause()
+                    v.currentTime = 0.1;
+                  }
+                })
+              }
+              // 监听进度
+              v.addEventListener('timeupdate', () => {
+                if (v.duration) {
+                  const progress = Math.floor((v.currentTime / v.duration) * 100);
+                  pagination.style.setProperty('--progress', `${progress}%`);
+                }
+              });
+
+              v.addEventListener('ended', () => {
+                if (pcHoverPlay && window.addEventListener >= 768) {
+                  return null
+                }
+                v.currentTime = 0;
+                if (i == videos.length - 1) {
+                  this.slideTo(0);
+                  videos[0].play();
+                } else {
+                  this.slideNext();
+                  videos[i + 1].play();
+                }
+            });
+          });
+          },
+          slideChange: function () {
+            const videos = document.querySelectorAll('#shopify-section-{{ section.id }} .swiper-slide video');
+            videos.forEach((v, i) => {
+              if (this.realIndex != i) {
+                v.pause();
+                // v.currentTime = 0;
+              } else {
+                v.play();
+              }
+            });
+          },
+        },
+      });
+    });
+  </script>
+{% endif %}
+
+{% if section.settings.section_style == 'play_on_hover' %}
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var swiper = new Swiper('#shopify-section-{{ section.id }} .hover_video_swiper', {
+        slidesPerView: 'auto',
+        spaceBetween: 16,
+        pagination: {
+          el: '.swiper-pagination',
+          type: 'custom',
+          renderCustom: (swiper, current, total) => {
+            const formatNumber = (num) => (num < 10 ? `0${num}` : num);
+            return `<span>${formatNumber(current)}</span><span class="total"> / ${formatNumber(total)}</span>`;
+          },
+        },
+        navigation: {
+          nextEl: '#shopify-section-{{ section.id }} .swiper-button-next',
+          prevEl: '#shopify-section-{{ section.id }} .swiper-button-prev',
+        },
+        on: {
+          slideChange: function () {
+            const slides = document.querySelectorAll(
+              '#shopify-section-{{ section.id }}  .media_video_play .swiper-slide'
+            );
+            slides.forEach((slide, index) => {
+              if (index == this.activeIndex) {
+                slide.querySelector('video').play();
+              } else {
+                slide.querySelector('video').pause();
+                slide.querySelector('video').currentTime = 0;
+              }
+            });
+          },
+        },
+      });
+
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('#shopify-section-{{ section.id }} .media_video_play .swiper-slide');
+      slides.forEach((slide, index) => {
+        slide.addEventListener('mouseover', function () {
+          if (window.innerWidth < 768) return;
+          if (index == currentSlide) return;
+          slides[currentSlide].classList.remove('active');
+          slides[currentSlide].querySelector('video').pause();
+          slides[currentSlide].querySelector('video').currentTime = 0;
+          currentSlide = index;
+          slide.classList.add('active');
+          slide.querySelector('video').play();
+        });
+
+        slide.querySelector('video').onended = function () {
+          if (window.innerWidth < 768) {
+            slide.querySelector('video').currentTime = 0;
+            slide.querySelector('video').play();
+
+            return;
+          }
+          if (currentSlide == slides.length - 1) {
+            slides[0].querySelector('video').play();
+            slides[0].classList.add('active');
+            slides[currentSlide].classList.remove('active');
+            slides[currentSlide].querySelector('video').currentTime = 0;
+            currentSlide = 0;
+          } else {
+            slides[currentSlide + 1].querySelector('video').play();
+            slides[currentSlide + 1].classList.add('active');
+            slides[currentSlide].classList.remove('active');
+            slides[currentSlide].querySelector('video').currentTime = 0;
+            currentSlide++;
+          }
+        };
+      });
+    });
+  </script>
+{% endif %}
+
+{% comment %} gsap动画 {% endcomment %}
+{% if background_block != blank %}
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      ScrollTrigger.create({
+        trigger: ' #shopify-section-{{ section.id }} .media_video_play',
+        start: 'top 90%',
+        end: '+=' + window.innerHeight,
+        scrub: true,
+        animation: gsap
+          .timeline()
+          .fromTo(
+            ' #shopify-section-{{ section.id }} .media_video_play .background_media-warpper',
+            { width: '55%', height: '50vh', borderRadius: '32px' },
+            { width: '100%', height: '100vh', borderRadius: '0' }
+          )
+          .fromTo(
+            '#shopify-section-{{ section.id }} .mask',
+            { opacity: 0, background: 'linear-gradient(to bottom, rgba(13,13,13,0.7) 0%, rgba(13,13,13,1) 100%)' },
+            { opacity: 0.9, background: 'linear-gradient(to bottom, rgba(13,13,13,0.7) 0%, rgba(13,13,13,1) 100%)' },
+            '<'
+          ),
+      });
+
+      ScrollTrigger.create({
+        trigger: ' #shopify-section-{{ section.id }} .media_video_play',
+        start: 'top top',
+        end: '+=' + window.innerHeight * 1.5,
+        scrub: true,
+        pin: true,
+        animation: gsap
+          .timeline()
+          .fromTo(
+            '#shopify-section-{{ section.id }} .mask',
+            { opacity: 0.9, background: 'linear-gradient(to bottom, rgba(13,13,13,0.7) 0%, rgba(13,13,13,1) 100%)' },
+            {
+              opacity: 1,
+              background: 'linear-gradient(to bottom, rgba(13,13,13,1) 0%, rgba(13,13,13,1) 100%)',
+              duration: 0.3,
+            }
+          )
+          .fromTo(' #shopify-section-{{ section.id }} .we-container', { y: '20%' }, { y: '-55%' }, '<')
+          .to('#shopify-section-{{ section.id }}', { background: '#0d0d0d' }, '<'),
+      });
+    });
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Module: Video Slider",
+  "class": "section-hover-video",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "textarea",
+      "id": "desc",
+      "label": "Description"
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section Id"
+    },
+    {
+      "type": "select",
+      "label": "Section style",
+      "id": "section_style",
+      "options": [
+        {
+          "label": "Play on mouse hover",
+          "value": "play_on_hover"
+        },
+        {
+          "label": "Tiled Autoplay",
+          "value": "tiled_autoplay"
+        },
+        {
+          "label": "Steps",
+          "value": "steps"
+        },
+        {
+          "label": "Video Content",
+          "value": "video_content"
+        },
+        {
+          "label": "Vertical arrangement",
+          "value": "vertical_arrangement"
+        },
+        {
+          "label": "Left and right media",
+          "value": "left_right_media"
+        },
+        {
+          "label": "Horizontal Graphics",
+          "value": "horizontal_graphics"
+        },
+        {
+          "label": "Top and bottom video text",
+          "value": "t_video_b_text"
+        }
+      ],
+      "default": "play_on_hover"
+    },
+    {
+      "type": "range",
+      "id": "slides_perView",
+      "label": "SlidesPerView",
+      "max": 4,
+      "min": 2,
+      "default": 2,
+      "step": 1,
+      "visible_if": "{{ section.settings.section_style == 't_video_b_text' }}"
+    },
+    {
+      "type": "checkbox",
+      "id": "pc_hover_play",
+      "label": "PC Hover Play",
+      "default": false,
+      "visible_if": "{{ section.settings.section_style == 't_video_b_text' }}"
+    },
+    {
+      "type": "select",
+      "id": "content_font_size",
+      "label": "Content Font Size",
+      "options": [
+        {
+          "value": "header-l",
+          "label": "Heading L"
+        },
+        {
+          "value": "header-m",
+          "label": "Heading M"
+        },
+        {
+          "value": "header-s",
+          "label": "Heading S"
+        },
+        {
+          "value": "title-l",
+          "label": "Title L"
+        },
+        {
+          "value": "title-m",
+          "label": "Title M"
+        },
+        {
+          "value": "title-s",
+          "label": "Title S"
+        },
+        {
+          "value": "body-lead",
+          "label": "Body Lead"
+        },
+        {
+          "value": "body-base",
+          "label": "Body Base"
+        },
+        {
+          "value": "body-subtitle",
+          "label": "Body Subtitle"
+        },
+        {
+          "value": "body-small",
+          "label": "Body Small"
+        }
+      ],
+      "default": "title-m"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color",
+      "default": "#201F21"
+    },
+    {
+      "type": "color",
+      "id": "desc_color",
+      "label": "Description Color",
+      "default": "#656367"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "content_bg_color",
+      "label": "Mobile Content Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "block_color",
+      "label": "Block Color",
+      "default": "#EDF6F7"
+    },
+    {
+      "type": "select",
+      "id": "spacer",
+      "label": "Element top padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer0"
+    },
+    {
+      "type": "select",
+      "id": "spacer_bottom",
+      "label": "Element bottom padding",
+      "options": [
+        {
+          "value": "--spacer0",
+          "label": "spacer0"
+        },
+        {
+          "value": "--spacer1",
+          "label": "spacer1"
+        },
+        {
+          "value": "--spacer2",
+          "label": "spacer2"
+        },
+        {
+          "value": "--spacer3",
+          "label": "spacer3"
+        },
+        {
+          "value": "--spacer4",
+          "label": "spacer4"
+        },
+        {
+          "value": "--spacer5",
+          "label": "spacer5"
+        },
+        {
+          "value": "--spacer6",
+          "label": "spacer6"
+        },
+        {
+          "value": "--spacer7",
+          "label": "spacer7"
+        },
+        {
+          "value": "--spacer8",
+          "label": "spacer8"
+        },
+        {
+          "value": "--spacer9",
+          "label": "spacer9"
+        }
+      ],
+      "default": "--spacer9"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Media",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video",
+          "visible_if": "{{ block.settings.media_type == 'video' }}"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "visible_if": "{{ block.settings.media_type == 'image' }}"
+        },
+        {
+          "type": "image_picker",
+          "id": "mob_image",
+          "label": "Mobile Image",
+          "visible_if": "{{ block.settings.media_type == 'image' }}"
+        },
+        {
+          "type": "select",
+          "options": [
+            {
+              "label": "Video",
+              "value": "video"
+            },
+            {
+              "label": "Image",
+              "value": "image"
+            }
+          ],
+          "label": "Media Type",
+          "default": "video",
+          "id": "media_type"
+        },
+        {
+          "type": "textarea",
+          "id": "media_content",
+          "label": "Media Content"
+        },
+        {
+          "type": "textarea",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "desc",
+          "label": "Description"
+        },
+        {
+          "type": "liquid",
+          "id": "custom_liquid",
+          "label": "Custom Liquid"
+        },
+        {
+          "type": "header",
+          "content": "Style"
+        },
+        {
+          "type": "checkbox",
+          "id": "reversal",
+          "label": "Reversal",
+          "default": false,
+          "info": "This is only valid when the section style is tile autoplay."
+        },
+        {
+          "type": "select",
+          "id": "heading_font_size",
+          "label": "Heading Font Size",
+          "options": [
+            {
+              "value": "text-l",
+              "label": "Display L"
+            },
+            {
+              "value": "text-m",
+              "label": "Display M"
+            },
+            {
+              "value": "text-s",
+              "label": "Display S"
+            },
+            {
+              "value": "header-l",
+              "label": "Heading L"
+            },
+            {
+              "value": "header-m",
+              "label": "Heading M"
+            },
+            {
+              "value": "header-s",
+              "label": "Heading S"
+            },
+            {
+              "value": "title-l",
+              "label": "Title L"
+            },
+            {
+              "value": "title-m",
+              "label": "Title M"
+            },
+            {
+              "value": "title-s",
+              "label": "Title S"
+            },
+            {
+              "value": "body-lead",
+              "label": "Body Lead"
+            },
+            {
+              "value": "body-base",
+              "label": "Body Base"
+            },
+            {
+              "value": "body-subtitle",
+              "label": "Body Subtitle"
+            },
+            {
+              "value": "body-small",
+              "label": "Body Small"
+            }
+          ],
+          "default": "header-s"
+        },
+        {
+          "type": "number",
+          "id": "desc_max_width",
+          "default": 800,
+          "label": "Description Max Width"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "name": "Html",
+      "settings": [
+        {
+          "type": "html",
+          "id": "html",
+          "label": "Html"
+        }
+      ]
+    },
+    {
+      "type": "background",
+      "name": "Background",
+      "settings": [
+        {
+          "type": "header",
+          "content": "Background",
+          "info": "This part is the overall background of the block."
+        },
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video",
+          "visible_if": "{{ block.settings.media_type == 'video' }}"
+        },
+        {
+          "type": "video",
+          "id": "mob_video",
+          "label": "Mobile Video",
+          "visible_if": "{{ block.settings.media_type == 'video' }}"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image",
+          "visible_if": "{{ block.settings.media_type == 'image' }}"
+        },
+        {
+          "type": "select",
+          "options": [
+            {
+              "label": "Video",
+              "value": "video"
+            },
+            {
+              "label": "Image",
+              "value": "image"
+            }
+          ],
+          "label": "Media Type",
+          "default": "video",
+          "id": "media_type"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Module: Video Slider"
+    }
+  ]
+}
+{% endschema %}

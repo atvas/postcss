@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"> </script>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+</head>
+<style>
+    youtube-drawer {
+        padding: var(--spacer9) 0;
+        --button-bg: #ffffff;
+        --strong-color: #000000;
+        --button-color: #272727;
+        --bg-color: #f4f4f4;
+        --max-width: 540px
+    }
+</style>
+
+<youtube-drawer>
+    <div class="we-container drawer-wrapper">
+        <div class="drawer-button body-subtitle" onclick="document.getElementById('youtube-drawer').open()">
+            <span>Compare iPhone design</span>
+            <svg class="icon-control icon-control-plus" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
+                <path
+                    d="m24 16.5h-4.5v-4.5c0-.8286-.6719-1.5-1.5-1.5s-1.5.6714-1.5 1.5v4.5h-4.5c-.8281 0-1.5.6714-1.5 1.5s.6719 1.5 1.5 1.5h4.5v4.5c0 .8286.6719 1.5 1.5 1.5s1.5-.6714 1.5-1.5v-4.5h4.5c.8281 0 1.5-.6714 1.5-1.5s-.6719-1.5-1.5-1.5z">
+                </path>
+            </svg>
+        </div>
+    </div>
+    <we-drawer id="youtube-drawer">
+        <div class="we-container">
+            <div class="youtube-drawer__heading">
+                <div class="title title-l">Unlock 6W like color magic</div>
+            </div>
+            <div class="youtube-drawer__swiper swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="cover-image">
+                            <img src="https://wecreat.com/cdn/shop/files/image_6acbf874-c5a3-44df-b123-750fa21fcf86.png?v=1744705933&width=1400"
+                                alt="">
+                        </div>
+                        <div class="celebrity-info">
+                            <div class="user-info">
+                                <img src="//wecreat.com/cdn/shop/files/image_c93c2223-e902-44f1-a62e-7762aed29660.png?v=1753171036&amp;width=96"
+                                    alt="">
+                                <div>
+                                    <div class="name title-s">Daisy Multifacetic</div>
+                                    <div class="fan body-mini">359k Subscribers</div>
+                                </div>
+                            </div>
+                            <div class="content body-base">
+                                <p>One of Lumos’ most outstanding features is its ability to <strong>easily
+                                        transform into five different modes to adapt to a wide range of
+                                        objects</strong>—from flat items to tumblers, thermoses, and even baseball
+                                    bats—without changing equipment. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="cover-image">
+                            <img src="https://wecreat.com/cdn/shop/files/image_6acbf874-c5a3-44df-b123-750fa21fcf86.png?v=1744705933&width=1400"
+                                alt="">
+                        </div>
+                        <div class="celebrity-info">
+                            <div class="user-info">
+                                <img src="//wecreat.com/cdn/shop/files/image_c93c2223-e902-44f1-a62e-7762aed29660.png?v=1753171036&amp;width=96"
+                                    alt="">
+                                <div>
+                                    <div class="name title-s">Daisy Multifacetic</div>
+                                    <div class="fan body-mini">359k Subscribers</div>
+                                </div>
+                            </div>
+                            <div class="content body-base">
+                                <p>One of Lumos’ most outstanding features is its ability to <strong>easily
+                                        transform into five different modes to adapt to a wide range of
+                                        objects</strong>—from flat items to tumblers, thermoses, and even baseball
+                                    bats—without changing equipment. </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button">
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </we-drawer>
+</youtube-drawer>
+
+<body>
+
+    <script>
+        window.customElements.get('youtube-drawer') || customElements.define('youtube-drawer', class extends HTMLElement {
+            constructor() {
+                super();
+            }
+
+            connectedCallback() {
+                if (document.readyState !== 'loading') {
+                    this.initSwiper();
+
+                } else {
+                    document.addEventListener('DOMContentLoaded', () => {
+                        this.initSwiper()
+                    });
+                }
+            }
+
+            initSwiper() {
+                const drawerSwiper = this.querySelector('.youtube-drawer__swiper');
+                const swiperNext = drawerSwiper.querySelector('.swiper-button-next');
+                const swiperPrev = drawerSwiper.querySelector('.swiper-button-prev');
+                const swiperPagination = drawerSwiper.querySelector('.swiper-pagination');
+                const swiper = new Swiper(drawerSwiper, {
+                    slidesPerView: "auto",
+                    spaceBetween: 16,
+                    pagination: {
+                        el: swiperPagination,
+                        type: 'progressbar'
+                    },
+                    navigation: {
+                        nextEl: swiperNext,
+                        prevEl: swiperPrev,
+                    }
+                });
+            }
+        })
+    </script>
+
+
+    <script>
+
+        // 自定义弹窗模块
+        const weDrawer = class extends HTMLElement {
+            // 使用私有字段 (#) 封装内部引用
+            #closeBtn;
+            #overlay;
+            #body;
+            #transitionDuration = 300;
+
+            // Dom结构
+            #templateContent = `
+  <style>
+    :host {
+      --drawer-transition: 0.3s ease;
+    }
+    
+    .we-drawer__overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: var(--overlay-bg, rgba(0, 0, 0, 0.5));
+      backdrop-filter: var(--overlay-blur, blur(10px));
+      z-index: 9999;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+      overflow-y: auto;
+      visibility: hidden;
+      opacity: 0;
+      padding-inline-start: var(--padding-start,16px);
+      padding-inline-end: var(--padding-end,16px);
+      box-sizing: border-box;
+      transition: opacity var(--drawer-transition), visibility 0s linear var(--drawer-transition);
+    }
+
+    .we-drawer__overlay[data-open="true"] {
+      visibility: visible;
+      opacity: 1;
+      transition: opacity var(--drawer-transition);
+    }
+
+    .we-drawer__body {
+      position: relative;
+      height: fit-content;
+      background: #fff;
+      width: 100%;
+      max-width: var(--max-width, 1320px);
+      border-radius: var(--radius, 24px);
+      margin: var(--spacer9) 0;
+      padding: var(--spacer6) 16px var(--spacer8);
+      transform: scale(0.95);
+      transition: transform var(--drawer-transition);
+    }
+
+    .we-drawer__overlay[data-open="true"] .we-drawer__body {
+      transform: scale(1);
+    }
+
+    .we-drawer__slot {
+      width: 100%;
+      max-width: var(--slor-max-width, 1160px);
+      margin: 0 auto;
+      display: block;
+    }
+
+    .we-drawer__close {
+      position: sticky;
+      top: 16px;
+      right: 16px;
+      display: flex;
+      justify-content: flex-end;
+      z-index: 10;
+      padding: 0 var(--close-padding, 24px);
+    }
+    
+     .we-drawer__close svg{
+        width: var(--close-size, 40px);
+        height: var(--close-size, 40px);
+     }
+
+    .we-drawer__close .close-btn {
+      width: var(--close-size, 40px);
+      height: var(--close-size, 40px);
+      cursor: pointer;
+      transition: all .3s ease;
+    }
+
+    .we-drawer__close .close-btn:hover {
+      transform: rotate(90deg);
+    }
+
+    @media (max-width: 768px) {
+      .we-drawer__body {
+        border-radius: var(--radius-mobile, 0);
+        max-width: calc(100% - var(--padding-start,0) - var(--padding-end,0));
+        padding: var(--pt-mobile,16px) var(--pr-mobile,16px) var(--pb-mobile,64px);
+        margin: var(--margin-mobile, 0);
+        min-height: calc(var(--body-min-h,100%) - 32px);
+        transform: scale(1);
+      }
+
+      .we-drawer__overlay {
+        padding-inline-start: var(--padding-start,0);
+        padding-inline-end: var(--padding-end,0);
+      }
+
+      .we-drawer__close svg{
+        width: var(--close-size-mobile, 40px);
+        height: var(--close-size-mobile, 40px);
+     }
+
+      .we-drawer__close {
+        padding: 0;
+      }
+    }
+  </style>
+  <div class="we-drawer__overlay">
+    <div class="we-drawer__body">
+      <div class="we-drawer__close">
+        <div class="close-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <g clip-path="url(#clip0_9611_1756)">
+              <path
+                d="M20 40C31.0457 40 40 31.0457 40 20C40 8.9543 31.0457 0 20 0C8.9543 0 0 8.9543 0 20C0 31.0457 8.9543 40 20 40Z"
+                fill="black" />
+              <path d="M24.7148 15.2842L15.2868 24.7123" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M15.2852 15.2856L24.7132 24.7137" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </g>
+            <defs>
+              <clipPath id="clip0_9611_1756">
+                <rect width="40" height="40" fill="white" />
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+      </div>
+      <slot class="we-drawer__slot"></slot>
+    </div>
+  </div>
+  `;
+
+            constructor() {
+                super();
+                const shadowRoot = this.attachShadow({ mode: "open" });
+                shadowRoot.innerHTML = this.#templateContent;
+
+                this.#closeBtn = shadowRoot.querySelector(".close-btn");
+                this.#overlay = shadowRoot.querySelector(".we-drawer__overlay");
+                this.#body = shadowRoot.querySelector(".we-drawer__body");
+            }
+
+            connectedCallback() {
+                this.#closeBtn.addEventListener("click", this);
+                this.#overlay.addEventListener("click", this);
+                document.addEventListener("keydown", this);
+
+                if (this.getAttribute("data-show") == "true") {
+                    this.open();
+                }
+            }
+
+            disconnectedCallback() {
+                this.#closeBtn.removeEventListener("click", this);
+                this.#overlay.removeEventListener("click", this);
+                document.removeEventListener("keydown", this);
+            }
+
+            handleEvent(event) {
+                if (event.type === "click") {
+                    if (event.currentTarget === this.#closeBtn) {
+                        this.close();
+                    } else if (
+                        event.currentTarget === this.#overlay &&
+                        event.target === this.#overlay
+                    ) {
+                        this.close();
+                    }
+                } else if (event.type === "keydown" && event.key === "Escape") {
+                    if (this.#overlay.getAttribute("data-open") === "true") {
+                        this.close();
+                    }
+                }
+            }
+
+            open() {
+                this.#overlay.setAttribute("data-open", "true");
+                this.setAttribute("aria-modal", "true");
+                this.setAttribute("role", "dialog");
+                this.#overlay.setAttribute("aria-hidden", "false");
+                this.#body.focus({ preventScroll: true });
+                weUtil.disableScroll();
+            }
+
+            close() {
+                this.removeAttribute("aria-modal");
+                this.removeAttribute("role");
+                this.#overlay.setAttribute("aria-hidden", "true");
+                this.#overlay.removeAttribute("data-open");
+                weUtil.enableScroll();
+
+                setTimeout(() => {
+                    this.#overlay.scrollTo(0, 0);
+                }, this.#transitionDuration);
+            }
+        };
+
+        if (!window.customElements.get("we-drawer")) {
+            window.customElements.define("we-drawer", weDrawer);
+        }
+
+    </script>
+</body>
+
+</html>

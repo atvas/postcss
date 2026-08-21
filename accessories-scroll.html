@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./dist/idnex.css">
+    <link rel="stylesheet" href="./dist/styles.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.js"></script>
+    <style>
+        accessories-scroll {
+            padding: var(--spacer9) 0;
+            --s-bg: #F6F6F7;
+            --b-bg: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <accessories-scroll>
+        <div class="we-container">
+            <div class="heading center">
+                <div class="title header-s">Optional Add-on Accessories for your need</div>
+            </div>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <a class="image">
+                            <img src="http://127.0.0.1:9292/cdn/shop/files/1715137120833.png?v=1715137200&width=818"
+                                alt="">
+                        </a>
+                        <a class="info">
+                            <div class="title title-s">
+                                2W Switchable Infrared Laser Module
+                            </div>
+                            <div class="msg body-small">Engrave on jewelry, accessories, metal and plastic surfaces with
+                                ease and
+                                precision.</div>
+
+                        </a>
+                        <div class="operate">
+                            <button class="btn btn-primary title-s">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <a class="image">
+                            <img src="http://127.0.0.1:9292/cdn/shop/files/1715137120833.png?v=1715137200&width=818"
+                                alt="">
+                        </a>
+                        <a class="info">
+                            <div class="title title-s">
+                                2W Switchable Infrared Laser Module
+                            </div>
+                            <div class="msg body-small">Engrave on jewelry, accessories, metal and plastic surfaces with
+                                ease and
+                                precision.</div>
+
+                        </a>
+                        <div class="operate">
+                            <button class="btn btn-primary title-s">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <a class="image">
+                            <img src="http://127.0.0.1:9292/cdn/shop/files/1715137120833.png?v=1715137200&width=818"
+                                alt="">
+                        </a>
+                        <a class="info">
+                            <div class="title title-s">
+                                2W Switchable Infrared Laser Module
+                            </div>
+                            <div class="msg body-small">Engrave on jewelry, accessories, metal and plastic surfaces with
+                                ease and
+                                precision.</div>
+
+                        </a>
+                        <div class="operate">
+                            <button class="btn btn-primary title-s">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <a class="image">
+                            <img src="http://127.0.0.1:9292/cdn/shop/files/1715137120833.png?v=1715137200&width=818"
+                                alt="">
+                        </a>
+                        <a class="info">
+                            <div class="title title-s">
+                                2W Switchable Infrared Laser Module
+                            </div>
+                            <div class="msg body-small">Engrave on jewelry, accessories, metal and plastic surfaces with
+                                ease and
+                                precision.</div>
+
+                        </a>
+                        <div class="operate">
+                            <button class="btn btn-primary title-s">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <a class="image">
+                            <img src="http://127.0.0.1:9292/cdn/shop/files/1715137120833.png?v=1715137200&width=818"
+                                alt="">
+                        </a>
+                        <a class="info">
+                            <div class="title title-s">
+                                2W Switchable Infrared Laser Module
+                            </div>
+                            <div class="msg body-small">Engrave on jewelry, accessories, metal and plastic surfaces with
+                                ease and
+                                precision.</div>
+
+                        </a>
+                        <div class="operate">
+                            <button class="btn btn-primary title-s">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </accessories-scroll>
+
+
+    <script>
+        window.customElements.get('accessories-scroll') || window.customElements.define('accessories-scroll', class extends HTMLElement {
+            connectedCallback() {
+                const swiper = new Swiper(this.querySelector('.swiper'), {
+                    slidesPerView: "auto",
+                    spaceBetween: 16,
+                    pagination: {
+                        el: '.swiper-pagination',
+                        type: "progressbar"
+                    },
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

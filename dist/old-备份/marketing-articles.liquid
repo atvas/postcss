@@ -1,0 +1,446 @@
+{% liquid
+  assign display_settings = section.settings.display_settings
+  assign display = true
+  if display_settings == 'not_display'
+    assign marketing_show = section.settings.not_show_page | split: '|'
+    for page in marketing_show
+      assign path = page | strip
+      if request.path contains path
+        assign display = false
+        break
+      endif
+    endfor
+  else
+    assign display = false
+    assign marketing_show = section.settings.only_show_page | split: '|'
+    for page in marketing_show
+      assign path = page | strip
+      if request.path contains path
+        assign display = true
+        break
+      endif
+    endfor
+  endif
+%}
+
+{% if display %}
+  <div
+    marketing-articles
+    class="marketing {% unless section.settings.show_close_btn %}active{% endunless %}"
+  >
+    <div class="swiper marketing__swiper">
+      <div class="swiper-wrapper">
+        {% for block in section.blocks %}
+          {% if block.settings.bg_type == 'image' %}
+            <style>
+              .marketing__swiper--slide-{{ block.id }}{
+                background: url('{{ block.settings.bg_image | image_url : width: block.settings.bg_image.width , height: block.settings.bg_image.height }}') no-repeat center center;
+                background-size : cover;
+              }
+              @media (max-width:768px){
+                .marketing__swiper--slide-{{ block.id }}{
+                background: url('{{ block.settings.m_bg_image | image_url : width: block.settings.m_bg_image.width , height: block.settings.m_bg_image.height  }}') no-repeat center center;
+                background-size : cover;
+              }
+              }
+            </style>
+          {% else %}
+            <style>
+              .marketing__swiper--slide-{{ block.id }}{
+               background : {{ block.settings.bg_color }}
+              }
+            </style>
+          {% endif %}
+          <div
+            style="--max-width : {{ block.settings.max_width }}px"
+            class="swiper-slide marketing__swiper--slide marketing__swiper--slide-{{ block.id }}"
+            {{ block.shopify_attributes }}
+            {% if block.settings.slide_url != blank %}
+              onclick="window.location.href='{{ block.settings.slide_url }}'"
+              pointer
+            {% endif %}
+          >
+            {% comment %} time_zone {% endcomment %}
+            <div class="we-container {% if block.settings.countdown_show %}countdown-{{ block.settings.countdown_position }}{% endif %}">
+              {% capture countdown %}
+            <div
+                class="marketing__countdown"
+                style="--bg-color: {{ block.settings.countdown_bg_color }};--text-color:{{block.settings.countdown_text_color}}"
+                {% if block.settings.time_zone ==  'system_time' %}
+                  x-data="weUtil.timer(new Date('{{ block.settings.countdown_time }}'))"
+                {% else %}
+                  x-data="weUtil.timerTz('{{ block.settings.countdown_time }}','{{ block.settings.time_zone }}')"  
+                {% endif %}
+                x-init="init();"
+              >
+                <div class="box"><span x-text="time().days"></span><span>DAYS</span></div>
+                <div class="fh">:</div>
+                <div class="box"><span x-text="time().hours"></span><span>HRS</span></div>
+                <div class="fh">:</div>
+                <div class="box"><span x-text="time().minutes"></span><span>MIN</span></div>
+                <div class="fh">:</div>
+                <div class="box"><span x-text="time().seconds"></span><span>SEC</span></div>
+              </div>
+          {% endcapture %}
+
+              {% if block.settings.countdown_position == 'left' %}
+                {% if block.settings.countdown_show %}
+                  {{ countdown }}
+                {% endif %}
+              {% endif %}
+
+              {% if block.settings.content_show %}
+                <div
+                  class="marketing__content {% if block.settings.countdown_show == false and block.settings.btn_show == false %}center{% endif %}"
+                  style="--text-color : {{ block.settings.content_color }};--link-color: {{ block.settings.link_color }}"
+                >
+                  {% if block.settings.title != blank %}
+                    <div class="title title-s">
+                      {{ block.settings.title }}
+                    </div>
+                  {% endif %}
+                  {% if block.settings.description != blank %}
+                    <div class="content">
+                      {{ block.settings.description }}
+                    </div>
+                  {% endif %}
+                </div>
+              {% endif %}
+
+              {% if block.settings.btn_show %}
+                <div class="marketing__button">
+                  {% capture cus_style %}
+                    --accent-color: {{ block.settings.btn_bg_color }} !important;
+                    --white-color : {{ block.settings.btn_title_color }} !important;
+                    --accent-color-8 : {{ block.settings.btn_bg_color }}d4 !important;
+                    --accent-color-12 : {{ block.settings.btn_bg_color }}e6 !important;
+                {% endcapture %}
+                  {% render 'we-button',
+                    content: block.settings.btn_text,
+                    href: block.settings.btn_link,
+                    style: cus_style
+                  %}
+                </div>
+              {% endif %}
+
+              {% if block.settings.countdown_position == 'right' %}
+                {% if block.settings.countdown_show %}
+                  {{ countdown }}
+                {% endif %}
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% if section.settings.show_close_btn %}
+      <div class="marketing__close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <g filter="url(#filter0_b_585_779)">
+            <path d="M30 16C30 8.26802 23.732 2 16 2C8.26802 2 2 8.26801 2 16C2 23.732 8.26801 30 16 30C23.732 30 30 23.732 30 16ZM10.869 10.3651C11.1301 10.1055 11.5522 10.1068 11.8118 10.3679L16 14.5815L20.1883 10.3679C20.4478 10.1068 20.8699 10.1055 21.1311 10.3651L21.6039 10.835C21.865 11.0946 21.8663 11.5167 21.6067 11.7778L17.41 16L21.6067 20.2222C21.8663 20.4833 21.865 20.9054 21.6039 21.165L21.131 21.6349C20.8699 21.8945 20.4478 21.8932 20.1882 21.6321L16 17.4185L11.8118 21.6321C11.5522 21.8932 11.1301 21.8945 10.869 21.6349L10.3962 21.165C10.135 20.9054 10.1338 20.4833 10.3933 20.2222L14.5901 16L10.3933 11.7778C10.1338 11.5167 10.135 11.0946 10.3962 10.835L10.869 10.3651Z" fill="#FDFDFD" fill-opacity="0.15"></path>
+          </g>
+          <path d="M10.869 10.3652C11.1301 10.1057 11.5522 10.107 11.8118 10.3681L16 14.5817L20.1883 10.3681C20.4478 10.107 20.8699 10.1057 21.1311 10.3652L21.6039 10.8352C21.865 11.0948 21.8663 11.5169 21.6067 11.778L17.41 16.0002L21.6067 20.2223C21.8663 20.4835 21.865 20.9056 21.6039 21.1651L21.131 21.6351C20.8699 21.8947 20.4478 21.8934 20.1882 21.6323L16 17.4187L11.8118 21.6323C11.5523 21.8934 11.1301 21.8947 10.869 21.6351L10.3962 21.1651C10.135 20.9056 10.1338 20.4835 10.3933 20.2223L14.5901 16.0002L10.3933 11.778C10.1338 11.5169 10.135 11.0948 10.3962 10.8352L10.869 10.3652Z" fill="white" fill-opacity="0.96"></path>
+          <defs>
+            <filter id="filter0_b_585_779" x="-2" y="-2" width="36" height="36" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+              <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+              <feGaussianBlur in="BackgroundImageFix" stdDeviation="2"></feGaussianBlur>
+              <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_585_779"></feComposite>
+              <feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_585_779" result="shape"></feBlend>
+            </filter>
+          </defs>
+        </svg>
+      </div>
+    {% endif %}
+  </div>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      const slides = document.querySelectorAll('#shopify-section-{{ section.id }} .swiper-slide');
+      const height = Array.from(slides).map((item) => Number(item.clientHeight));
+      const swiperElement = document.querySelector('#shopify-section-{{ section.id }} .marketing__swiper');
+      const maxContentHeight = height.reduce((acc, curr) => (curr > acc ? curr : acc), -Infinity);
+      swiperElement.style.maxHeight = maxContentHeight >= 80 ? maxContentHeight + 'px' : 80 + 'px';
+
+      const marketing__swiper = new Swiper('#shopify-section-{{ section.id }} .marketing__swiper', {
+        direction: 'vertical',
+        slidesPerView: 1,
+        {% if section.blocks.size > 1 %}
+        loop:true,
+        autoplay : {
+          pauseOnMouseEnter: true,
+          delay : {{ section.settings.delay }}
+        }
+        {% endif %}
+      });
+
+      // 2...
+      const marketingCloseRecord = CookieUtil.get('marketing-close-record')
+      if (marketingCloseRecord == null) {
+        document.querySelector('div[marketing-articles]').classList.add('active')
+      }
+
+      // 3...
+      const marketingCloseBtn =  document.querySelector('div[marketing-articles] .marketing__close')
+      if (marketingCloseBtn) {
+          marketingCloseBtn.addEventListener('click',()=>{
+            CookieUtil.set('marketing-close-record','1',0)
+            document.querySelector('div[marketing-articles]').classList.remove('active')
+        })
+      }
+    });
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Marketing Articles",
+  "class": "shopify-marketing-articles",
+  "max_blocks": 5,
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "number",
+          "id": "max_width",
+          "label": "Container Max Width",
+          "default": 1200
+        },
+        {
+          "type": "url",
+          "label": "Link",
+          "id": "slide_url",
+          "info": "Only one url is allowed to be configured"
+        },
+        {
+          "type": "header",
+          "content": "Background config"
+        },
+        {
+          "type": "select",
+          "id": "bg_type",
+          "options": [
+            {
+              "value": "color",
+              "label": "Color"
+            },
+            {
+              "label": "Image",
+              "value": "image"
+            }
+          ],
+          "default": "image",
+          "label": "Background Type"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background color",
+          "default": "#d7c5ff"
+        },
+        {
+          "type": "image_picker",
+          "id": "bg_image",
+          "label": "Pc Background Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "m_bg_image",
+          "label": "Mobile Background Image"
+        },
+        {
+          "type": "header",
+          "content": "Content config"
+        },
+        {
+          "type": "checkbox",
+          "id": "content_show",
+          "label": "Show Content",
+          "default": false
+        },
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "color",
+          "id": "content_color",
+          "label": "Text color",
+          "default": "#272727"
+        },
+        {
+          "type": "color",
+          "id": "link_color",
+          "label": "Link color",
+          "default": "#8100F5"
+        },
+        {
+          "type": "header",
+          "content": "Button config"
+        },
+        {
+          "type": "checkbox",
+          "id": "btn_show",
+          "label": "Show Content",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button text",
+          "default": "Buy Now"
+        },
+        {
+          "type": "url",
+          "id": "btn_link",
+          "label": "Button link"
+        },
+        {
+          "type": "color",
+          "id": "btn_title_color",
+          "label": "Text Color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "btn_bg_color",
+          "label": "Background Color",
+          "default": "#8100F5"
+        },
+        {
+          "type": "header",
+          "content": "Countdown config"
+        },
+        {
+          "type": "checkbox",
+          "id": "countdown_show",
+          "label": "Show countdown",
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "countdown_position",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "label": "Right",
+              "value": "right"
+            }
+          ],
+          "default": "left",
+          "label": "Countdown position",
+          "info": "By default, it is on the left and only works on PC."
+        },
+        {
+          "type": "text",
+          "id": "countdown_time",
+          "label": "End Time",
+          "default": "2024-03-01",
+          "info": "PS: 2024-01-01"
+        },
+        {
+          "type": "select",
+          "id": "time_zone",
+          "options": [
+            {
+              "value": "America/Los_Angeles",
+              "label": "America/Los_Angeles"
+            },
+            {
+              "value": "America/New_York",
+              "label": "America/New_York"
+            },
+            {
+              "value": "Asia/Shanghai",
+              "label": "Asia/Shanghai"
+            },
+            {
+              "value": "system_time",
+              "label": "System time"
+            }
+          ],
+          "label": "Time Zone",
+          "default": "system_time"
+        },
+        {
+          "type": "color",
+          "id": "countdown_bg_color",
+          "label": "Background Color",
+          "default": "#202223"
+        },
+        {
+          "type": "color",
+          "id": "countdown_text_color",
+          "label": "Text Color",
+          "default": "#FCFCFC"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_close_btn",
+      "label": "Show Close btn",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "delay",
+      "min": 1000,
+      "max": 6000,
+      "step": 1000,
+      "unit": "ms",
+      "label": "Autoplay Delay",
+      "default": 3000,
+      "info": "Delay between slides in milliseconds"
+    },
+    {
+      "type": "select",
+      "options": [
+        {
+          "value": "only_display",
+          "label": "Do only display"
+        },
+        {
+          "value": "not_display",
+          "label": "Do not display"
+        }
+      ],
+      "label": "Display Settings",
+      "id": "display_settings",
+      "default": "not_display"
+    },
+    {
+      "type": "textarea",
+      "id": "not_show_page",
+      "label": "Pages not displayed",
+      "info": "Enter the page url separated by |",
+      "visible_if": "{{ section.settings.display_settings == 'not_display' }}"
+    },
+    {
+      "type": "textarea",
+      "id": "only_show_page",
+      "label": "Pages only displayed",
+      "info": "Enter the page url separated by |",
+      "visible_if": "{{ section.settings.display_settings == 'only_display' }}"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Marketing Articles",
+      "blocks": []
+    }
+  ]
+}
+{% endschema %}
